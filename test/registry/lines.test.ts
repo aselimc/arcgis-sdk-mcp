@@ -52,7 +52,7 @@ const LINES: Array<[string, string | undefined, string]> = [
   ['python-api', '2.3', '2.3'],
   ['python-api', '2.3.1', '2.3'],
   ['arcpy', undefined, 'latest'],
-  ['arcpy', '3.7', 'latest'],
+  ['arcpy', '3.8', 'latest'],
   ['arcpy', 'Pro 3.6', '3.6'],
   ['arcpy', '3.6', '3.6'],
   ['arcpy', '3.5.2', '3.5'],

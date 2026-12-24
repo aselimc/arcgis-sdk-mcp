@@ -2,9 +2,9 @@
 
 <!-- The tables are a snapshot of the registry (src/registry/data), maintained by hand. Refresh them when products are added. -->
 
-This page lists what the registry contained on 2026-10-13: 136 entries, of which 53 are
+This page lists what the registry contained on 2026-12-24: 138 entries, of which 53 are
 current developer products, 7 are tombstones for deprecated or retired developer products,
-and 76 are end-user product help.
+and 78 are end-user product help.
 
 The server itself is the up-to-date source:
 
@@ -51,7 +51,7 @@ Columns:
 | ------------------ | --------------------------- | ---------------- | ---------------------------------------- | ------------------------------- |
 | `swift-maps-sdk`   | ArcGIS Maps SDK for Swift   | 300.x; 200.x LTS | `guide`, `api`, `toolkit-api`, `samples` | symbols, samples, release notes |
 | `kotlin-maps-sdk`  | ArcGIS Maps SDK for Kotlin  | 300.x; 200.x LTS | `guide`, `api`, `toolkit-api`, `samples` | symbols, samples, release notes |
-| `dotnet-maps-sdk`  | ArcGIS Maps SDK for .NET    | 300.x; 200.x LTS | `guide`, `api`, `toolkit-api`, `samples` | symbols, samples, release notes |
+| `dotnet-maps-sdk`  | ArcGIS Maps SDK for .NET    | 300.x; 200.x LTS | `guide`, `api`, `toolkit`, `samples`     | symbols, samples, release notes |
 | `qt-maps-sdk`      | ArcGIS Maps SDK for Qt      | 300.x; 200.x LTS | `guide`, `samples`                       | symbols, samples, release notes |
 | `flutter-maps-sdk` | ArcGIS Maps SDK for Flutter | 300.x; 200.x LTS | `guide`, `api`, `toolkit-api`, `samples` | symbols, samples, release notes |
 
@@ -67,20 +67,20 @@ Columns:
 | Id                    | Product                                  | Lines                     | Sources                    | Lookups                         |
 | --------------------- | ---------------------------------------- | ------------------------- | -------------------------- | ------------------------------- |
 | `python-api`          | ArcGIS API for Python                    | 2.4.x; 2.3.x              | `guide`, `api`, `samples`  | symbols, samples, release notes |
-| `arcpy`               | ArcPy and geoprocessing tools            | Pro 3.7; Pro 3.6; Pro 3.5 | `arcpy`, `tools`, `legacy` | symbols, release notes          |
+| `arcpy`               | ArcPy and geoprocessing tools            | Pro 3.8; Pro 3.6; Pro 3.5 | `arcpy`, `tools`, `legacy` | symbols, release notes          |
 | `geoanalytics-engine` | ArcGIS GeoAnalytics Engine               | Current                   | `guide`, `api`, `samples`  | symbols, samples, release notes |
 | `geoanalytics-fabric` | ArcGIS GeoAnalytics for Microsoft Fabric | Current                   | `guide`, `api`, `samples`  | symbols, samples, release notes |
 | `r-arcgis`            | R-ArcGIS Bridge and arcgis R packages    | Current                   | `guide`, `packages`        | symbols, release notes          |
 
 ## Desktop and Enterprise extensibility
 
-| Id                     | Product                     | Lines   | Sources                                     | Lookups                                       |
-| ---------------------- | --------------------------- | ------- | ------------------------------------------- | --------------------------------------------- |
-| `arcgis-pro-sdk`       | ArcGIS Pro SDK for .NET     | Pro 3.x | `wiki`, `api`, `samples`, `snippets`        | symbols, samples                              |
-| `enterprise-sdk`       | ArcGIS Enterprise SDK       | Current | `guide`, `java-api`, `samples`              | symbols, samples, release notes               |
-| `cityengine`           | ArcGIS CityEngine           | Current | `help`, `sdk`, `examples`, `pyprt-examples` | symbols by page title, samples, release notes |
-| `earth-automation-api` | ArcGIS Earth Automation API | Current | `api`                                       | symbols by page title                         |
-| `autocad-api`          | ArcGIS for AutoCAD API      | Current | `api`                                       | symbols by page title                         |
+| Id                     | Product                     | Lines   | Sources                                                                         | Lookups                                       |
+| ---------------------- | --------------------------- | ------- | ------------------------------------------------------------------------------- | --------------------------------------------- |
+| `arcgis-pro-sdk`       | ArcGIS Pro SDK for .NET     | Pro 3.x | `wiki`, `api`, `samples`, `snippets`                                            | symbols, samples                              |
+| `enterprise-sdk`       | ArcGIS Enterprise SDK       | Current | `guide`, `net-api`, `java-api`, `service-interceptor-api`, `mcp-api`, `samples` | symbols, samples, release notes               |
+| `cityengine`           | ArcGIS CityEngine           | Current | `help`, `sdk`, `examples`, `pyprt-examples`                                     | symbols by page title, samples, release notes |
+| `earth-automation-api` | ArcGIS Earth Automation API | Current | `api`                                                                           | symbols by page title                         |
+| `autocad-api`          | ArcGIS for AutoCAD API      | Current | `api`                                                                           | symbols by page title                         |
 
 ## REST APIs, services and platform
 
@@ -98,9 +98,9 @@ Columns:
 
 ## AI
 
-| Id          | Product                                 | Lines   | Sources                                                        | Lookups       |
-| ----------- | --------------------------------------- | ------- | -------------------------------------------------------------- | ------------- |
-| `ai-agents` | AI, agents and MCP across ArcGIS (beta) | Current | `briefs`, `mcp-location-services`, `location-platform-agentic` | release notes |
+| Id          | Product                                 | Lines   | Sources                                                                                                               | Lookups       |
+| ----------- | --------------------------------------- | ------- | --------------------------------------------------------------------------------------------------------------------- | ------------- |
+| `ai-agents` | AI, agents and MCP across ArcGIS (beta) | Current | `briefs`, `mcp-location-services`, `developer-toolkit`, `agent-skills`, `mcp-enterprise`, `location-platform-agentic` | release notes |
 
 ## Specifications and formats
 
@@ -150,13 +150,13 @@ them) and ranked down in search.
 
 ## Product help
 
-End-user help is category `product-help`: 76 entries, 67 of them current. It is left out of
+End-user help is category `product-help`: 78 entries, 69 of them current. It is left out of
 the default product list: name the product (`"product":"arcgis-pro"`) or pass
 `"category":"product-help"`. The entries are generated from
 `scripts/data/help-registry.source.json` by `npm run gen`.
 
 **Tier `help` (34 products; the product router can pick these for a call that names no product):** `arcgis-allsource`, `arcgis-data-interoperability`, `arcgis-data-pipelines`, `arcgis-enterprise`, `arcgis-enterprise-cloud-tools`, `arcgis-enterprise-k8s`, `arcgis-hub`, `arcgis-image-server`, `arcgis-indoors`, `arcgis-knowledge`, `arcgis-maps-microsoft-fabric`, `arcgis-mission`, `arcgis-monitor`, `arcgis-notebooks`, `arcgis-pro`, `arcgis-quickcapture`, `arcgis-reality-server`, `arcgis-server`, `arcgis-storymaps`, `arcgis-urban`, `arcgis-velocity`, `arcgis-video-server`, `arcgis-workflow-manager`, `arcgis-online`, `arcgis-earth`, `arcgis-solutions`, `arcgis-for-autocad`, `business-analyst`, `experience-builder-help`, `field-maps`, `instant-apps`, `dashboards`, `survey123`, `web-editor`.
 
-**Tier `link` (33 products; the router never picks these, so a call has to name the product):** `accessibility`, `arcgis-autodesk-forma`, `arcgis-data-reviewer`, `arcgis-doc-center`, `arcgis-drone2map`, `arcgis-excalibur`, `arcgis-flight`, `arcgis-maritime`, `arcgis-pipeline-referencing`, `arcgis-reality-studio`, `arcgis-roads-and-highways`, `arcgis-topographic-mapping`, `deep-learning-studio`, `3d-workflows`, `arcgis-for-excel`, `arcgis-for-power-automate`, `arcgis-for-power-bi`, `arcgis-for-sharepoint`, `arcgis-for-teams`, `geoplanner`, `arcgis-ips`, `data-appliance`, `esri-demographics`, `redistricting`, `geobim`, `imagery-workflows`, `maps-for-adobecc`, `microsoft-planetary-computer`, `navigator`, `pretrained-models`, `streetmap-premium`, `workforce`, `site-scan`.
+**Tier `link` (35 products; the router never picks these, so a call has to name the product):** `accessibility`, `arcgis-autodesk-forma`, `arcgis-data-reviewer`, `arcgis-doc-center`, `arcgis-drone2map`, `arcgis-excalibur`, `arcgis-flight`, `arcgis-maritime`, `arcgis-pipeline-referencing`, `arcgis-reality-studio`, `arcgis-roads-and-highways`, `arcgis-topographic-mapping`, `deep-learning-studio`, `3d-workflows`, `arcgis-for-excel`, `arcgis-for-power-automate`, `arcgis-for-power-bi`, `arcgis-for-sharepoint`, `arcgis-for-teams`, `geoplanner`, `arcgis-ips`, `arcgis-linear-referencing`, `arcgis-pro-assistant`, `data-appliance`, `esri-demographics`, `redistricting`, `geobim`, `imagery-workflows`, `maps-for-adobecc`, `microsoft-planetary-computer`, `navigator`, `pretrained-models`, `streetmap-premium`, `workforce`, `site-scan`.
 
 **Retired (9):** `collector-classic` (use `field-maps`), `explorer` (use `field-maps`), `insights`, `pro-intelligence` (use `arcgis-allsource`), `tracker` (use `field-maps`), `microsoft-365`, `community-analyst` (use `business-analyst`), `geoanalytics-server`, `arcgis-for-inspire`.

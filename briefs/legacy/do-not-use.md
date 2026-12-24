@@ -1,6 +1,6 @@
 ---
 title: Legacy ArcGIS technology - do not use for new code
-verifiedOn: 2026-10-13
+verifiedOn: 2026-12-24
 sources:
   - https://developers.arcgis.com/javascript/latest/faq/
   - https://developers.arcgis.com/javascript/latest/components-transition-plan/
@@ -24,7 +24,7 @@ Old ArcGIS material is abundant on the web and in model memory, and much of it c
 | ArcGIS Runtime SDKs 100.x         | long-term support line near its end                                                                                                           | `kotlin-maps-sdk`, `swift-maps-sdk`, `dotnet-maps-sdk`, `qt-maps-sdk`, `flutter-maps-sdk`; `brief:native/200-vs-300` |
 | ArcGIS Maps SDK for Java          | deprecated, no further releases ([notice](https://support.esri.com/en-us/knowledge-base/deprecation-arcgis-maps-sdk-for-java-000032164))      | another native SDK                                                                                                   |
 | ArcGIS API for JavaScript 3.x     | retired July 1, 2024; migration is a rewrite ([FAQ](https://developers.arcgis.com/javascript/latest/faq/))                                    | `js-maps-sdk`                                                                                                        |
-| JavaScript SDK widgets            | deprecated as of 5.0 ([plan](https://developers.arcgis.com/javascript/latest/components-transition-plan/))                                    | components; `brief:js/4x-to-5x`                                                                                      |
+| JavaScript SDK widgets            | deprecated as of 5.0, removal planned for 6.0 ([plan](https://developers.arcgis.com/javascript/latest/components-transition-plan/))           | components; `brief:js/4x-to-5x`                                                                                      |
 | ArcGIS AppStudio                  | retired ([notice on its home page](https://developers.arcgis.com/appstudio/))                                                                 | a native Maps SDK                                                                                                    |
 | ArcGIS Web AppBuilder             | retired or retiring in every deployment ([notice](https://support.esri.com/en-us/knowledge-base/deprecation-arcgis-web-appbuilder-000036340)) | `experience-builder`                                                                                                 |
 | ArcGIS GeoEvent Server            | deprecated, final release scheduled ([notice](https://support.esri.com/en-us/knowledge-base/deprecation-arcgis-geoevent-server-000041462))    | ArcGIS Velocity                                                                                                      |

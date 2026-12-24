@@ -72,22 +72,22 @@ describe('help import: the committed module', () => {
 });
 
 describe('help import: every research entry is accounted for', () => {
-  it('reads 114 entries from four hosts', () => {
+  it('reads 128 entries from four hosts', () => {
     const perHost = new Map<string, number>();
     for (const item of source.entries) perHost.set(item.host, (perHost.get(item.host) ?? 0) + 1);
-    expect(source.entries).toHaveLength(114);
+    expect(source.entries).toHaveLength(128);
     expect(Object.fromEntries(perHost)).toEqual({
-      'doc.esri.com': 36,
+      'doc.esri.com': 50,
       'doc.arcgis.com': 55,
       'enterprise.arcgis.com': 22,
       'pro.arcgis.com': 1,
     });
   });
 
-  it('consumes each of the 114 entries with exactly one rule', () => {
+  it('consumes each of the 128 entries with exactly one rule', () => {
     const consumed = helpImportLedger.map((row) => row.entry);
-    expect(consumed).toHaveLength(114);
-    expect(new Set(consumed).size).toBe(114);
+    expect(consumed).toHaveLength(128);
+    expect(new Set(consumed).size).toBe(128);
     expect([...consumed].sort()).toEqual(source.entries.map((item) => item.id).sort());
     for (const row of helpImportLedger) expect(IMPORT_RULES, row.entry).toContain(row.rule);
   });
@@ -96,14 +96,14 @@ describe('help import: every research entry is accounted for', () => {
     const perRule: Partial<Record<string, number>> = {};
     for (const row of helpImportLedger) perRule[row.rule] = (perRule[row.rule] ?? 0) + 1;
     expect(perRule).toEqual({
-      'docesri-product': 36,
-      'standalone-help': 11,
-      // 3 SaaS twins of the `full` rule plus doc-excalibur from the search-and-link rule.
-      'saas-twin': 4,
+      'docesri-product': 50,
+      'standalone-help': 7,
+      // 2 SaaS twins of the `full` rule plus doc-excalibur from the search-and-link rule.
+      'saas-twin': 3,
       // doc-cityengine and ent-geoevent.
       'developer-books': 2,
-      'standalone-link': 20,
-      'migrated-alias': 10,
+      'standalone-link': 12,
+      'migrated-alias': 23,
       // 6 on doc.arcgis.com, doc-microsoft-365, and 2 on enterprise.arcgis.com.
       tombstone: 9,
       'developer-tombstone-link': 2,
@@ -137,13 +137,16 @@ describe('help import: choice of rule', () => {
   it.each<[string, ImportRule]>([
     ['esri-arcgis-pro', 'docesri-product'],
     ['esri-accessibility', 'docesri-product'],
-    ['arcgis-online', 'standalone-help'],
-    ['doc-survey123', 'standalone-help'],
-    ['doc-velocity', 'saas-twin'],
+    ['esri-arcgis-survey123', 'docesri-product'],
+    ['doc-dashboards', 'standalone-help'],
+    ['arcgis-online', 'migrated-alias'],
+    ['doc-survey123', 'migrated-alias'],
+    ['doc-velocity', 'migrated-alias'],
+    ['doc-data-pipelines', 'saas-twin'],
     ['doc-excalibur', 'saas-twin'],
     ['doc-cityengine', 'developer-books'],
     ['ent-geoevent', 'developer-books'],
-    ['doc-power-bi', 'standalone-link'],
+    ['doc-geoplanner', 'standalone-link'],
     ['doc-hub', 'migrated-alias'],
     ['doc-microsoft-365', 'tombstone'],
     ['doc-insights', 'tombstone'],
@@ -161,9 +164,9 @@ describe('help import: choice of rule', () => {
 describe('help import: failures name the cause', () => {
   it('rejects an entry whose rule has no id mapping', () => {
     const { rules: broken } = inputs();
-    delete broken.standalone['doc-survey123'];
+    delete broken.standalone['doc-instant-apps'];
     expect(() => buildHelpRegistry(source, broken)).toThrow(
-      /doc-survey123: no entry in rules\.standalone/,
+      /doc-instant-apps: no entry in rules\.standalone/,
     );
   });
 
@@ -222,7 +225,7 @@ describe('help import: failures name the cause', () => {
 
   it('rejects two entries that would generate the same product', () => {
     const { rules: twice } = inputs();
-    twice.standalone['doc-teams'] = 'dashboards';
+    twice.standalone['doc-geoplanner'] = 'dashboards';
     expect(() => buildHelpRegistry(source, twice)).toThrow(/product dashboards is generated twice/);
   });
 

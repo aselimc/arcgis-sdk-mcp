@@ -30,7 +30,7 @@ describe('registry data', () => {
   it('checks every product of the registry', () => {
     // 60 developer-tier products and 76 of product help: a data file that drops out of
     // the registry changes this number.
-    expect(PRODUCTS).toHaveLength(136);
+    expect(PRODUCTS).toHaveLength(138);
   });
 
   it('matches the schemas', () => {

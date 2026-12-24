@@ -430,18 +430,25 @@ const dotnet = nativeSdk({
       },
       { pagesApprox: 15050 },
     ),
-    reference(
-      'toolkit-api',
-      'docfx-net',
-      { base: 'https://esri.github.io/arcgis-maps-sdk-dotnet-toolkit/', xrefmaps: ['xrefmap.yml'] },
-      {
-        url: 'https://esri.github.io/arcgis-maps-sdk-dotnet-toolkit/xrefmap.yml',
-        expect: 'yaml',
-        mustContain: 'uid:',
+    {
+      // The toolkit site publishes no API pages any more (its xrefmap is empty), only the
+      // guide page of each control, which this directory holds as Markdown.
+      id: 'toolkit',
+      title: 'Toolkit controls',
+      kinds: ['guide'],
+      adapter: 'github-repo',
+      config: {
+        repo: 'Esri/arcgis-maps-sdk-dotnet-toolkit',
+        preset: 'markdown-docs',
+        include: ['docs/*.md'],
       },
-      // GitHub Pages hosts one build, the current one.
-      { license: 'apache-2.0', lines: ['latest'] },
-    ),
+      capability: 'github',
+      license: 'apache-2.0',
+      pagesApprox: 25,
+      // The default branch documents the current release only.
+      lines: ['latest'],
+      probe: githubRepoProbe('Esri/arcgis-maps-sdk-dotnet-toolkit'),
+    },
     samples({ repo: 'Esri/arcgis-maps-sdk-dotnet-samples', pin: 'release-tag', count: 690 }),
   ],
   oracles: [banner('/net/'), oracle('nuget-flat', 'id', 'esri.arcgisruntime'), LIFECYCLE],

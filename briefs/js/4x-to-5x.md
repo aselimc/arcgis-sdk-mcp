@@ -1,6 +1,6 @@
 ---
 title: ArcGIS Maps SDK for JavaScript - moving from 4.x to 5.x
-verifiedOn: 2026-10-13
+verifiedOn: 2026-12-24
 sources:
   - https://developers.arcgis.com/javascript/latest/release-notes/
   - https://developers.arcgis.com/javascript/latest/migrating-to-components/
@@ -14,7 +14,7 @@ sources:
 
 # ArcGIS Maps SDK for JavaScript - moving from 4.x to 5.x
 
-5.x continues the 4.x API under semantic versioning ([FAQ](https://developers.arcgis.com/javascript/latest/faq/)); it is not a rewrite as 3.x to 4.x was. Three things still mislead agents: documentation URLs, widgets and loading. Ask `arcgis_docs_get_versions` for the current release.
+5.x continues the 4.x API under semantic versioning ([FAQ](https://developers.arcgis.com/javascript/latest/faq/)); it is not a rewrite as 3.x to 4.x was. Ask `arcgis_docs_get_versions` for the current release.
 
 ## Documentation URLs changed at 5.0
 
@@ -22,12 +22,11 @@ sources:
 - `developers.arcgis.com/javascript/latest/` documents only the latest release; old `api-reference/esri-*.html` addresses answer with a redirect stub.
 - Earlier releases are on Esri's archive host ([previous versions](https://developers.arcgis.com/javascript/latest/downloads-and-previous-versions/)), which disallows crawlers: this server returns a link. For an older release use `arcgis_docs_lookup_symbol` with `version`, which reads the typings of that `@arcgis/core` release.
 
-## Widgets are deprecated
+## Widgets end with 5.x
 
-- Every widget is deprecated as of 5.0 and removal is planned ([transition plan](https://developers.arcgis.com/javascript/latest/components-transition-plan/), [notice](https://support.esri.com/en-us/knowledge-base/deprecation-widgets-in-arcgis-maps-sdk-for-javascript-000040437)).
+- Every widget is deprecated as of 5.0. 5.2 is the last release that has them: 6.0, planned for early 2027, removes widgets and the `popup` and `ui` of `MapView`, `SceneView` and `LinkChartView` ([release notes](https://developers.arcgis.com/javascript/latest/release-notes/), [transition plan](https://developers.arcgis.com/javascript/latest/components-transition-plan/), [notice](https://support.esri.com/en-us/knowledge-base/deprecation-widgets-in-arcgis-maps-sdk-for-javascript-000040437)).
 - New code uses `<arcgis-map>`, `<arcgis-scene>` and the other `@arcgis/map-components` elements, not `new MapView(...)` plus widgets.
-- Existing code: [Migrate to components](https://developers.arcgis.com/javascript/latest/migrating-to-components/). Keep the SDK theme stylesheet while a widget or a programmatically created view remains.
-- Many samples still show widget patterns under a legacy-patterns note. Prefer samples without it.
+- Existing code: [Migrate to components](https://developers.arcgis.com/javascript/latest/migrating-to-components/). Keep the SDK theme stylesheet while a widget remains.
 
 ## Loading
 

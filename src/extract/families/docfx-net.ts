@@ -4,7 +4,8 @@ import { squash, tagged, unwrap } from '../dom.js';
 import { stampOutline } from '../outline.js';
 import type { FamilyProfile, Pass } from '../types.js';
 
-const ROOT = 'article#_content';
+/** The article of the older template, then that of the current one, which has no id. */
+const ROOT = 'article#_content, body[data-yaml-mime=ManagedReference] article[data-uid]';
 const ARROW = ' \u2192 ';
 
 /** The links (or unlinked names) inside a metadata block, as HTML. */
@@ -45,7 +46,37 @@ function inheritance($: CheerioAPI, block: Element): string {
   );
 }
 
+/**
+ * The metadata blocks of the current template: definition lists where the older one has divs.
+ * Its inheritance list ends at the type itself; derived types are a list of their own.
+ */
+function metadataLists($: CheerioAPI): void {
+  $('div.facts').each((_, el) => {
+    const facts = $(el)
+      .find('dl')
+      .map((__, list) => {
+        const label = squash($(list).find('dt').text());
+        return `<p>${tagged('strong', `${label}:`)} ${tagged('code', squash($(list).find('dd').text()))}</p>`;
+      })
+      .get();
+    $(el).replaceWith(facts.join(''));
+  });
+  $('dl.typelist').each((_, el) => {
+    const label = squash($(el).find('dt').first().text());
+    const separator = $(el).hasClass('inheritance') ? ARROW : ', ';
+    // One entry per div: a generic type is several links with text between them.
+    const entries = $(el)
+      .find('dd > div')
+      .map((__, entry) => ($(entry).html() ?? '').trim())
+      .get();
+    $(el).replaceWith(`<p>${tagged('strong', `${label}:`)} ${entries.join(separator)}</p>`);
+  });
+  // The anchor of an overload group, next to the heading of every member.
+  $('a[data-uid]:empty').remove();
+}
+
 const prepare: Pass = ($) => {
+  metadataLists($);
   $('h1').first().remove();
   $('.collapsible-button, a.header-action, .anchorjs-link').remove();
   // Thirty-odd one-link divs become one comma-separated line.
@@ -81,7 +112,9 @@ const prepare: Pass = ($) => {
 
 /**
  * DocFX (.NET API reference). A type page lists its members per kind (`h3#constructors`,
- * `h3#properties`, `h3#methods`) in tables whose first cell links to the member's own page.
+ * `h3#properties`, `h3#methods`) in tables whose first cell links to the member's own page;
+ * in the current template it holds the members themselves, one `h3` each below an `h2` per
+ * kind.
  */
 export const docfxNet: FamilyProfile = {
   id: 'docfx-net',

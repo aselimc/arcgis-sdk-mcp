@@ -4,7 +4,7 @@
 import type { AnySourceDef, Product } from '../../core/types.js';
 
 /**
- * Product help: 76 products of category `product-help`,
+ * Product help: 78 products of category `product-help`,
  * tombstones included.
  */
 export const helpProducts: readonly Product[] = [
@@ -56,7 +56,7 @@ export const helpProducts: readonly Product[] = [
         },
         "capability": "website",
         "floor": true,
-        "pagesApprox": 24,
+        "pagesApprox": 25,
         "probe": {
           "url": "https://doc.esri.com/en/accessibility/latest/sitemap.xml",
           "expect": "xml",
@@ -92,7 +92,7 @@ export const helpProducts: readonly Product[] = [
     "pitfalls": [],
     "related": [],
     "licenseTier": "esri-website-terms",
-    "verifiedOn": "2026-10-13"
+    "verifiedOn": "2026-12-24"
   },
   {
     "id": "arcgis-allsource",
@@ -146,12 +146,12 @@ export const helpProducts: readonly Product[] = [
         },
         "capability": "website",
         "floor": true,
-        "pagesApprox": 221,
+        "pagesApprox": 230,
         "probe": {
           "url": "https://doc.esri.com/en/arcgis-allsource/latest/sitemap.xml",
           "expect": "xml",
           "family": "docfx-esri",
-          "minRecords": 110
+          "minRecords": 115
         }
       }
     ],
@@ -182,7 +182,7 @@ export const helpProducts: readonly Product[] = [
     "pitfalls": [],
     "related": [],
     "licenseTier": "esri-website-terms",
-    "verifiedOn": "2026-10-13"
+    "verifiedOn": "2026-12-24"
   },
   {
     "id": "arcgis-autodesk-forma",
@@ -264,7 +264,7 @@ export const helpProducts: readonly Product[] = [
     "pitfalls": [],
     "related": [],
     "licenseTier": "esri-website-terms",
-    "verifiedOn": "2026-10-13"
+    "verifiedOn": "2026-12-24"
   },
   {
     "id": "arcgis-data-interoperability",
@@ -311,12 +311,12 @@ export const helpProducts: readonly Product[] = [
         },
         "capability": "website",
         "floor": true,
-        "pagesApprox": 21,
+        "pagesApprox": 25,
         "probe": {
           "url": "https://doc.esri.com/en/arcgis-data-interoperability/latest/sitemap.xml",
           "expect": "xml",
           "family": "docfx-esri",
-          "minRecords": 10
+          "minRecords": 12
         }
       }
     ],
@@ -347,7 +347,7 @@ export const helpProducts: readonly Product[] = [
     "pitfalls": [],
     "related": [],
     "licenseTier": "esri-website-terms",
-    "verifiedOn": "2026-10-13"
+    "verifiedOn": "2026-12-24"
   },
   {
     "id": "arcgis-data-pipelines",
@@ -396,12 +396,12 @@ export const helpProducts: readonly Product[] = [
         },
         "capability": "website",
         "floor": true,
-        "pagesApprox": 75,
+        "pagesApprox": 85,
         "probe": {
           "url": "https://doc.esri.com/en/arcgis-data-pipelines/latest/sitemap.xml",
           "expect": "xml",
           "family": "docfx-esri",
-          "minRecords": 37
+          "minRecords": 42
         }
       },
       {
@@ -467,7 +467,7 @@ export const helpProducts: readonly Product[] = [
     "pitfalls": [],
     "related": [],
     "licenseTier": "esri-website-terms",
-    "verifiedOn": "2026-10-13"
+    "verifiedOn": "2026-12-24"
   },
   {
     "id": "arcgis-data-reviewer",
@@ -605,12 +605,12 @@ export const helpProducts: readonly Product[] = [
         },
         "capability": "website",
         "floor": true,
-        "pagesApprox": 11,
+        "pagesApprox": 12,
         "probe": {
           "url": "https://doc.esri.com/en/arcgis-data-reviewer/latest/sitemap.xml",
           "expect": "xml",
           "family": "docfx-esri",
-          "minRecords": 5
+          "minRecords": 6
         },
         "lines": [
           "latest"
@@ -702,7 +702,7 @@ export const helpProducts: readonly Product[] = [
     "pitfalls": [],
     "related": [],
     "licenseTier": "esri-website-terms",
-    "verifiedOn": "2026-10-13"
+    "verifiedOn": "2026-12-24"
   },
   {
     "id": "arcgis-doc-center",
@@ -748,12 +748,12 @@ export const helpProducts: readonly Product[] = [
         },
         "capability": "website",
         "floor": true,
-        "pagesApprox": 35,
+        "pagesApprox": 38,
         "probe": {
           "url": "https://doc.esri.com/en/arcgis-doc-center/latest/sitemap.xml",
           "expect": "xml",
           "family": "docfx-esri",
-          "minRecords": 17
+          "minRecords": 19
         }
       }
     ],
@@ -784,7 +784,7 @@ export const helpProducts: readonly Product[] = [
     "pitfalls": [],
     "related": [],
     "licenseTier": "esri-website-terms",
-    "verifiedOn": "2026-10-13"
+    "verifiedOn": "2026-12-24"
   },
   {
     "id": "arcgis-drone2map",
@@ -833,12 +833,12 @@ export const helpProducts: readonly Product[] = [
         },
         "capability": "website",
         "floor": true,
-        "pagesApprox": 148,
+        "pagesApprox": 160,
         "probe": {
           "url": "https://doc.esri.com/en/arcgis-drone2map/latest/sitemap.xml",
           "expect": "xml",
           "family": "docfx-esri",
-          "minRecords": 74
+          "minRecords": 80
         }
       }
     ],
@@ -869,7 +869,7 @@ export const helpProducts: readonly Product[] = [
     "pitfalls": [],
     "related": [],
     "licenseTier": "esri-website-terms",
-    "verifiedOn": "2026-10-13"
+    "verifiedOn": "2026-12-24"
   },
   {
     "id": "arcgis-enterprise",
@@ -1031,12 +1031,12 @@ export const helpProducts: readonly Product[] = [
         },
         "capability": "website",
         "floor": true,
-        "pagesApprox": 1230,
+        "pagesApprox": 1255,
         "probe": {
           "url": "https://doc.esri.com/en/arcgis-enterprise/latest/sitemap.xml",
           "expect": "xml",
           "family": "docfx-esri",
-          "minRecords": 615
+          "minRecords": 627
         },
         "lines": [
           "latest"
@@ -1788,7 +1788,7 @@ export const helpProducts: readonly Product[] = [
       "arcgis-enterprise-k8s"
     ],
     "licenseTier": "esri-website-terms",
-    "verifiedOn": "2026-10-13"
+    "verifiedOn": "2026-12-24"
   },
   {
     "id": "arcgis-enterprise-cloud-tools",
@@ -1830,18 +1830,19 @@ export const helpProducts: readonly Product[] = [
         "config": {
           "slug": "arcgis-enterprise-cloud-tools",
           "sections": [
+            "introduction",
             "amazon",
             "azure"
           ]
         },
         "capability": "website",
         "floor": true,
-        "pagesApprox": 132,
+        "pagesApprox": 122,
         "probe": {
           "url": "https://doc.esri.com/en/arcgis-enterprise-cloud-tools/latest/sitemap.xml",
           "expect": "xml",
           "family": "docfx-esri",
-          "minRecords": 66
+          "minRecords": 61
         }
       }
     ],
@@ -1875,7 +1876,7 @@ export const helpProducts: readonly Product[] = [
       "enterprise-devops"
     ],
     "licenseTier": "esri-website-terms",
-    "verifiedOn": "2026-10-13"
+    "verifiedOn": "2026-12-24"
   },
   {
     "id": "arcgis-enterprise-k8s",
@@ -1918,6 +1919,7 @@ export const helpProducts: readonly Product[] = [
           "slug": "arcgis-enterprise-k8s",
           "sections": [
             "introduction",
+            "plan",
             "deploy",
             "administer",
             "create",
@@ -1928,12 +1930,12 @@ export const helpProducts: readonly Product[] = [
         },
         "capability": "website",
         "floor": true,
-        "pagesApprox": 836,
+        "pagesApprox": 893,
         "probe": {
           "url": "https://doc.esri.com/en/arcgis-enterprise-k8s/latest/sitemap.xml",
           "expect": "xml",
           "family": "docfx-esri",
-          "minRecords": 418
+          "minRecords": 446
         }
       }
     ],
@@ -1967,7 +1969,7 @@ export const helpProducts: readonly Product[] = [
       "enterprise-devops"
     ],
     "licenseTier": "esri-website-terms",
-    "verifiedOn": "2026-10-13"
+    "verifiedOn": "2026-12-24"
   },
   {
     "id": "arcgis-excalibur",
@@ -2013,12 +2015,12 @@ export const helpProducts: readonly Product[] = [
         },
         "capability": "website",
         "floor": true,
-        "pagesApprox": 32,
+        "pagesApprox": 34,
         "probe": {
           "url": "https://doc.esri.com/en/arcgis-excalibur/latest/sitemap.xml",
           "expect": "xml",
           "family": "docfx-esri",
-          "minRecords": 16
+          "minRecords": 17
         }
       },
       {
@@ -2080,7 +2082,7 @@ export const helpProducts: readonly Product[] = [
     "pitfalls": [],
     "related": [],
     "licenseTier": "esri-website-terms",
-    "verifiedOn": "2026-10-13"
+    "verifiedOn": "2026-12-24"
   },
   {
     "id": "arcgis-flight",
@@ -2162,7 +2164,7 @@ export const helpProducts: readonly Product[] = [
     "pitfalls": [],
     "related": [],
     "licenseTier": "esri-website-terms",
-    "verifiedOn": "2026-10-13"
+    "verifiedOn": "2026-12-24"
   },
   {
     "id": "arcgis-hub",
@@ -2214,12 +2216,12 @@ export const helpProducts: readonly Product[] = [
         },
         "capability": "website",
         "floor": true,
-        "pagesApprox": 63,
+        "pagesApprox": 67,
         "probe": {
           "url": "https://doc.esri.com/en/arcgis-hub/latest/sitemap.xml",
           "expect": "xml",
           "family": "docfx-esri",
-          "minRecords": 31
+          "minRecords": 33
         }
       }
     ],
@@ -2252,7 +2254,7 @@ export const helpProducts: readonly Product[] = [
       "hub-dev"
     ],
     "licenseTier": "esri-website-terms",
-    "verifiedOn": "2026-10-13"
+    "verifiedOn": "2026-12-24"
   },
   {
     "id": "arcgis-image-server",
@@ -2299,12 +2301,12 @@ export const helpProducts: readonly Product[] = [
         },
         "capability": "website",
         "floor": true,
-        "pagesApprox": 274,
+        "pagesApprox": 14,
         "probe": {
           "url": "https://doc.esri.com/en/arcgis-image-server/latest/sitemap.xml",
           "expect": "xml",
           "family": "docfx-esri",
-          "minRecords": 137
+          "minRecords": 7
         }
       }
     ],
@@ -2335,7 +2337,7 @@ export const helpProducts: readonly Product[] = [
     "pitfalls": [],
     "related": [],
     "licenseTier": "esri-website-terms",
-    "verifiedOn": "2026-10-13"
+    "verifiedOn": "2026-12-24"
   },
   {
     "id": "arcgis-indoors",
@@ -2379,6 +2381,7 @@ export const helpProducts: readonly Product[] = [
           "slug": "arcgis-indoors",
           "sections": [
             "viewer",
+            "kiosk",
             "mobile",
             "space-planner",
             "floor-plan-editor"
@@ -2386,12 +2389,12 @@ export const helpProducts: readonly Product[] = [
         },
         "capability": "website",
         "floor": true,
-        "pagesApprox": 85,
+        "pagesApprox": 99,
         "probe": {
           "url": "https://doc.esri.com/en/arcgis-indoors/latest/sitemap.xml",
           "expect": "xml",
           "family": "docfx-esri",
-          "minRecords": 42
+          "minRecords": 49
         }
       }
     ],
@@ -2422,7 +2425,7 @@ export const helpProducts: readonly Product[] = [
     "pitfalls": [],
     "related": [],
     "licenseTier": "esri-website-terms",
-    "verifiedOn": "2026-10-13"
+    "verifiedOn": "2026-12-24"
   },
   {
     "id": "arcgis-knowledge",
@@ -2470,12 +2473,12 @@ export const helpProducts: readonly Product[] = [
         },
         "capability": "website",
         "floor": true,
-        "pagesApprox": 43,
+        "pagesApprox": 46,
         "probe": {
           "url": "https://doc.esri.com/en/arcgis-knowledge/latest/sitemap.xml",
           "expect": "xml",
           "family": "docfx-esri",
-          "minRecords": 21
+          "minRecords": 23
         }
       }
     ],
@@ -2508,7 +2511,7 @@ export const helpProducts: readonly Product[] = [
       "knowledge-pbf"
     ],
     "licenseTier": "esri-website-terms",
-    "verifiedOn": "2026-10-13"
+    "verifiedOn": "2026-12-24"
   },
   {
     "id": "arcgis-maps-microsoft-fabric",
@@ -2556,12 +2559,12 @@ export const helpProducts: readonly Product[] = [
         },
         "capability": "website",
         "floor": true,
-        "pagesApprox": 57,
+        "pagesApprox": 55,
         "probe": {
           "url": "https://doc.esri.com/en/arcgis-maps-microsoft-fabric/latest/sitemap.xml",
           "expect": "xml",
           "family": "docfx-esri",
-          "minRecords": 28
+          "minRecords": 27
         }
       }
     ],
@@ -2594,7 +2597,7 @@ export const helpProducts: readonly Product[] = [
       "geoanalytics-fabric"
     ],
     "licenseTier": "esri-website-terms",
-    "verifiedOn": "2026-10-13"
+    "verifiedOn": "2026-12-24"
   },
   {
     "id": "arcgis-maritime",
@@ -2781,7 +2784,7 @@ export const helpProducts: readonly Product[] = [
     "pitfalls": [],
     "related": [],
     "licenseTier": "esri-website-terms",
-    "verifiedOn": "2026-10-13"
+    "verifiedOn": "2026-12-24"
   },
   {
     "id": "arcgis-mission",
@@ -2869,7 +2872,7 @@ export const helpProducts: readonly Product[] = [
     "pitfalls": [],
     "related": [],
     "licenseTier": "esri-website-terms",
-    "verifiedOn": "2026-10-13"
+    "verifiedOn": "2026-12-24"
   },
   {
     "id": "arcgis-monitor",
@@ -2940,12 +2943,12 @@ export const helpProducts: readonly Product[] = [
         },
         "capability": "website",
         "floor": true,
-        "pagesApprox": 126,
+        "pagesApprox": 131,
         "probe": {
           "url": "https://doc.esri.com/en/arcgis-monitor/latest/sitemap.xml",
           "expect": "xml",
           "family": "docfx-esri",
-          "minRecords": 63
+          "minRecords": 65
         },
         "lines": [
           "latest"
@@ -3025,7 +3028,7 @@ export const helpProducts: readonly Product[] = [
     "pitfalls": [],
     "related": [],
     "licenseTier": "esri-website-terms",
-    "verifiedOn": "2026-10-13"
+    "verifiedOn": "2026-12-24"
   },
   {
     "id": "arcgis-notebooks",
@@ -3074,12 +3077,12 @@ export const helpProducts: readonly Product[] = [
         },
         "capability": "website",
         "floor": true,
-        "pagesApprox": 70,
+        "pagesApprox": 75,
         "probe": {
           "url": "https://doc.esri.com/en/arcgis-notebooks/latest/sitemap.xml",
           "expect": "xml",
           "family": "docfx-esri",
-          "minRecords": 35
+          "minRecords": 37
         }
       }
     ],
@@ -3113,7 +3116,7 @@ export const helpProducts: readonly Product[] = [
       "python-api"
     ],
     "licenseTier": "esri-website-terms",
-    "verifiedOn": "2026-10-13"
+    "verifiedOn": "2026-12-24"
   },
   {
     "id": "arcgis-pipeline-referencing",
@@ -3122,6 +3125,7 @@ export const helpProducts: readonly Product[] = [
     "category": "product-help",
     "tier": "link",
     "status": "active",
+    "statusNote": "Consolidated into ArcGIS Linear Referencing in newer ArcGIS Enterprise releases.",
     "summary": "Help for ArcGIS Pipeline Referencing: linear referencing for pipeline networks.",
     "keywords": [
       "pipeline",
@@ -3244,7 +3248,7 @@ export const helpProducts: readonly Product[] = [
         },
         "capability": "website",
         "floor": true,
-        "pagesApprox": 8,
+        "pagesApprox": 9,
         "probe": {
           "url": "https://doc.esri.com/en/arcgis-pipeline-referencing/latest/sitemap.xml",
           "expect": "xml",
@@ -3336,9 +3340,11 @@ export const helpProducts: readonly Product[] = [
       }
     ],
     "pitfalls": [],
-    "related": [],
+    "related": [
+      "arcgis-linear-referencing"
+    ],
     "licenseTier": "esri-website-terms",
-    "verifiedOn": "2026-10-13"
+    "verifiedOn": "2026-12-24"
   },
   {
     "id": "arcgis-pro",
@@ -3655,7 +3661,7 @@ export const helpProducts: readonly Product[] = [
       "cim-spec"
     ],
     "licenseTier": "esri-website-terms",
-    "verifiedOn": "2026-10-13"
+    "verifiedOn": "2026-12-24"
   },
   {
     "id": "arcgis-quickcapture",
@@ -3704,7 +3710,7 @@ export const helpProducts: readonly Product[] = [
         },
         "capability": "website",
         "floor": true,
-        "pagesApprox": 32,
+        "pagesApprox": 33,
         "probe": {
           "url": "https://doc.esri.com/en/arcgis-quickcapture/latest/sitemap.xml",
           "expect": "xml",
@@ -3740,7 +3746,7 @@ export const helpProducts: readonly Product[] = [
     "pitfalls": [],
     "related": [],
     "licenseTier": "esri-website-terms",
-    "verifiedOn": "2026-10-13"
+    "verifiedOn": "2026-12-24"
   },
   {
     "id": "arcgis-reality-server",
@@ -3781,18 +3787,19 @@ export const helpProducts: readonly Product[] = [
           "slug": "arcgis-reality-server",
           "sections": [
             "introduction",
+            "deploy",
             "explore",
-            "deploy"
+            "app"
           ]
         },
         "capability": "website",
         "floor": true,
-        "pagesApprox": 8,
+        "pagesApprox": 35,
         "probe": {
           "url": "https://doc.esri.com/en/arcgis-reality-server/latest/sitemap.xml",
           "expect": "xml",
           "family": "docfx-esri",
-          "minRecords": 4
+          "minRecords": 17
         }
       }
     ],
@@ -3823,7 +3830,7 @@ export const helpProducts: readonly Product[] = [
     "pitfalls": [],
     "related": [],
     "licenseTier": "esri-website-terms",
-    "verifiedOn": "2026-10-13"
+    "verifiedOn": "2026-12-24"
   },
   {
     "id": "arcgis-reality-studio",
@@ -3866,17 +3873,19 @@ export const helpProducts: readonly Product[] = [
         "config": {
           "slug": "arcgis-reality-studio",
           "sections": [
-            "help"
+            "get-started",
+            "workflows",
+            "concepts"
           ]
         },
         "capability": "website",
         "floor": true,
-        "pagesApprox": 70,
+        "pagesApprox": 90,
         "probe": {
           "url": "https://doc.esri.com/en/arcgis-reality-studio/latest/sitemap.xml",
           "expect": "xml",
           "family": "docfx-esri",
-          "minRecords": 35
+          "minRecords": 45
         }
       }
     ],
@@ -3907,7 +3916,7 @@ export const helpProducts: readonly Product[] = [
     "pitfalls": [],
     "related": [],
     "licenseTier": "esri-website-terms",
-    "verifiedOn": "2026-10-13"
+    "verifiedOn": "2026-12-24"
   },
   {
     "id": "arcgis-roads-and-highways",
@@ -3916,6 +3925,7 @@ export const helpProducts: readonly Product[] = [
     "category": "product-help",
     "tier": "link",
     "status": "active",
+    "statusNote": "Consolidated into ArcGIS Linear Referencing in newer ArcGIS Enterprise releases.",
     "summary": "Help for ArcGIS Roads and Highways: linear referencing for transportation networks.",
     "keywords": [
       "roads",
@@ -4038,7 +4048,7 @@ export const helpProducts: readonly Product[] = [
         },
         "capability": "website",
         "floor": true,
-        "pagesApprox": 8,
+        "pagesApprox": 9,
         "probe": {
           "url": "https://doc.esri.com/en/arcgis-roads-and-highways/latest/sitemap.xml",
           "expect": "xml",
@@ -4130,9 +4140,11 @@ export const helpProducts: readonly Product[] = [
       }
     ],
     "pitfalls": [],
-    "related": [],
+    "related": [
+      "arcgis-linear-referencing"
+    ],
     "licenseTier": "esri-website-terms",
-    "verifiedOn": "2026-10-13"
+    "verifiedOn": "2026-12-24"
   },
   {
     "id": "arcgis-server",
@@ -4178,12 +4190,12 @@ export const helpProducts: readonly Product[] = [
         },
         "capability": "website",
         "floor": true,
-        "pagesApprox": 25,
+        "pagesApprox": 26,
         "probe": {
           "url": "https://doc.esri.com/en/arcgis-server/latest/sitemap.xml",
           "expect": "xml",
           "family": "docfx-esri",
-          "minRecords": 12
+          "minRecords": 13
         }
       }
     ],
@@ -4218,7 +4230,7 @@ export const helpProducts: readonly Product[] = [
       "rest-api"
     ],
     "licenseTier": "esri-website-terms",
-    "verifiedOn": "2026-10-13"
+    "verifiedOn": "2026-12-24"
   },
   {
     "id": "arcgis-storymaps",
@@ -4269,12 +4281,12 @@ export const helpProducts: readonly Product[] = [
         },
         "capability": "website",
         "floor": true,
-        "pagesApprox": 76,
+        "pagesApprox": 78,
         "probe": {
           "url": "https://doc.esri.com/en/arcgis-storymaps/latest/sitemap.xml",
           "expect": "xml",
           "family": "docfx-esri",
-          "minRecords": 38
+          "minRecords": 39
         }
       }
     ],
@@ -4307,7 +4319,7 @@ export const helpProducts: readonly Product[] = [
       "oss-libraries"
     ],
     "licenseTier": "esri-website-terms",
-    "verifiedOn": "2026-10-13"
+    "verifiedOn": "2026-12-24"
   },
   {
     "id": "arcgis-topographic-mapping",
@@ -4397,12 +4409,12 @@ export const helpProducts: readonly Product[] = [
         },
         "capability": "website",
         "floor": true,
-        "pagesApprox": 50,
+        "pagesApprox": 48,
         "probe": {
           "url": "https://doc.esri.com/en/arcgis-topographic-mapping/latest/sitemap.xml",
           "expect": "xml",
           "family": "docfx-esri",
-          "minRecords": 25
+          "minRecords": 24
         },
         "lines": [
           "latest"
@@ -4482,7 +4494,7 @@ export const helpProducts: readonly Product[] = [
     "pitfalls": [],
     "related": [],
     "licenseTier": "esri-website-terms",
-    "verifiedOn": "2026-10-13"
+    "verifiedOn": "2026-12-24"
   },
   {
     "id": "arcgis-urban",
@@ -4532,12 +4544,12 @@ export const helpProducts: readonly Product[] = [
         },
         "capability": "website",
         "floor": true,
-        "pagesApprox": 86,
+        "pagesApprox": 92,
         "probe": {
           "url": "https://doc.esri.com/en/arcgis-urban/latest/sitemap.xml",
           "expect": "xml",
           "family": "docfx-esri",
-          "minRecords": 43
+          "minRecords": 46
         }
       }
     ],
@@ -4570,12 +4582,14 @@ export const helpProducts: readonly Product[] = [
       "urban-api"
     ],
     "licenseTier": "esri-website-terms",
-    "verifiedOn": "2026-10-13"
+    "verifiedOn": "2026-12-24"
   },
   {
     "id": "arcgis-velocity",
     "name": "ArcGIS Velocity",
-    "aliases": [],
+    "aliases": [
+      "velocity"
+    ],
     "category": "product-help",
     "tier": "help",
     "status": "active",
@@ -4616,61 +4630,18 @@ export const helpProducts: readonly Product[] = [
             "ingest",
             "analyze",
             "disseminate-and-notify",
-            "reference"
+            "visualize",
+            "manage-data"
           ]
         },
         "capability": "website",
         "floor": true,
-        "pagesApprox": 167,
+        "pagesApprox": 176,
         "probe": {
           "url": "https://doc.esri.com/en/arcgis-velocity/latest/sitemap.xml",
           "expect": "xml",
           "family": "docfx-esri",
-          "minRecords": 83
-        }
-      },
-      {
-        "id": "saas",
-        "title": "ArcGIS Velocity help (ArcGIS Online, on doc.arcgis.com)",
-        "kinds": [
-          "help"
-        ],
-        "adapter": "legacy-help",
-        "config": {
-          "host": "doc.arcgis.com",
-          "base": "/en/velocity/",
-          "books": [
-            {
-              "path": "analyze"
-            },
-            {
-              "path": "disseminate-and-notify"
-            },
-            {
-              "path": "get-started"
-            },
-            {
-              "path": "ingest"
-            },
-            {
-              "path": "manage-data"
-            },
-            {
-              "path": "reference"
-            },
-            {
-              "path": "visualize"
-            }
-          ]
-        },
-        "capability": "website",
-        "pagesApprox": 163,
-        "probe": {
-          "url": "https://doc.arcgis.com/en/velocity/analyze/flisting.htm",
-          "expect": "html",
-          "family": "legacy-help",
-          "minChars": 200,
-          "mustContain": ".htm"
+          "minRecords": 88
         }
       }
     ],
@@ -4703,7 +4674,7 @@ export const helpProducts: readonly Product[] = [
       "velocity-grpc"
     ],
     "licenseTier": "esri-website-terms",
-    "verifiedOn": "2026-10-13"
+    "verifiedOn": "2026-12-24"
   },
   {
     "id": "arcgis-video-server",
@@ -4855,7 +4826,7 @@ export const helpProducts: readonly Product[] = [
     "pitfalls": [],
     "related": [],
     "licenseTier": "esri-website-terms",
-    "verifiedOn": "2026-10-13"
+    "verifiedOn": "2026-12-24"
   },
   {
     "id": "arcgis-workflow-manager",
@@ -4980,12 +4951,12 @@ export const helpProducts: readonly Product[] = [
         },
         "capability": "website",
         "floor": true,
-        "pagesApprox": 112,
+        "pagesApprox": 114,
         "probe": {
           "url": "https://doc.esri.com/en/arcgis-workflow-manager/latest/sitemap.xml",
           "expect": "xml",
           "family": "docfx-esri",
-          "minRecords": 56
+          "minRecords": 57
         },
         "lines": [
           "latest"
@@ -5108,7 +5079,7 @@ export const helpProducts: readonly Product[] = [
       "workflow-manager-dev"
     ],
     "licenseTier": "esri-website-terms",
-    "verifiedOn": "2026-10-13"
+    "verifiedOn": "2026-12-24"
   },
   {
     "id": "deep-learning-studio",
@@ -5155,12 +5126,12 @@ export const helpProducts: readonly Product[] = [
         },
         "capability": "website",
         "floor": true,
-        "pagesApprox": 15,
+        "pagesApprox": 16,
         "probe": {
           "url": "https://doc.esri.com/en/deep-learning-studio/latest/sitemap.xml",
           "expect": "xml",
           "family": "docfx-esri",
-          "minRecords": 7
+          "minRecords": 8
         }
       }
     ],
@@ -5191,7 +5162,614 @@ export const helpProducts: readonly Product[] = [
     "pitfalls": [],
     "related": [],
     "licenseTier": "esri-website-terms",
-    "verifiedOn": "2026-10-13"
+    "verifiedOn": "2026-12-24"
+  },
+  {
+    "id": "3d-workflows",
+    "name": "3D workflows",
+    "aliases": [
+      "3d"
+    ],
+    "category": "product-help",
+    "tier": "link",
+    "status": "active",
+    "summary": "Help for Esri's 3D workflows: 3D basemaps, city models and the data preparation behind them.",
+    "keywords": [
+      "3d basemap",
+      "city model",
+      "lidar",
+      "buildings"
+    ],
+    "languages": [],
+    "homepage": "https://doc.esri.com/en/3d-workflows/latest/",
+    "packages": [],
+    "repos": [],
+    "lines": [
+      {
+        "id": "latest",
+        "label": "Current",
+        "current": true,
+        "access": "live",
+        "vars": {}
+      }
+    ],
+    "sources": [
+      {
+        "id": "help",
+        "title": "3D workflows help",
+        "kinds": [
+          "help"
+        ],
+        "adapter": "docfx-esri",
+        "config": {
+          "slug": "3d-workflows",
+          "sections": [
+            "content",
+            "visualization",
+            "analysis",
+            "immersive-experiences"
+          ]
+        },
+        "capability": "website",
+        "floor": true,
+        "pagesApprox": 48,
+        "probe": {
+          "url": "https://doc.esri.com/en/3d-workflows/latest/sitemap.xml",
+          "expect": "xml",
+          "family": "docfx-esri",
+          "minRecords": 24
+        }
+      }
+    ],
+    "oracles": [
+      {
+        "type": "docesri-sitemap",
+        "options": {
+          "slug": "3d-workflows"
+        },
+        "provides": [
+          "documented"
+        ]
+      }
+    ],
+    "esearch": {
+      "index": "esri_docs_main_v1",
+      "site": "esri_docs_main",
+      "products": [
+        "3d-workflows"
+      ]
+    },
+    "startHere": [
+      {
+        "title": "3D workflows help",
+        "ref": "https://doc.esri.com/en/3d-workflows/latest/"
+      }
+    ],
+    "pitfalls": [],
+    "related": [],
+    "licenseTier": "esri-website-terms",
+    "verifiedOn": "2026-12-24"
+  },
+  {
+    "id": "business-analyst",
+    "name": "ArcGIS Business Analyst",
+    "aliases": [
+      "arcgis-business-analyst"
+    ],
+    "category": "product-help",
+    "tier": "help",
+    "status": "active",
+    "summary": "Help for the ArcGIS Business Analyst web, mobile and enterprise apps: sites, reports, infographics and demographic data.",
+    "keywords": [
+      "market analysis",
+      "infographic",
+      "report",
+      "demographics",
+      "site selection",
+      "trade area"
+    ],
+    "languages": [],
+    "homepage": "https://doc.esri.com/en/arcgis-business-analyst/latest/",
+    "packages": [],
+    "repos": [],
+    "lines": [
+      {
+        "id": "latest",
+        "label": "Current",
+        "current": true,
+        "access": "live",
+        "vars": {}
+      }
+    ],
+    "sources": [
+      {
+        "id": "help",
+        "title": "ArcGIS Business Analyst help",
+        "kinds": [
+          "help"
+        ],
+        "adapter": "docfx-esri",
+        "config": {
+          "slug": "arcgis-business-analyst",
+          "sections": [
+            "web",
+            "enterprise",
+            "mobile"
+          ]
+        },
+        "capability": "website",
+        "floor": true,
+        "pagesApprox": 106,
+        "probe": {
+          "url": "https://doc.esri.com/en/arcgis-business-analyst/latest/sitemap.xml",
+          "expect": "xml",
+          "family": "docfx-esri",
+          "minRecords": 53
+        }
+      }
+    ],
+    "oracles": [
+      {
+        "type": "docesri-sitemap",
+        "options": {
+          "slug": "arcgis-business-analyst"
+        },
+        "provides": [
+          "documented"
+        ]
+      }
+    ],
+    "esearch": {
+      "index": "esri_docs_main_v1",
+      "site": "esri_docs_main",
+      "products": [
+        "bus-analyst"
+      ]
+    },
+    "startHere": [
+      {
+        "title": "ArcGIS Business Analyst help",
+        "ref": "https://doc.esri.com/en/arcgis-business-analyst/latest/"
+      }
+    ],
+    "pitfalls": [],
+    "related": [],
+    "licenseTier": "esri-website-terms",
+    "verifiedOn": "2026-12-24"
+  },
+  {
+    "id": "esri-demographics",
+    "name": "Esri Demographics",
+    "aliases": [
+      "arcgis-data"
+    ],
+    "category": "product-help",
+    "tier": "link",
+    "status": "active",
+    "summary": "Reference for Esri Demographics and ArcGIS Places data: datasets, variables, vintages and methodology by country.",
+    "keywords": [
+      "demographics",
+      "variables",
+      "census",
+      "tapestry",
+      "places data",
+      "methodology"
+    ],
+    "languages": [],
+    "homepage": "https://doc.esri.com/en/arcgis-data/latest/",
+    "packages": [],
+    "repos": [],
+    "lines": [
+      {
+        "id": "latest",
+        "label": "Current",
+        "current": true,
+        "access": "live",
+        "vars": {}
+      }
+    ],
+    "sources": [
+      {
+        "id": "help",
+        "title": "Esri Demographics help",
+        "kinds": [
+          "help"
+        ],
+        "adapter": "docfx-esri",
+        "config": {
+          "slug": "arcgis-data",
+          "sections": [
+            "get-started",
+            "esri-demographics",
+            "arcgis-places",
+            "reference"
+          ]
+        },
+        "capability": "website",
+        "floor": true,
+        "pagesApprox": 296,
+        "probe": {
+          "url": "https://doc.esri.com/en/arcgis-data/latest/sitemap.xml",
+          "expect": "xml",
+          "family": "docfx-esri",
+          "minRecords": 148
+        }
+      }
+    ],
+    "oracles": [
+      {
+        "type": "docesri-sitemap",
+        "options": {
+          "slug": "arcgis-data"
+        },
+        "provides": [
+          "documented"
+        ]
+      }
+    ],
+    "esearch": {
+      "index": "esri_docs_main_v1",
+      "site": "esri_docs_main",
+      "products": [
+        "arcgis-data"
+      ]
+    },
+    "startHere": [
+      {
+        "title": "Esri Demographics help",
+        "ref": "https://doc.esri.com/en/arcgis-data/latest/"
+      }
+    ],
+    "pitfalls": [],
+    "related": [],
+    "licenseTier": "esri-website-terms",
+    "verifiedOn": "2026-12-24"
+  },
+  {
+    "id": "arcgis-for-excel",
+    "name": "ArcGIS for Excel",
+    "aliases": [
+      "arcgis-excel",
+      "excel"
+    ],
+    "category": "product-help",
+    "tier": "link",
+    "status": "active",
+    "summary": "Help for ArcGIS for Excel: maps and ArcGIS data inside Microsoft Excel workbooks.",
+    "keywords": [
+      "excel",
+      "workbook",
+      "add-in",
+      "microsoft 365"
+    ],
+    "languages": [],
+    "homepage": "https://doc.esri.com/en/arcgis-excel/latest/",
+    "packages": [],
+    "repos": [],
+    "lines": [
+      {
+        "id": "latest",
+        "label": "Current",
+        "current": true,
+        "access": "live",
+        "vars": {}
+      }
+    ],
+    "sources": [
+      {
+        "id": "help",
+        "title": "ArcGIS for Excel help",
+        "kinds": [
+          "help"
+        ],
+        "adapter": "docfx-esri",
+        "config": {
+          "slug": "arcgis-excel",
+          "sections": [
+            "get-started",
+            "workflows"
+          ]
+        },
+        "capability": "website",
+        "floor": true,
+        "pagesApprox": 46,
+        "probe": {
+          "url": "https://doc.esri.com/en/arcgis-excel/latest/sitemap.xml",
+          "expect": "xml",
+          "family": "docfx-esri",
+          "minRecords": 23
+        }
+      }
+    ],
+    "oracles": [
+      {
+        "type": "docesri-sitemap",
+        "options": {
+          "slug": "arcgis-excel"
+        },
+        "provides": [
+          "documented"
+        ]
+      }
+    ],
+    "esearch": {
+      "index": "esri_docs_main_v1",
+      "site": "esri_docs_main",
+      "products": [
+        "arcgis-for-excel"
+      ]
+    },
+    "startHere": [
+      {
+        "title": "ArcGIS for Excel help",
+        "ref": "https://doc.esri.com/en/arcgis-excel/latest/"
+      }
+    ],
+    "pitfalls": [],
+    "related": [],
+    "licenseTier": "esri-website-terms",
+    "verifiedOn": "2026-12-24"
+  },
+  {
+    "id": "field-maps",
+    "name": "ArcGIS Field Maps",
+    "aliases": [
+      "arcgis-field-maps"
+    ],
+    "category": "product-help",
+    "tier": "help",
+    "status": "active",
+    "summary": "Help for ArcGIS Field Maps: map and form configuration, mobile data collection, location sharing and offline areas.",
+    "keywords": [
+      "field maps",
+      "smart form",
+      "offline area",
+      "location sharing",
+      "mobile collection"
+    ],
+    "languages": [],
+    "homepage": "https://doc.esri.com/en/arcgis-field-maps/latest/",
+    "packages": [],
+    "repos": [],
+    "lines": [
+      {
+        "id": "latest",
+        "label": "Current",
+        "current": true,
+        "access": "live",
+        "vars": {}
+      }
+    ],
+    "sources": [
+      {
+        "id": "help",
+        "title": "ArcGIS Field Maps help",
+        "kinds": [
+          "help"
+        ],
+        "adapter": "docfx-esri",
+        "config": {
+          "slug": "arcgis-field-maps",
+          "sections": [
+            "get-started",
+            "prepare-maps",
+            "use-maps"
+          ]
+        },
+        "capability": "website",
+        "floor": true,
+        "pagesApprox": 42,
+        "probe": {
+          "url": "https://doc.esri.com/en/arcgis-field-maps/latest/sitemap.xml",
+          "expect": "xml",
+          "family": "docfx-esri",
+          "minRecords": 21
+        }
+      }
+    ],
+    "oracles": [
+      {
+        "type": "docesri-sitemap",
+        "options": {
+          "slug": "arcgis-field-maps"
+        },
+        "provides": [
+          "documented"
+        ]
+      }
+    ],
+    "esearch": {
+      "index": "esri_docs_main_v1",
+      "site": "esri_docs_main",
+      "products": [
+        "field-maps"
+      ]
+    },
+    "startHere": [
+      {
+        "title": "ArcGIS Field Maps help",
+        "ref": "https://doc.esri.com/en/arcgis-field-maps/latest/"
+      }
+    ],
+    "pitfalls": [],
+    "related": [
+      "oss-libraries"
+    ],
+    "licenseTier": "esri-website-terms",
+    "verifiedOn": "2026-12-24"
+  },
+  {
+    "id": "arcgis-ips",
+    "name": "ArcGIS IPS",
+    "aliases": [
+      "ips"
+    ],
+    "category": "product-help",
+    "tier": "link",
+    "status": "active",
+    "summary": "Help for ArcGIS IPS: indoor positioning with beacons, setup and quality checks.",
+    "keywords": [
+      "indoor positioning",
+      "beacon",
+      "bluetooth",
+      "blue dot"
+    ],
+    "languages": [],
+    "homepage": "https://doc.esri.com/en/arcgis-ips/latest/",
+    "packages": [],
+    "repos": [],
+    "lines": [
+      {
+        "id": "latest",
+        "label": "Current",
+        "current": true,
+        "access": "live",
+        "vars": {}
+      }
+    ],
+    "sources": [
+      {
+        "id": "help",
+        "title": "ArcGIS IPS help",
+        "kinds": [
+          "help"
+        ],
+        "adapter": "docfx-esri",
+        "config": {
+          "slug": "arcgis-ips",
+          "sections": [
+            "get-started",
+            "mobile"
+          ]
+        },
+        "capability": "website",
+        "floor": true,
+        "pagesApprox": 26,
+        "probe": {
+          "url": "https://doc.esri.com/en/arcgis-ips/latest/sitemap.xml",
+          "expect": "xml",
+          "family": "docfx-esri",
+          "minRecords": 13
+        }
+      }
+    ],
+    "oracles": [
+      {
+        "type": "docesri-sitemap",
+        "options": {
+          "slug": "arcgis-ips"
+        },
+        "provides": [
+          "documented"
+        ]
+      }
+    ],
+    "esearch": {
+      "index": "esri_docs_main_v1",
+      "site": "esri_docs_main",
+      "products": [
+        "arcgis-ips"
+      ]
+    },
+    "startHere": [
+      {
+        "title": "ArcGIS IPS help",
+        "ref": "https://doc.esri.com/en/arcgis-ips/latest/"
+      }
+    ],
+    "pitfalls": [],
+    "related": [
+      "arcgis-indoors"
+    ],
+    "licenseTier": "esri-website-terms",
+    "verifiedOn": "2026-12-24"
+  },
+  {
+    "id": "arcgis-linear-referencing",
+    "name": "ArcGIS Linear Referencing",
+    "aliases": [],
+    "category": "product-help",
+    "tier": "link",
+    "status": "active",
+    "summary": "Help for ArcGIS Linear Referencing, the server extension for assets along roads, railways and pipelines.",
+    "keywords": [
+      "linear referencing",
+      "lrs",
+      "roads and highways",
+      "pipeline referencing",
+      "route"
+    ],
+    "languages": [],
+    "homepage": "https://doc.esri.com/en/arcgis-linear-referencing/latest/",
+    "packages": [],
+    "repos": [],
+    "lines": [
+      {
+        "id": "latest",
+        "label": "Current",
+        "current": true,
+        "access": "live",
+        "vars": {}
+      }
+    ],
+    "sources": [
+      {
+        "id": "help",
+        "title": "ArcGIS Linear Referencing help",
+        "kinds": [
+          "help"
+        ],
+        "adapter": "docfx-esri",
+        "config": {
+          "slug": "arcgis-linear-referencing",
+          "sections": [
+            "set-up",
+            "get-started"
+          ]
+        },
+        "capability": "website",
+        "floor": true,
+        "pagesApprox": 9,
+        "probe": {
+          "url": "https://doc.esri.com/en/arcgis-linear-referencing/latest/sitemap.xml",
+          "expect": "xml",
+          "family": "docfx-esri",
+          "minRecords": 4
+        }
+      }
+    ],
+    "oracles": [
+      {
+        "type": "docesri-sitemap",
+        "options": {
+          "slug": "arcgis-linear-referencing"
+        },
+        "provides": [
+          "documented"
+        ]
+      }
+    ],
+    "esearch": {
+      "index": "esri_docs_main_v1",
+      "site": "esri_docs_main",
+      "products": [
+        "linear-referencing"
+      ]
+    },
+    "startHere": [
+      {
+        "title": "ArcGIS Linear Referencing help",
+        "ref": "https://doc.esri.com/en/arcgis-linear-referencing/latest/"
+      }
+    ],
+    "pitfalls": [],
+    "related": [
+      "arcgis-pipeline-referencing",
+      "arcgis-roads-and-highways",
+      "arcgis-enterprise"
+    ],
+    "licenseTier": "esri-website-terms",
+    "verifiedOn": "2026-12-24"
   },
   {
     "id": "arcgis-online",
@@ -5213,7 +5791,7 @@ export const helpProducts: readonly Product[] = [
       "member roles"
     ],
     "languages": [],
-    "homepage": "https://doc.arcgis.com/en/arcgis-online/get-started/",
+    "homepage": "https://doc.esri.com/en/arcgis-online/latest/",
     "packages": [],
     "repos": [],
     "lines": [
@@ -5232,54 +5810,44 @@ export const helpProducts: readonly Product[] = [
         "kinds": [
           "help"
         ],
-        "adapter": "legacy-help",
+        "adapter": "docfx-esri",
         "config": {
-          "host": "doc.arcgis.com",
-          "base": "/en/arcgis-online/",
-          "books": [
-            {
-              "path": "get-started",
-              "tocScript": "/en/arcgis-online/get-started/1893.js"
-            },
-            {
-              "path": "create-maps",
-              "tocScript": "/en/arcgis-online/create-maps/1304.js"
-            },
-            {
-              "path": "manage-data",
-              "tocScript": "/en/arcgis-online/manage-data/2241.js"
-            },
-            {
-              "path": "analyze",
-              "tocScript": "/en/arcgis-online/analyze/1934.js"
-            },
-            {
-              "path": "share-maps",
-              "tocScript": "/en/arcgis-online/share-maps/1303.js"
-            },
-            {
-              "path": "administer"
-            },
-            {
-              "path": "reference"
-            }
+          "slug": "arcgis-online",
+          "sections": [
+            "get-started",
+            "create-maps",
+            "analyze",
+            "share-maps",
+            "manage-data",
+            "administer",
+            "reference"
           ]
         },
         "capability": "website",
         "floor": true,
-        "pagesApprox": 735,
+        "pagesApprox": 746,
         "probe": {
-          "url": "https://doc.arcgis.com/en/arcgis-online/get-started/flisting.htm",
-          "expect": "html",
-          "family": "legacy-help",
-          "minChars": 200,
-          "mustContain": ".htm"
+          "url": "https://doc.esri.com/en/arcgis-online/latest/sitemap.xml",
+          "expect": "xml",
+          "family": "docfx-esri",
+          "minRecords": 373
         }
       }
     ],
-    "oracles": [],
+    "oracles": [
+      {
+        "type": "docesri-sitemap",
+        "options": {
+          "slug": "arcgis-online"
+        },
+        "provides": [
+          "documented"
+        ]
+      }
+    ],
     "esearch": {
-      "site": "arcgis_doc_col",
+      "index": "esri_docs_main_v1",
+      "site": "esri_docs_main",
       "products": [
         "arcgis-online"
       ]
@@ -5287,35 +5855,35 @@ export const helpProducts: readonly Product[] = [
     "startHere": [
       {
         "title": "ArcGIS Online help",
-        "ref": "https://doc.arcgis.com/en/arcgis-online/get-started/"
+        "ref": "https://doc.esri.com/en/arcgis-online/latest/"
       },
       {
         "title": "URL parameters for maps and apps",
-        "ref": "https://doc.arcgis.com/en/arcgis-online/reference/use-url-parameters.htm"
+        "ref": "https://doc.esri.com/en/arcgis-online/latest/reference/use-url-parameters.html"
       },
       {
         "title": "Webhooks",
-        "ref": "https://doc.arcgis.com/en/arcgis-online/reference/webhooks-online.htm"
+        "ref": "https://doc.esri.com/en/arcgis-online/latest/reference/webhooks-online.html"
       },
       {
         "title": "Security settings: allowed origins and trusted servers",
-        "ref": "https://doc.arcgis.com/en/arcgis-online/administer/configure-security.htm"
+        "ref": "https://doc.esri.com/en/arcgis-online/latest/administer/configure-security.html"
       },
       {
         "title": "Register an app and get OAuth credentials",
-        "ref": "https://doc.arcgis.com/en/arcgis-online/manage-data/add-app-url.htm"
+        "ref": "https://doc.esri.com/en/arcgis-online/latest/manage-data/add-app-url.html"
       },
       {
         "title": "Securing hosted layers",
-        "ref": "https://doc.arcgis.com/en/arcgis-online/reference/hosted-service-security.htm"
+        "ref": "https://doc.esri.com/en/arcgis-online/latest/reference/hosted-service-security.html"
       },
       {
         "title": "SQL reference for hosted layers",
-        "ref": "https://doc.arcgis.com/en/arcgis-online/reference/sql-agol.htm"
+        "ref": "https://doc.esri.com/en/arcgis-online/latest/reference/sql-agol.html"
       },
       {
         "title": "Python libraries available in notebooks",
-        "ref": "https://doc.arcgis.com/en/arcgis-online/reference/available-python-libraries.htm"
+        "ref": "https://doc.esri.com/en/arcgis-online/latest/reference/available-python-libraries.html"
       }
     ],
     "pitfalls": [
@@ -5326,26 +5894,27 @@ export const helpProducts: readonly Product[] = [
       "developer-guide"
     ],
     "licenseTier": "esri-website-terms",
-    "verifiedOn": "2026-10-13"
+    "verifiedOn": "2026-12-24"
   },
   {
-    "id": "3d-workflows",
-    "name": "3D workflows",
+    "id": "arcgis-for-power-automate",
+    "name": "ArcGIS for Power Automate",
     "aliases": [
-      "3d"
+      "arcgis-power-automate",
+      "power-automate"
     ],
     "category": "product-help",
     "tier": "link",
     "status": "active",
-    "summary": "Help for Esri's 3D workflows: 3D basemaps, city models and the data preparation behind them.",
+    "summary": "Help for ArcGIS for Power Automate: ArcGIS triggers and actions in Microsoft Power Automate flows.",
     "keywords": [
-      "3d basemap",
-      "city model",
-      "lidar",
-      "buildings"
+      "power automate",
+      "connector",
+      "flow",
+      "trigger"
     ],
     "languages": [],
-    "homepage": "https://doc.arcgis.com/en/3d/workflows/analysis/",
+    "homepage": "https://doc.esri.com/en/arcgis-power-automate/latest/",
     "packages": [],
     "repos": [],
     "lines": [
@@ -5360,66 +5929,489 @@ export const helpProducts: readonly Product[] = [
     "sources": [
       {
         "id": "help",
-        "title": "3D workflows help",
+        "title": "ArcGIS for Power Automate help",
         "kinds": [
           "help"
         ],
-        "adapter": "legacy-help",
+        "adapter": "docfx-esri",
         "config": {
-          "host": "doc.arcgis.com",
-          "base": "/en/3d/",
-          "books": [
-            {
-              "path": "workflows/analysis",
-              "tocScript": "/en/3d/workflows/analysis/3309.js"
-            },
-            {
-              "path": "workflows/content",
-              "tocScript": "/en/3d/workflows/content/3308.js"
-            },
-            {
-              "path": "workflows/help",
-              "tocScript": "/en/3d/workflows/help/3287.js"
-            },
-            {
-              "path": "workflows/immersive-experiences",
-              "tocScript": "/en/3d/workflows/immersive-experiences/3307.js"
-            },
-            {
-              "path": "workflows/visualization",
-              "tocScript": "/en/3d/workflows/visualization/3306.js"
-            }
+          "slug": "arcgis-power-automate",
+          "sections": [
+            "get-started",
+            "automate"
           ]
         },
         "capability": "website",
         "floor": true,
-        "pagesApprox": 47,
+        "pagesApprox": 35,
         "probe": {
-          "url": "https://doc.arcgis.com/en/3d/workflows/analysis/flisting.htm",
-          "expect": "html",
-          "family": "legacy-help",
-          "minChars": 200,
-          "mustContain": ".htm"
+          "url": "https://doc.esri.com/en/arcgis-power-automate/latest/sitemap.xml",
+          "expect": "xml",
+          "family": "docfx-esri",
+          "minRecords": 17
         }
       }
     ],
-    "oracles": [],
+    "oracles": [
+      {
+        "type": "docesri-sitemap",
+        "options": {
+          "slug": "arcgis-power-automate"
+        },
+        "provides": [
+          "documented"
+        ]
+      }
+    ],
     "esearch": {
-      "site": "arcgis_doc_col",
+      "index": "esri_docs_main_v1",
+      "site": "esri_docs_main",
       "products": [
-        "3d-workflows"
+        "arcgis-power-automate"
       ]
     },
     "startHere": [
       {
-        "title": "3D workflows help",
-        "ref": "https://doc.arcgis.com/en/3d/workflows/analysis/"
+        "title": "ArcGIS for Power Automate help",
+        "ref": "https://doc.esri.com/en/arcgis-power-automate/latest/"
       }
     ],
     "pitfalls": [],
     "related": [],
     "licenseTier": "esri-website-terms",
-    "verifiedOn": "2026-10-13"
+    "verifiedOn": "2026-12-24"
+  },
+  {
+    "id": "arcgis-for-power-bi",
+    "name": "ArcGIS for Power BI",
+    "aliases": [
+      "arcgis-power-bi",
+      "power-bi"
+    ],
+    "category": "product-help",
+    "tier": "link",
+    "status": "active",
+    "summary": "Help for ArcGIS for Power BI: the ArcGIS map visual in Microsoft Power BI reports.",
+    "keywords": [
+      "power bi",
+      "visual",
+      "report",
+      "reference layer"
+    ],
+    "languages": [],
+    "homepage": "https://doc.esri.com/en/arcgis-power-bi/latest/",
+    "packages": [],
+    "repos": [],
+    "lines": [
+      {
+        "id": "latest",
+        "label": "Current",
+        "current": true,
+        "access": "live",
+        "vars": {}
+      }
+    ],
+    "sources": [
+      {
+        "id": "help",
+        "title": "ArcGIS for Power BI help",
+        "kinds": [
+          "help"
+        ],
+        "adapter": "docfx-esri",
+        "config": {
+          "slug": "arcgis-power-bi",
+          "sections": [
+            "get-started",
+            "workflows"
+          ]
+        },
+        "capability": "website",
+        "floor": true,
+        "pagesApprox": 58,
+        "probe": {
+          "url": "https://doc.esri.com/en/arcgis-power-bi/latest/sitemap.xml",
+          "expect": "xml",
+          "family": "docfx-esri",
+          "minRecords": 29
+        }
+      }
+    ],
+    "oracles": [
+      {
+        "type": "docesri-sitemap",
+        "options": {
+          "slug": "arcgis-power-bi"
+        },
+        "provides": [
+          "documented"
+        ]
+      }
+    ],
+    "esearch": {
+      "index": "esri_docs_main_v1",
+      "site": "esri_docs_main",
+      "products": [
+        "power-bi"
+      ]
+    },
+    "startHere": [
+      {
+        "title": "ArcGIS for Power BI help",
+        "ref": "https://doc.esri.com/en/arcgis-power-bi/latest/"
+      }
+    ],
+    "pitfalls": [],
+    "related": [],
+    "licenseTier": "esri-website-terms",
+    "verifiedOn": "2026-12-24"
+  },
+  {
+    "id": "arcgis-pro-assistant",
+    "name": "ArcGIS Pro assistant",
+    "aliases": [],
+    "category": "product-help",
+    "tier": "link",
+    "status": "active",
+    "summary": "Help for the AI assistant in ArcGIS Pro: setup, prompts, supported actions and limits.",
+    "keywords": [
+      "ai assistant",
+      "pro assistant",
+      "generative ai",
+      "prompt"
+    ],
+    "languages": [],
+    "homepage": "https://doc.esri.com/en/arcgis-pro-assistant/latest/",
+    "packages": [],
+    "repos": [],
+    "lines": [
+      {
+        "id": "latest",
+        "label": "Current",
+        "current": true,
+        "access": "live",
+        "vars": {}
+      }
+    ],
+    "sources": [
+      {
+        "id": "help",
+        "title": "ArcGIS Pro assistant help",
+        "kinds": [
+          "help"
+        ],
+        "adapter": "docfx-esri",
+        "config": {
+          "slug": "arcgis-pro-assistant",
+          "sections": [
+            "get-started"
+          ]
+        },
+        "capability": "website",
+        "floor": true,
+        "pagesApprox": 14,
+        "probe": {
+          "url": "https://doc.esri.com/en/arcgis-pro-assistant/latest/sitemap.xml",
+          "expect": "xml",
+          "family": "docfx-esri",
+          "minRecords": 7
+        }
+      }
+    ],
+    "oracles": [
+      {
+        "type": "docesri-sitemap",
+        "options": {
+          "slug": "arcgis-pro-assistant"
+        },
+        "provides": [
+          "documented"
+        ]
+      }
+    ],
+    "esearch": {
+      "index": "esri_docs_main_v1",
+      "site": "esri_docs_main",
+      "products": [
+        "pro-assistant"
+      ]
+    },
+    "startHere": [
+      {
+        "title": "ArcGIS Pro assistant help",
+        "ref": "https://doc.esri.com/en/arcgis-pro-assistant/latest/"
+      }
+    ],
+    "pitfalls": [],
+    "related": [
+      "arcgis-pro",
+      "ai-agents"
+    ],
+    "licenseTier": "esri-website-terms",
+    "verifiedOn": "2026-12-24"
+  },
+  {
+    "id": "arcgis-for-sharepoint",
+    "name": "ArcGIS for SharePoint",
+    "aliases": [
+      "arcgis-sharepoint",
+      "sharepoint"
+    ],
+    "category": "product-help",
+    "tier": "link",
+    "status": "active",
+    "summary": "Help for ArcGIS for SharePoint: map web parts and geotagged documents in Microsoft SharePoint.",
+    "keywords": [
+      "sharepoint",
+      "web part",
+      "geotag",
+      "document library"
+    ],
+    "languages": [],
+    "homepage": "https://doc.esri.com/en/arcgis-sharepoint/latest/",
+    "packages": [],
+    "repos": [],
+    "lines": [
+      {
+        "id": "latest",
+        "label": "Current",
+        "current": true,
+        "access": "live",
+        "vars": {}
+      }
+    ],
+    "sources": [
+      {
+        "id": "help",
+        "title": "ArcGIS for SharePoint help",
+        "kinds": [
+          "help"
+        ],
+        "adapter": "docfx-esri",
+        "config": {
+          "slug": "arcgis-sharepoint",
+          "sections": [
+            "get-started",
+            "workflows"
+          ]
+        },
+        "capability": "website",
+        "floor": true,
+        "pagesApprox": 54,
+        "probe": {
+          "url": "https://doc.esri.com/en/arcgis-sharepoint/latest/sitemap.xml",
+          "expect": "xml",
+          "family": "docfx-esri",
+          "minRecords": 27
+        }
+      }
+    ],
+    "oracles": [
+      {
+        "type": "docesri-sitemap",
+        "options": {
+          "slug": "arcgis-sharepoint"
+        },
+        "provides": [
+          "documented"
+        ]
+      }
+    ],
+    "esearch": {
+      "index": "esri_docs_main_v1",
+      "site": "esri_docs_main",
+      "products": [
+        "esri-maps-sharepoint"
+      ]
+    },
+    "startHere": [
+      {
+        "title": "ArcGIS for SharePoint help",
+        "ref": "https://doc.esri.com/en/arcgis-sharepoint/latest/"
+      }
+    ],
+    "pitfalls": [],
+    "related": [],
+    "licenseTier": "esri-website-terms",
+    "verifiedOn": "2026-12-24"
+  },
+  {
+    "id": "survey123",
+    "name": "ArcGIS Survey123",
+    "aliases": [
+      "arcgis-survey123"
+    ],
+    "category": "product-help",
+    "tier": "help",
+    "status": "active",
+    "summary": "Help for ArcGIS Survey123: XLSForm authoring, Survey123 Connect, the web designer, the field app, reports and webhooks.",
+    "keywords": [
+      "survey",
+      "xlsform",
+      "connect",
+      "pulldata",
+      "form",
+      "report template",
+      "webhook"
+    ],
+    "languages": [],
+    "homepage": "https://doc.esri.com/en/arcgis-survey123/latest/",
+    "packages": [],
+    "repos": [],
+    "lines": [
+      {
+        "id": "latest",
+        "label": "Current",
+        "current": true,
+        "access": "live",
+        "vars": {}
+      }
+    ],
+    "sources": [
+      {
+        "id": "help",
+        "title": "ArcGIS Survey123 help",
+        "kinds": [
+          "help"
+        ],
+        "adapter": "docfx-esri",
+        "config": {
+          "slug": "arcgis-survey123",
+          "sections": [
+            "get-started",
+            "create",
+            "capture",
+            "analyze"
+          ]
+        },
+        "capability": "website",
+        "floor": true,
+        "pagesApprox": 146,
+        "probe": {
+          "url": "https://doc.esri.com/en/arcgis-survey123/latest/sitemap.xml",
+          "expect": "xml",
+          "family": "docfx-esri",
+          "minRecords": 73
+        }
+      }
+    ],
+    "oracles": [
+      {
+        "type": "docesri-sitemap",
+        "options": {
+          "slug": "arcgis-survey123"
+        },
+        "provides": [
+          "documented"
+        ]
+      }
+    ],
+    "esearch": {
+      "index": "esri_docs_main_v1",
+      "site": "esri_docs_main",
+      "products": [
+        "survey123"
+      ]
+    },
+    "startHere": [
+      {
+        "title": "ArcGIS Survey123 help",
+        "ref": "https://doc.esri.com/en/arcgis-survey123/latest/"
+      }
+    ],
+    "pitfalls": [
+      "Embedding the web form and the report REST API are documented in the developer product, survey123-dev."
+    ],
+    "related": [
+      "survey123-dev"
+    ],
+    "licenseTier": "esri-website-terms",
+    "verifiedOn": "2026-12-24"
+  },
+  {
+    "id": "arcgis-for-teams",
+    "name": "ArcGIS for Teams",
+    "aliases": [
+      "arcgis-teams",
+      "teams"
+    ],
+    "category": "product-help",
+    "tier": "link",
+    "status": "active",
+    "summary": "Help for ArcGIS for Teams: sharing and viewing ArcGIS maps in Microsoft Teams.",
+    "keywords": [
+      "microsoft teams",
+      "channel",
+      "tab",
+      "share map"
+    ],
+    "languages": [],
+    "homepage": "https://doc.esri.com/en/arcgis-teams/latest/",
+    "packages": [],
+    "repos": [],
+    "lines": [
+      {
+        "id": "latest",
+        "label": "Current",
+        "current": true,
+        "access": "live",
+        "vars": {}
+      }
+    ],
+    "sources": [
+      {
+        "id": "help",
+        "title": "ArcGIS for Teams help",
+        "kinds": [
+          "help"
+        ],
+        "adapter": "docfx-esri",
+        "config": {
+          "slug": "arcgis-teams",
+          "sections": [
+            "get-started",
+            "workflows"
+          ]
+        },
+        "capability": "website",
+        "floor": true,
+        "pagesApprox": 35,
+        "probe": {
+          "url": "https://doc.esri.com/en/arcgis-teams/latest/sitemap.xml",
+          "expect": "xml",
+          "family": "docfx-esri",
+          "minRecords": 17
+        }
+      }
+    ],
+    "oracles": [
+      {
+        "type": "docesri-sitemap",
+        "options": {
+          "slug": "arcgis-teams"
+        },
+        "provides": [
+          "documented"
+        ]
+      }
+    ],
+    "esearch": {
+      "index": "esri_docs_main_v1",
+      "site": "esri_docs_main",
+      "products": [
+        "arcgis-for-teams"
+      ]
+    },
+    "startHere": [
+      {
+        "title": "ArcGIS for Teams help",
+        "ref": "https://doc.esri.com/en/arcgis-teams/latest/"
+      }
+    ],
+    "pitfalls": [],
+    "related": [],
+    "licenseTier": "esri-website-terms",
+    "verifiedOn": "2026-12-24"
   },
   {
     "id": "arcgis-earth",
@@ -5512,7 +6504,7 @@ export const helpProducts: readonly Product[] = [
       "earth-automation-api"
     ],
     "licenseTier": "esri-website-terms",
-    "verifiedOn": "2026-10-13"
+    "verifiedOn": "2026-12-24"
   },
   {
     "id": "arcgis-solutions",
@@ -5606,7 +6598,7 @@ export const helpProducts: readonly Product[] = [
       "oss-libraries"
     ],
     "licenseTier": "esri-website-terms",
-    "verifiedOn": "2026-10-13"
+    "verifiedOn": "2026-12-24"
   },
   {
     "id": "arcgis-for-autocad",
@@ -5697,417 +6689,7 @@ export const helpProducts: readonly Product[] = [
       "autocad-api"
     ],
     "licenseTier": "esri-website-terms",
-    "verifiedOn": "2026-10-13"
-  },
-  {
-    "id": "arcgis-for-excel",
-    "name": "ArcGIS for Excel",
-    "aliases": [
-      "excel"
-    ],
-    "category": "product-help",
-    "tier": "link",
-    "status": "active",
-    "summary": "Help for ArcGIS for Excel: maps and ArcGIS data inside Microsoft Excel workbooks.",
-    "keywords": [
-      "excel",
-      "workbook",
-      "add-in",
-      "microsoft 365"
-    ],
-    "languages": [],
-    "homepage": "https://doc.arcgis.com/en/excel/latest/get-started/",
-    "packages": [],
-    "repos": [],
-    "lines": [
-      {
-        "id": "latest",
-        "label": "Current",
-        "current": true,
-        "access": "live",
-        "vars": {}
-      }
-    ],
-    "sources": [
-      {
-        "id": "help",
-        "title": "ArcGIS for Excel help",
-        "kinds": [
-          "help"
-        ],
-        "adapter": "legacy-help",
-        "config": {
-          "host": "doc.arcgis.com",
-          "base": "/en/excel/latest/",
-          "books": [
-            {
-              "path": "get-started",
-              "tocScript": "/en/excel/latest/get-started/3641.js"
-            },
-            {
-              "path": "workflows",
-              "tocScript": "/en/excel/latest/workflows/3642.js"
-            }
-          ]
-        },
-        "capability": "website",
-        "floor": true,
-        "pagesApprox": 45,
-        "probe": {
-          "url": "https://doc.arcgis.com/en/excel/latest/get-started/flisting.htm",
-          "expect": "html",
-          "family": "legacy-help",
-          "minChars": 200,
-          "mustContain": ".htm"
-        }
-      }
-    ],
-    "oracles": [],
-    "esearch": {
-      "site": "arcgis_doc_col",
-      "products": [
-        "arcgis-for-excel"
-      ],
-      "keepUrl": "/latest/"
-    },
-    "startHere": [
-      {
-        "title": "ArcGIS for Excel help",
-        "ref": "https://doc.arcgis.com/en/excel/latest/get-started/"
-      }
-    ],
-    "pitfalls": [],
-    "related": [],
-    "licenseTier": "esri-website-terms",
-    "verifiedOn": "2026-10-13"
-  },
-  {
-    "id": "arcgis-for-power-automate",
-    "name": "ArcGIS for Power Automate",
-    "aliases": [
-      "power-automate"
-    ],
-    "category": "product-help",
-    "tier": "link",
-    "status": "active",
-    "summary": "Help for ArcGIS for Power Automate: ArcGIS triggers and actions in Microsoft Power Automate flows.",
-    "keywords": [
-      "power automate",
-      "connector",
-      "flow",
-      "trigger"
-    ],
-    "languages": [],
-    "homepage": "https://doc.arcgis.com/en/power-automate/latest/automate/",
-    "packages": [],
-    "repos": [],
-    "lines": [
-      {
-        "id": "latest",
-        "label": "Current",
-        "current": true,
-        "access": "live",
-        "vars": {}
-      }
-    ],
-    "sources": [
-      {
-        "id": "help",
-        "title": "ArcGIS for Power Automate help",
-        "kinds": [
-          "help"
-        ],
-        "adapter": "legacy-help",
-        "config": {
-          "host": "doc.arcgis.com",
-          "base": "/en/power-automate/latest/",
-          "books": [
-            {
-              "path": "automate",
-              "tocScript": "/en/power-automate/latest/automate/3637.js"
-            },
-            {
-              "path": "get-started",
-              "tocScript": "/en/power-automate/latest/get-started/3638.js"
-            }
-          ]
-        },
-        "capability": "website",
-        "floor": true,
-        "pagesApprox": 32,
-        "probe": {
-          "url": "https://doc.arcgis.com/en/power-automate/latest/automate/flisting.htm",
-          "expect": "html",
-          "family": "legacy-help",
-          "minChars": 200,
-          "mustContain": ".htm"
-        }
-      }
-    ],
-    "oracles": [],
-    "esearch": {
-      "site": "arcgis_doc_col",
-      "products": [
-        "arcgis-for-power-automate"
-      ],
-      "keepUrl": "/latest/"
-    },
-    "startHere": [
-      {
-        "title": "ArcGIS for Power Automate help",
-        "ref": "https://doc.arcgis.com/en/power-automate/latest/automate/"
-      }
-    ],
-    "pitfalls": [],
-    "related": [],
-    "licenseTier": "esri-website-terms",
-    "verifiedOn": "2026-10-13"
-  },
-  {
-    "id": "arcgis-for-power-bi",
-    "name": "ArcGIS for Power BI",
-    "aliases": [
-      "power-bi"
-    ],
-    "category": "product-help",
-    "tier": "link",
-    "status": "active",
-    "summary": "Help for ArcGIS for Power BI: the ArcGIS map visual in Microsoft Power BI reports.",
-    "keywords": [
-      "power bi",
-      "visual",
-      "report",
-      "reference layer"
-    ],
-    "languages": [],
-    "homepage": "https://doc.arcgis.com/en/power-bi/latest/get-started/",
-    "packages": [],
-    "repos": [],
-    "lines": [
-      {
-        "id": "latest",
-        "label": "Current",
-        "current": true,
-        "access": "live",
-        "vars": {}
-      }
-    ],
-    "sources": [
-      {
-        "id": "help",
-        "title": "ArcGIS for Power BI help",
-        "kinds": [
-          "help"
-        ],
-        "adapter": "legacy-help",
-        "config": {
-          "host": "doc.arcgis.com",
-          "base": "/en/power-bi/latest/",
-          "books": [
-            {
-              "path": "get-started",
-              "tocScript": "/en/power-bi/latest/get-started/3639.js"
-            },
-            {
-              "path": "workflows",
-              "tocScript": "/en/power-bi/latest/workflows/3640.js"
-            }
-          ]
-        },
-        "capability": "website",
-        "floor": true,
-        "pagesApprox": 54,
-        "probe": {
-          "url": "https://doc.arcgis.com/en/power-bi/latest/get-started/flisting.htm",
-          "expect": "html",
-          "family": "legacy-help",
-          "minChars": 200,
-          "mustContain": ".htm"
-        }
-      }
-    ],
-    "oracles": [],
-    "esearch": {
-      "site": "arcgis_doc_col",
-      "products": [
-        "arcgis-for-power-bi"
-      ],
-      "keepUrl": "/latest/"
-    },
-    "startHere": [
-      {
-        "title": "ArcGIS for Power BI help",
-        "ref": "https://doc.arcgis.com/en/power-bi/latest/get-started/"
-      }
-    ],
-    "pitfalls": [],
-    "related": [],
-    "licenseTier": "esri-website-terms",
-    "verifiedOn": "2026-10-13"
-  },
-  {
-    "id": "arcgis-for-sharepoint",
-    "name": "ArcGIS for SharePoint",
-    "aliases": [
-      "sharepoint"
-    ],
-    "category": "product-help",
-    "tier": "link",
-    "status": "active",
-    "summary": "Help for ArcGIS for SharePoint: map web parts and geotagged documents in Microsoft SharePoint.",
-    "keywords": [
-      "sharepoint",
-      "web part",
-      "geotag",
-      "document library"
-    ],
-    "languages": [],
-    "homepage": "https://doc.arcgis.com/en/sharepoint/latest/get-started/",
-    "packages": [],
-    "repos": [],
-    "lines": [
-      {
-        "id": "latest",
-        "label": "Current",
-        "current": true,
-        "access": "live",
-        "vars": {}
-      }
-    ],
-    "sources": [
-      {
-        "id": "help",
-        "title": "ArcGIS for SharePoint help",
-        "kinds": [
-          "help"
-        ],
-        "adapter": "legacy-help",
-        "config": {
-          "host": "doc.arcgis.com",
-          "base": "/en/sharepoint/latest/",
-          "books": [
-            {
-              "path": "get-started",
-              "tocScript": "/en/sharepoint/latest/get-started/3632.js"
-            },
-            {
-              "path": "workflows",
-              "tocScript": "/en/sharepoint/latest/workflows/3633.js"
-            }
-          ]
-        },
-        "capability": "website",
-        "floor": true,
-        "pagesApprox": 52,
-        "probe": {
-          "url": "https://doc.arcgis.com/en/sharepoint/latest/get-started/flisting.htm",
-          "expect": "html",
-          "family": "legacy-help",
-          "minChars": 200,
-          "mustContain": ".htm"
-        }
-      }
-    ],
-    "oracles": [],
-    "esearch": {
-      "site": "arcgis_doc_col",
-      "products": [
-        "arcgis-for-sharepoint"
-      ],
-      "keepUrl": "/latest/"
-    },
-    "startHere": [
-      {
-        "title": "ArcGIS for SharePoint help",
-        "ref": "https://doc.arcgis.com/en/sharepoint/latest/get-started/"
-      }
-    ],
-    "pitfalls": [],
-    "related": [],
-    "licenseTier": "esri-website-terms",
-    "verifiedOn": "2026-10-13"
-  },
-  {
-    "id": "arcgis-for-teams",
-    "name": "ArcGIS for Teams",
-    "aliases": [
-      "teams"
-    ],
-    "category": "product-help",
-    "tier": "link",
-    "status": "active",
-    "summary": "Help for ArcGIS for Teams: sharing and viewing ArcGIS maps in Microsoft Teams.",
-    "keywords": [
-      "microsoft teams",
-      "channel",
-      "tab",
-      "share map"
-    ],
-    "languages": [],
-    "homepage": "https://doc.arcgis.com/en/teams/latest/get-started/",
-    "packages": [],
-    "repos": [],
-    "lines": [
-      {
-        "id": "latest",
-        "label": "Current",
-        "current": true,
-        "access": "live",
-        "vars": {}
-      }
-    ],
-    "sources": [
-      {
-        "id": "help",
-        "title": "ArcGIS for Teams help",
-        "kinds": [
-          "help"
-        ],
-        "adapter": "legacy-help",
-        "config": {
-          "host": "doc.arcgis.com",
-          "base": "/en/teams/latest/",
-          "books": [
-            {
-              "path": "get-started",
-              "tocScript": "/en/teams/latest/get-started/3635.js"
-            },
-            {
-              "path": "workflows",
-              "tocScript": "/en/teams/latest/workflows/3636.js"
-            }
-          ]
-        },
-        "capability": "website",
-        "floor": true,
-        "pagesApprox": 33,
-        "probe": {
-          "url": "https://doc.arcgis.com/en/teams/latest/get-started/flisting.htm",
-          "expect": "html",
-          "family": "legacy-help",
-          "minChars": 200,
-          "mustContain": ".htm"
-        }
-      }
-    ],
-    "oracles": [],
-    "esearch": {
-      "site": "arcgis_doc_col",
-      "products": [
-        "arcgis-for-teams"
-      ],
-      "keepUrl": "/latest/"
-    },
-    "startHere": [
-      {
-        "title": "ArcGIS for Teams help",
-        "ref": "https://doc.arcgis.com/en/teams/latest/get-started/"
-      }
-    ],
-    "pitfalls": [],
-    "related": [],
-    "licenseTier": "esri-website-terms",
-    "verifiedOn": "2026-10-13"
+    "verifiedOn": "2026-12-24"
   },
   {
     "id": "geoplanner",
@@ -6187,190 +6769,7 @@ export const helpProducts: readonly Product[] = [
     "pitfalls": [],
     "related": [],
     "licenseTier": "esri-website-terms",
-    "verifiedOn": "2026-10-13"
-  },
-  {
-    "id": "arcgis-ips",
-    "name": "ArcGIS IPS",
-    "aliases": [
-      "ips"
-    ],
-    "category": "product-help",
-    "tier": "link",
-    "status": "active",
-    "summary": "Help for ArcGIS IPS: indoor positioning with beacons, setup and quality checks.",
-    "keywords": [
-      "indoor positioning",
-      "beacon",
-      "bluetooth",
-      "blue dot"
-    ],
-    "languages": [],
-    "homepage": "https://doc.arcgis.com/en/ips/latest/android/mobile/",
-    "packages": [],
-    "repos": [],
-    "lines": [
-      {
-        "id": "latest",
-        "label": "Current",
-        "current": true,
-        "access": "live",
-        "vars": {}
-      }
-    ],
-    "sources": [
-      {
-        "id": "help",
-        "title": "ArcGIS IPS help",
-        "kinds": [
-          "help"
-        ],
-        "adapter": "legacy-help",
-        "config": {
-          "host": "doc.arcgis.com",
-          "base": "/en/ips/latest/",
-          "books": [
-            {
-              "path": "android/mobile",
-              "tocScript": "/en/ips/latest/android/mobile/2905.js"
-            },
-            {
-              "path": "get-started",
-              "tocScript": "/en/ips/latest/get-started/2915.js"
-            },
-            {
-              "path": "ios/mobile",
-              "tocScript": "/en/ips/latest/ios/mobile/2904.js"
-            }
-          ]
-        },
-        "capability": "website",
-        "floor": true,
-        "pagesApprox": 38,
-        "probe": {
-          "url": "https://doc.arcgis.com/en/ips/latest/android/mobile/flisting.htm",
-          "expect": "html",
-          "family": "legacy-help",
-          "minChars": 200,
-          "mustContain": ".htm"
-        }
-      }
-    ],
-    "oracles": [],
-    "esearch": {
-      "site": "arcgis_doc_col",
-      "products": [
-        "arcgis-ips",
-        "arcgis-ips-android",
-        "arcgis-ips-ios"
-      ],
-      "keepUrl": "/latest/"
-    },
-    "startHere": [
-      {
-        "title": "ArcGIS IPS help",
-        "ref": "https://doc.arcgis.com/en/ips/latest/android/mobile/"
-      }
-    ],
-    "pitfalls": [],
-    "related": [
-      "arcgis-indoors"
-    ],
-    "licenseTier": "esri-website-terms",
-    "verifiedOn": "2026-10-13"
-  },
-  {
-    "id": "business-analyst",
-    "name": "ArcGIS Business Analyst",
-    "aliases": [],
-    "category": "product-help",
-    "tier": "help",
-    "status": "active",
-    "summary": "Help for the ArcGIS Business Analyst web, mobile and enterprise apps: sites, reports, infographics and demographic data.",
-    "keywords": [
-      "market analysis",
-      "infographic",
-      "report",
-      "demographics",
-      "site selection",
-      "trade area"
-    ],
-    "languages": [],
-    "homepage": "https://doc.arcgis.com/en/business-analyst/desktop/",
-    "packages": [],
-    "repos": [],
-    "lines": [
-      {
-        "id": "latest",
-        "label": "Current",
-        "current": true,
-        "access": "live",
-        "vars": {}
-      }
-    ],
-    "sources": [
-      {
-        "id": "help",
-        "title": "ArcGIS Business Analyst help",
-        "kinds": [
-          "help"
-        ],
-        "adapter": "legacy-help",
-        "config": {
-          "host": "doc.arcgis.com",
-          "base": "/en/business-analyst/",
-          "books": [
-            {
-              "path": "desktop",
-              "tocScript": "/en/business-analyst/desktop/1799.js"
-            },
-            {
-              "path": "enterprise/latest/linux",
-              "tocScript": "/en/business-analyst/enterprise/12.1/linux/2800.js"
-            },
-            {
-              "path": "enterprise/latest/windows",
-              "tocScript": "/en/business-analyst/enterprise/12.1/windows/259.js"
-            },
-            {
-              "path": "mobile",
-              "tocScript": "/en/business-analyst/mobile/1660.js"
-            },
-            {
-              "path": "web",
-              "tocScript": "/en/business-analyst/web/2034.js"
-            }
-          ]
-        },
-        "capability": "website",
-        "floor": true,
-        "pagesApprox": 114,
-        "probe": {
-          "url": "https://doc.arcgis.com/en/business-analyst/desktop/flisting.htm",
-          "expect": "html",
-          "family": "legacy-help",
-          "minChars": 200,
-          "mustContain": ".htm"
-        }
-      }
-    ],
-    "oracles": [],
-    "esearch": {
-      "site": "arcgis_doc_col",
-      "products": [
-        "bus-analyst-online"
-      ]
-    },
-    "startHere": [
-      {
-        "title": "ArcGIS Business Analyst help",
-        "ref": "https://doc.arcgis.com/en/business-analyst/desktop/"
-      }
-    ],
-    "pitfalls": [],
-    "related": [],
-    "licenseTier": "esri-website-terms",
-    "verifiedOn": "2026-10-13"
+    "verifiedOn": "2026-12-24"
   },
   {
     "id": "collector-classic",
@@ -6409,7 +6808,7 @@ export const helpProducts: readonly Product[] = [
     "pitfalls": [],
     "related": [],
     "licenseTier": "esri-website-terms",
-    "verifiedOn": "2026-10-13"
+    "verifiedOn": "2026-12-24"
   },
   {
     "id": "data-appliance",
@@ -6501,97 +6900,7 @@ export const helpProducts: readonly Product[] = [
     "pitfalls": [],
     "related": [],
     "licenseTier": "esri-website-terms",
-    "verifiedOn": "2026-10-13"
-  },
-  {
-    "id": "esri-demographics",
-    "name": "Esri Demographics",
-    "aliases": [],
-    "category": "product-help",
-    "tier": "link",
-    "status": "active",
-    "summary": "Reference for Esri Demographics and ArcGIS Places data: datasets, variables, vintages and methodology by country.",
-    "keywords": [
-      "demographics",
-      "variables",
-      "census",
-      "tapestry",
-      "places data",
-      "methodology"
-    ],
-    "languages": [],
-    "homepage": "https://doc.arcgis.com/en/esri-demographics/latest/arcgis-places/",
-    "packages": [],
-    "repos": [],
-    "lines": [
-      {
-        "id": "latest",
-        "label": "Current",
-        "current": true,
-        "access": "live",
-        "vars": {}
-      }
-    ],
-    "sources": [
-      {
-        "id": "help",
-        "title": "Esri Demographics help",
-        "kinds": [
-          "help"
-        ],
-        "adapter": "legacy-help",
-        "config": {
-          "host": "doc.arcgis.com",
-          "base": "/en/esri-demographics/latest/",
-          "books": [
-            {
-              "path": "arcgis-places",
-              "tocScript": "/en/esri-demographics/latest/arcgis-places/3611.js"
-            },
-            {
-              "path": "esri-demographics",
-              "tocScript": "/en/esri-demographics/latest/esri-demographics/3612.js"
-            },
-            {
-              "path": "get-started",
-              "tocScript": "/en/esri-demographics/latest/get-started/3035.js"
-            },
-            {
-              "path": "reference",
-              "tocScript": "/en/esri-demographics/latest/reference/1528.js"
-            }
-          ]
-        },
-        "capability": "website",
-        "floor": true,
-        "pagesApprox": 285,
-        "probe": {
-          "url": "https://doc.arcgis.com/en/esri-demographics/latest/arcgis-places/flisting.htm",
-          "expect": "html",
-          "family": "legacy-help",
-          "minChars": 200,
-          "mustContain": ".htm"
-        }
-      }
-    ],
-    "oracles": [],
-    "esearch": {
-      "site": "arcgis_doc_col",
-      "products": [
-        "esri-demographics"
-      ],
-      "keepUrl": "/latest/"
-    },
-    "startHere": [
-      {
-        "title": "Esri Demographics help",
-        "ref": "https://doc.arcgis.com/en/esri-demographics/latest/arcgis-places/"
-      }
-    ],
-    "pitfalls": [],
-    "related": [],
-    "licenseTier": "esri-website-terms",
-    "verifiedOn": "2026-10-13"
+    "verifiedOn": "2026-12-24"
   },
   {
     "id": "redistricting",
@@ -6685,7 +6994,7 @@ export const helpProducts: readonly Product[] = [
     "pitfalls": [],
     "related": [],
     "licenseTier": "esri-website-terms",
-    "verifiedOn": "2026-10-13"
+    "verifiedOn": "2026-12-24"
   },
   {
     "id": "experience-builder-help",
@@ -6774,7 +7083,7 @@ export const helpProducts: readonly Product[] = [
       "experience-builder"
     ],
     "licenseTier": "esri-website-terms",
-    "verifiedOn": "2026-10-13"
+    "verifiedOn": "2026-12-24"
   },
   {
     "id": "explorer",
@@ -6814,96 +7123,7 @@ export const helpProducts: readonly Product[] = [
     "pitfalls": [],
     "related": [],
     "licenseTier": "esri-website-terms",
-    "verifiedOn": "2026-10-13"
-  },
-  {
-    "id": "field-maps",
-    "name": "ArcGIS Field Maps",
-    "aliases": [],
-    "category": "product-help",
-    "tier": "help",
-    "status": "active",
-    "summary": "Help for ArcGIS Field Maps: map and form configuration, mobile data collection, location sharing and offline areas.",
-    "keywords": [
-      "field maps",
-      "smart form",
-      "offline area",
-      "location sharing",
-      "mobile collection"
-    ],
-    "languages": [],
-    "homepage": "https://doc.arcgis.com/en/field-maps/latest/prepare-maps/",
-    "packages": [],
-    "repos": [],
-    "lines": [
-      {
-        "id": "latest",
-        "label": "Current",
-        "current": true,
-        "access": "live",
-        "vars": {}
-      }
-    ],
-    "sources": [
-      {
-        "id": "help",
-        "title": "ArcGIS Field Maps help",
-        "kinds": [
-          "help"
-        ],
-        "adapter": "legacy-help",
-        "config": {
-          "host": "doc.arcgis.com",
-          "base": "/en/field-maps/",
-          "books": [
-            {
-              "path": "latest/prepare-maps",
-              "tocScript": "/en/field-maps/latest/prepare-maps/3368.js"
-            },
-            {
-              "path": "get-started"
-            },
-            {
-              "path": "android/use-maps"
-            },
-            {
-              "path": "ios/use-maps"
-            }
-          ]
-        },
-        "capability": "website",
-        "floor": true,
-        "pagesApprox": 41,
-        "probe": {
-          "url": "https://doc.arcgis.com/en/field-maps/latest/prepare-maps/flisting.htm",
-          "expect": "html",
-          "family": "legacy-help",
-          "minChars": 200,
-          "mustContain": ".htm"
-        }
-      }
-    ],
-    "oracles": [],
-    "esearch": {
-      "site": "arcgis_doc_col",
-      "products": [
-        "field-maps",
-        "field-maps-android",
-        "field-maps-ios"
-      ]
-    },
-    "startHere": [
-      {
-        "title": "ArcGIS Field Maps help",
-        "ref": "https://doc.arcgis.com/en/field-maps/latest/prepare-maps/"
-      }
-    ],
-    "pitfalls": [],
-    "related": [
-      "oss-libraries"
-    ],
-    "licenseTier": "esri-website-terms",
-    "verifiedOn": "2026-10-13"
+    "verifiedOn": "2026-12-24"
   },
   {
     "id": "geobim",
@@ -6995,7 +7215,7 @@ export const helpProducts: readonly Product[] = [
     "pitfalls": [],
     "related": [],
     "licenseTier": "esri-website-terms",
-    "verifiedOn": "2026-10-13"
+    "verifiedOn": "2026-12-24"
   },
   {
     "id": "imagery-workflows",
@@ -7153,7 +7373,7 @@ export const helpProducts: readonly Product[] = [
     "pitfalls": [],
     "related": [],
     "licenseTier": "esri-website-terms",
-    "verifiedOn": "2026-10-13"
+    "verifiedOn": "2026-12-24"
   },
   {
     "id": "insights",
@@ -7196,7 +7416,7 @@ export const helpProducts: readonly Product[] = [
     "pitfalls": [],
     "related": [],
     "licenseTier": "esri-website-terms",
-    "verifiedOn": "2026-10-13"
+    "verifiedOn": "2026-12-24"
   },
   {
     "id": "instant-apps",
@@ -7279,7 +7499,7 @@ export const helpProducts: readonly Product[] = [
     "pitfalls": [],
     "related": [],
     "licenseTier": "esri-website-terms",
-    "verifiedOn": "2026-10-13"
+    "verifiedOn": "2026-12-24"
   },
   {
     "id": "maps-for-adobecc",
@@ -7367,7 +7587,7 @@ export const helpProducts: readonly Product[] = [
     "pitfalls": [],
     "related": [],
     "licenseTier": "esri-website-terms",
-    "verifiedOn": "2026-10-13"
+    "verifiedOn": "2026-12-24"
   },
   {
     "id": "microsoft-planetary-computer",
@@ -7447,7 +7667,7 @@ export const helpProducts: readonly Product[] = [
     "pitfalls": [],
     "related": [],
     "licenseTier": "esri-website-terms",
-    "verifiedOn": "2026-10-13"
+    "verifiedOn": "2026-12-24"
   },
   {
     "id": "navigator",
@@ -7537,7 +7757,7 @@ export const helpProducts: readonly Product[] = [
     "pitfalls": [],
     "related": [],
     "licenseTier": "esri-website-terms",
-    "verifiedOn": "2026-10-13"
+    "verifiedOn": "2026-12-24"
   },
   {
     "id": "dashboards",
@@ -7625,7 +7845,7 @@ export const helpProducts: readonly Product[] = [
       "arcade"
     ],
     "licenseTier": "esri-website-terms",
-    "verifiedOn": "2026-10-13"
+    "verifiedOn": "2026-12-24"
   },
   {
     "id": "pretrained-models",
@@ -7722,7 +7942,7 @@ export const helpProducts: readonly Product[] = [
     "pitfalls": [],
     "related": [],
     "licenseTier": "esri-website-terms",
-    "verifiedOn": "2026-10-13"
+    "verifiedOn": "2026-12-24"
   },
   {
     "id": "pro-intelligence",
@@ -7761,7 +7981,7 @@ export const helpProducts: readonly Product[] = [
     "pitfalls": [],
     "related": [],
     "licenseTier": "esri-website-terms",
-    "verifiedOn": "2026-10-13"
+    "verifiedOn": "2026-12-24"
   },
   {
     "id": "streetmap-premium",
@@ -7845,125 +8065,7 @@ export const helpProducts: readonly Product[] = [
     "pitfalls": [],
     "related": [],
     "licenseTier": "esri-website-terms",
-    "verifiedOn": "2026-10-13"
-  },
-  {
-    "id": "survey123",
-    "name": "ArcGIS Survey123",
-    "aliases": [],
-    "category": "product-help",
-    "tier": "help",
-    "status": "active",
-    "summary": "Help for ArcGIS Survey123: XLSForm authoring, Survey123 Connect, the web designer, the field app, reports and webhooks.",
-    "keywords": [
-      "survey",
-      "xlsform",
-      "connect",
-      "pulldata",
-      "form",
-      "report template",
-      "webhook"
-    ],
-    "languages": [],
-    "homepage": "https://doc.arcgis.com/en/survey123/analyze/",
-    "packages": [],
-    "repos": [],
-    "lines": [
-      {
-        "id": "latest",
-        "label": "Current",
-        "current": true,
-        "access": "live",
-        "vars": {}
-      }
-    ],
-    "sources": [
-      {
-        "id": "help",
-        "title": "ArcGIS Survey123 help",
-        "kinds": [
-          "help"
-        ],
-        "adapter": "legacy-help",
-        "config": {
-          "host": "doc.arcgis.com",
-          "base": "/en/survey123/",
-          "books": [
-            {
-              "path": "analyze",
-              "tocScript": "/en/survey123/analyze/1883.js"
-            },
-            {
-              "path": "capture/field-app",
-              "tocScript": "/en/survey123/capture/field-app/1886.js"
-            },
-            {
-              "path": "capture/main",
-              "tocScript": "/en/survey123/capture/main/3719.js"
-            },
-            {
-              "path": "capture/mobile",
-              "tocScript": "/en/survey123/capture/mobile/3714.js"
-            },
-            {
-              "path": "capture/web-app",
-              "tocScript": "/en/survey123/capture/web-app/1885.js"
-            },
-            {
-              "path": "create/connect",
-              "tocScript": "/en/survey123/create/connect/1884.js"
-            },
-            {
-              "path": "create/main",
-              "tocScript": "/en/survey123/create/main/3720.js"
-            },
-            {
-              "path": "create/studio",
-              "tocScript": "/en/survey123/create/studio/3715.js"
-            },
-            {
-              "path": "create/web-designer",
-              "tocScript": "/en/survey123/create/web-designer/1882.js"
-            },
-            {
-              "path": "get-started",
-              "tocScript": "/en/survey123/get-started/3396.js"
-            }
-          ]
-        },
-        "capability": "website",
-        "floor": true,
-        "pagesApprox": 147,
-        "probe": {
-          "url": "https://doc.arcgis.com/en/survey123/analyze/flisting.htm",
-          "expect": "html",
-          "family": "legacy-help",
-          "minChars": 200,
-          "mustContain": ".htm"
-        }
-      }
-    ],
-    "oracles": [],
-    "esearch": {
-      "site": "arcgis_doc_col",
-      "products": [
-        "survey123"
-      ]
-    },
-    "startHere": [
-      {
-        "title": "ArcGIS Survey123 help",
-        "ref": "https://doc.arcgis.com/en/survey123/analyze/"
-      }
-    ],
-    "pitfalls": [
-      "Embedding the web form and the report REST API are documented in the developer product, survey123-dev."
-    ],
-    "related": [
-      "survey123-dev"
-    ],
-    "licenseTier": "esri-website-terms",
-    "verifiedOn": "2026-10-13"
+    "verifiedOn": "2026-12-24"
   },
   {
     "id": "tracker",
@@ -8003,7 +8105,7 @@ export const helpProducts: readonly Product[] = [
     "pitfalls": [],
     "related": [],
     "licenseTier": "esri-website-terms",
-    "verifiedOn": "2026-10-13"
+    "verifiedOn": "2026-12-24"
   },
   {
     "id": "web-editor",
@@ -8083,7 +8185,7 @@ export const helpProducts: readonly Product[] = [
     "pitfalls": [],
     "related": [],
     "licenseTier": "esri-website-terms",
-    "verifiedOn": "2026-10-13"
+    "verifiedOn": "2026-12-24"
   },
   {
     "id": "workforce",
@@ -8176,7 +8278,7 @@ export const helpProducts: readonly Product[] = [
     "pitfalls": [],
     "related": [],
     "licenseTier": "esri-website-terms",
-    "verifiedOn": "2026-10-13"
+    "verifiedOn": "2026-12-24"
   },
   {
     "id": "microsoft-365",
@@ -8192,7 +8294,7 @@ export const helpProducts: readonly Product[] = [
       "office"
     ],
     "languages": [],
-    "homepage": "https://doc.arcgis.com/en/excel/latest/get-started/",
+    "homepage": "https://doc.esri.com/en/arcgis-excel/latest/",
     "packages": [],
     "repos": [],
     "lines": [
@@ -8209,19 +8311,19 @@ export const helpProducts: readonly Product[] = [
     "startHere": [
       {
         "title": "ArcGIS for Excel help",
-        "ref": "https://doc.arcgis.com/en/excel/latest/get-started/"
+        "ref": "https://doc.esri.com/en/arcgis-excel/latest/"
       },
       {
         "title": "ArcGIS for Power BI help",
-        "ref": "https://doc.arcgis.com/en/power-bi/latest/get-started/"
+        "ref": "https://doc.esri.com/en/arcgis-power-bi/latest/"
       },
       {
         "title": "ArcGIS for SharePoint help",
-        "ref": "https://doc.arcgis.com/en/sharepoint/latest/get-started/"
+        "ref": "https://doc.esri.com/en/arcgis-sharepoint/latest/"
       },
       {
         "title": "ArcGIS for Teams help",
-        "ref": "https://doc.arcgis.com/en/teams/latest/get-started/"
+        "ref": "https://doc.esri.com/en/arcgis-teams/latest/"
       }
     ],
     "pitfalls": [],
@@ -8232,7 +8334,7 @@ export const helpProducts: readonly Product[] = [
       "arcgis-for-teams"
     ],
     "licenseTier": "esri-website-terms",
-    "verifiedOn": "2026-10-13"
+    "verifiedOn": "2026-12-24"
   },
   {
     "id": "community-analyst",
@@ -8271,7 +8373,7 @@ export const helpProducts: readonly Product[] = [
     "pitfalls": [],
     "related": [],
     "licenseTier": "esri-website-terms",
-    "verifiedOn": "2026-10-13"
+    "verifiedOn": "2026-12-24"
   },
   {
     "id": "site-scan",
@@ -8354,7 +8456,7 @@ export const helpProducts: readonly Product[] = [
       "site-scan-api"
     ],
     "licenseTier": "esri-website-terms",
-    "verifiedOn": "2026-10-13"
+    "verifiedOn": "2026-12-24"
   },
   {
     "id": "geoanalytics-server",
@@ -8395,7 +8497,7 @@ export const helpProducts: readonly Product[] = [
       "geoanalytics-engine"
     ],
     "licenseTier": "esri-website-terms",
-    "verifiedOn": "2026-10-13"
+    "verifiedOn": "2026-12-24"
   },
   {
     "id": "arcgis-for-inspire",
@@ -8434,7 +8536,7 @@ export const helpProducts: readonly Product[] = [
     "pitfalls": [],
     "related": [],
     "licenseTier": "esri-website-terms",
-    "verifiedOn": "2026-10-13"
+    "verifiedOn": "2026-12-24"
   }
 ];
 
@@ -9187,14 +9289,74 @@ export const helpImportLedger: ReadonlyArray<{ entry: string; rule: string; targ
     "target": "deep-learning-studio"
   },
   {
-    "entry": "arcgis-online",
-    "rule": "standalone-help",
+    "entry": "esri-3d-workflows",
+    "rule": "docesri-product",
+    "target": "3d-workflows"
+  },
+  {
+    "entry": "esri-arcgis-business-analyst",
+    "rule": "docesri-product",
+    "target": "business-analyst"
+  },
+  {
+    "entry": "esri-arcgis-data",
+    "rule": "docesri-product",
+    "target": "esri-demographics"
+  },
+  {
+    "entry": "esri-arcgis-excel",
+    "rule": "docesri-product",
+    "target": "arcgis-for-excel"
+  },
+  {
+    "entry": "esri-arcgis-field-maps",
+    "rule": "docesri-product",
+    "target": "field-maps"
+  },
+  {
+    "entry": "esri-arcgis-ips",
+    "rule": "docesri-product",
+    "target": "arcgis-ips"
+  },
+  {
+    "entry": "esri-arcgis-linear-referencing",
+    "rule": "docesri-product",
+    "target": "arcgis-linear-referencing"
+  },
+  {
+    "entry": "esri-arcgis-online",
+    "rule": "docesri-product",
     "target": "arcgis-online"
   },
   {
-    "entry": "doc-3d",
-    "rule": "standalone-link",
-    "target": "3d-workflows"
+    "entry": "esri-arcgis-power-automate",
+    "rule": "docesri-product",
+    "target": "arcgis-for-power-automate"
+  },
+  {
+    "entry": "esri-arcgis-power-bi",
+    "rule": "docesri-product",
+    "target": "arcgis-for-power-bi"
+  },
+  {
+    "entry": "esri-arcgis-pro-assistant",
+    "rule": "docesri-product",
+    "target": "arcgis-pro-assistant"
+  },
+  {
+    "entry": "esri-arcgis-sharepoint",
+    "rule": "docesri-product",
+    "target": "arcgis-for-sharepoint"
+  },
+  {
+    "entry": "esri-arcgis-survey123",
+    "rule": "docesri-product",
+    "target": "survey123"
+  },
+  {
+    "entry": "esri-arcgis-teams",
+    "rule": "docesri-product",
+    "target": "arcgis-for-teams"
   },
   {
     "entry": "doc-arcgis-earth",
@@ -9212,44 +9374,9 @@ export const helpImportLedger: ReadonlyArray<{ entry: string; rule: string; targ
     "target": "arcgis-for-autocad"
   },
   {
-    "entry": "doc-excel",
-    "rule": "standalone-link",
-    "target": "arcgis-for-excel"
-  },
-  {
-    "entry": "doc-power-automate",
-    "rule": "standalone-link",
-    "target": "arcgis-for-power-automate"
-  },
-  {
-    "entry": "doc-power-bi",
-    "rule": "standalone-link",
-    "target": "arcgis-for-power-bi"
-  },
-  {
-    "entry": "doc-sharepoint",
-    "rule": "standalone-link",
-    "target": "arcgis-for-sharepoint"
-  },
-  {
-    "entry": "doc-teams",
-    "rule": "standalone-link",
-    "target": "arcgis-for-teams"
-  },
-  {
     "entry": "doc-geoplanner",
     "rule": "standalone-link",
     "target": "geoplanner"
-  },
-  {
-    "entry": "doc-ips",
-    "rule": "standalone-link",
-    "target": "arcgis-ips"
-  },
-  {
-    "entry": "doc-business-analyst",
-    "rule": "standalone-help",
-    "target": "business-analyst"
   },
   {
     "entry": "doc-collector-classic",
@@ -9260,11 +9387,6 @@ export const helpImportLedger: ReadonlyArray<{ entry: string; rule: string; targ
     "entry": "doc-data-appliance",
     "rule": "standalone-link",
     "target": "data-appliance"
-  },
-  {
-    "entry": "doc-esri-demographics",
-    "rule": "standalone-link",
-    "target": "esri-demographics"
   },
   {
     "entry": "doc-redistricting",
@@ -9280,11 +9402,6 @@ export const helpImportLedger: ReadonlyArray<{ entry: string; rule: string; targ
     "entry": "doc-explorer",
     "rule": "tombstone",
     "target": "explorer"
-  },
-  {
-    "entry": "doc-field-maps",
-    "rule": "standalone-help",
-    "target": "field-maps"
   },
   {
     "entry": "doc-geobim",
@@ -9342,11 +9459,6 @@ export const helpImportLedger: ReadonlyArray<{ entry: string; rule: string; targ
     "target": "streetmap-premium"
   },
   {
-    "entry": "doc-survey123",
-    "rule": "standalone-help",
-    "target": "survey123"
-  },
-  {
     "entry": "doc-tracker",
     "rule": "tombstone",
     "target": "tracker"
@@ -9387,6 +9499,16 @@ export const helpImportLedger: ReadonlyArray<{ entry: string; rule: string; targ
     "target": "arcgis-for-inspire"
   },
   {
+    "entry": "arcgis-online",
+    "rule": "migrated-alias",
+    "target": "arcgis-online"
+  },
+  {
+    "entry": "doc-3d",
+    "rule": "migrated-alias",
+    "target": "3d-workflows"
+  },
+  {
     "entry": "doc-allsource",
     "rule": "migrated-alias",
     "target": "arcgis-allsource"
@@ -9397,6 +9519,31 @@ export const helpImportLedger: ReadonlyArray<{ entry: string; rule: string; targ
     "target": "appstudio"
   },
   {
+    "entry": "doc-excel",
+    "rule": "migrated-alias",
+    "target": "arcgis-for-excel"
+  },
+  {
+    "entry": "doc-power-automate",
+    "rule": "migrated-alias",
+    "target": "arcgis-for-power-automate"
+  },
+  {
+    "entry": "doc-power-bi",
+    "rule": "migrated-alias",
+    "target": "arcgis-for-power-bi"
+  },
+  {
+    "entry": "doc-sharepoint",
+    "rule": "migrated-alias",
+    "target": "arcgis-for-sharepoint"
+  },
+  {
+    "entry": "doc-teams",
+    "rule": "migrated-alias",
+    "target": "arcgis-for-teams"
+  },
+  {
     "entry": "doc-hub",
     "rule": "migrated-alias",
     "target": "arcgis-hub"
@@ -9405,6 +9552,11 @@ export const helpImportLedger: ReadonlyArray<{ entry: string; rule: string; targ
     "entry": "doc-indoors",
     "rule": "migrated-alias",
     "target": "arcgis-indoors"
+  },
+  {
+    "entry": "doc-ips",
+    "rule": "migrated-alias",
+    "target": "arcgis-ips"
   },
   {
     "entry": "doc-mission",
@@ -9418,13 +9570,18 @@ export const helpImportLedger: ReadonlyArray<{ entry: string; rule: string; targ
   },
   {
     "entry": "doc-velocity",
-    "rule": "saas-twin",
-    "target": "arcgis-velocity/saas"
+    "rule": "migrated-alias",
+    "target": "arcgis-velocity"
   },
   {
     "entry": "doc-reality-studio",
     "rule": "migrated-alias",
     "target": "arcgis-reality-studio"
+  },
+  {
+    "entry": "doc-business-analyst",
+    "rule": "migrated-alias",
+    "target": "business-analyst"
   },
   {
     "entry": "doc-cityengine",
@@ -9447,9 +9604,24 @@ export const helpImportLedger: ReadonlyArray<{ entry: string; rule: string; targ
     "target": "arcgis-drone2map"
   },
   {
+    "entry": "doc-esri-demographics",
+    "rule": "migrated-alias",
+    "target": "esri-demographics"
+  },
+  {
     "entry": "doc-excalibur",
     "rule": "saas-twin",
     "target": "arcgis-excalibur/saas"
+  },
+  {
+    "entry": "doc-field-maps",
+    "rule": "migrated-alias",
+    "target": "field-maps"
+  },
+  {
+    "entry": "doc-survey123",
+    "rule": "migrated-alias",
+    "target": "survey123"
   },
   {
     "entry": "doc-urban",

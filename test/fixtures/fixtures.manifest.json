@@ -108,11 +108,18 @@
       "covers": "render typedoc: Experience Builder class"
     },
     {
-      "id": "enterprise-sdk-net-page-data",
-      "url": "https://developers.arcgis.com/enterprise-sdk/page-data/api-reference/net/CenterAndScale/page-data.json",
+      "id": "docfx-net-modern-class",
+      "url": "https://developers.arcgis.com/enterprise-sdk/api-reference/net/api/ESRI.ArcGIS.CIM.CIMRGBColor.html",
+      "expect": "html",
+      "family": "docfx-net",
+      "covers": "extract: DocFX .NET class page, current template"
+    },
+    {
+      "id": "docfx-net-toc",
+      "url": "https://developers.arcgis.com/enterprise-sdk/api-reference/net/api/toc.json",
       "expect": "json",
-      "adapter": "gatsby",
-      "covers": "adapter gatsby: api-reference body variant"
+      "adapter": "docfx-net",
+      "covers": "adapter docfx-net: table of contents as the catalogue"
     },
     {
       "id": "cem-api",
@@ -271,7 +278,7 @@
     },
     {
       "id": "legacy-help-topic",
-      "url": "https://doc.arcgis.com/en/survey123/analyze/webhooks.htm",
+      "url": "https://doc.arcgis.com/en/dashboards/latest/get-started/what-is-a-dashboard.htm",
       "expect": "html",
       "family": "legacy-help",
       "adapter": "legacy-help",
@@ -331,12 +338,6 @@
       "url": "https://location.arcgis.com/help/release-notes/",
       "expect": "html",
       "covers": "meta-refresh shape B: quoted URL= value"
-    },
-    {
-      "id": "meta-refresh-c",
-      "url": "https://doc.arcgis.com/en/arcgis-online/reference/what-is-agol.htm",
-      "expect": "html",
-      "covers": "meta-refresh shape C: full head with other meta tags"
     },
     {
       "id": "meta-refresh-d",

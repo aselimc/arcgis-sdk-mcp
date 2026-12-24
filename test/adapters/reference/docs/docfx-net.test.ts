@@ -1,9 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import {
-  docfxNetAdapter,
-  tocKinds,
-  xrefRecords,
-} from '../../../../src/adapters/reference/docfx-net.js';
+import { docfxNetAdapter, xrefRecords } from '../../../../src/adapters/reference/docfx-net.js';
+import { tocKinds } from '../../../../src/adapters/reference/docfx-toc.js';
 import { parseXrefmap } from '../../../../src/adapters/reference/xrefmap.js';
 import { bindSource } from '../../../../src/core/adapter-helpers.js';
 import { makeLine, makeProduct, makeSource } from '../../../support/builders.js';
@@ -332,5 +329,112 @@ describe('docfx-net record builders', () => {
     expect(records[1]?.parent).toBeUndefined();
     expect(records[2]).toMatchObject({ title: 'Odd' });
     expect(records[2]?.symbolKind).toBeUndefined();
+  });
+});
+
+describe('docfx-net with a table of contents as the catalogue', () => {
+  const TOC = `${BASE}api/toc.json`;
+  const tocSource = makeSource(
+    'docfx-net',
+    { base: '/widgets/api-reference/net/', xrefmaps: [], toc: 'api/toc.json' },
+    { id: 'api', probe: { url: TOC, expect: 'json', minRecords: 4, mustContain: 'topicUid' } },
+  );
+  const tocBound = () => bindSource(product, tocSource, makeLine());
+  // The shape of the current template: a heading per kind of type between namespace and types.
+  const toc = {
+    items: [
+      { name: 'Overview', href: 'index.html' },
+      {
+        name: 'Example.Widgets',
+        href: 'Example.Widgets.html',
+        topicUid: 'Example.Widgets',
+        type: 'Namespace',
+        items: [
+          {
+            name: 'Classes',
+            items: [
+              {
+                name: 'Widget',
+                href: 'Example.Widgets.Widget.html',
+                topicUid: 'Example.Widgets.Widget',
+                type: 'Class',
+              },
+              {
+                name: 'WidgetList<T>',
+                href: 'Example.Widgets.WidgetList-1.html',
+                topicUid: 'Example.Widgets.WidgetList`1',
+                type: 'Class',
+              },
+            ],
+          },
+          {
+            name: 'Enums',
+            items: [
+              {
+                name: 'Widget.Shape',
+                href: 'Example.Widgets.Widget.Shape.html',
+                topicUid: 'Example.Widgets.Widget.Shape',
+                type: 'Enum',
+              },
+              {
+                name: 'Elsewhere',
+                href: 'https://other.example.com/Elsewhere.html',
+                topicUid: 'Example.Elsewhere',
+                type: 'Enum',
+              },
+            ],
+          },
+        ],
+      },
+    ],
+  };
+  const tocCtx = (json: unknown): TestCtx => {
+    const ctx = makeCtx();
+    ctx.http.on(TOC, { json });
+    return ctx;
+  };
+
+  it('lists namespaces and types with one request', async () => {
+    const ctx = tocCtx(toc);
+    const records = await docfxNetAdapter.enumerate!(ctx, tocBound());
+
+    expect(
+      records.map((record) => [
+        record.title,
+        record.qualified,
+        record.symbolKind,
+        record.parent ?? null,
+      ]),
+    ).toEqual([
+      ['Example.Widgets', 'Example.Widgets', 'namespace', null],
+      ['Widget', 'Example.Widgets.Widget', 'class', null],
+      ['WidgetList<T>', 'Example.Widgets.WidgetList', 'class', null],
+      ['Widget.Shape', 'Example.Widgets.Widget.Shape', 'enum', 'Example.Widgets.Widget'],
+    ]);
+    expect(records[2]).toMatchObject({
+      ref: `${BASE}api/Example.Widgets.WidgetList-1.html`,
+      symbol: 'WidgetList',
+      breadcrumb: 'Example.Widgets',
+      locator: { uid: 'Example.Widgets.WidgetList`1' },
+    });
+    expect(ctx.http.requests.map((request) => request.url)).toEqual([TOC]);
+  });
+
+  it('never accepts a table of contents without types as the catalogue', async () => {
+    const ctx = tocCtx({ items: [{ name: 'Overview', href: 'index.html' }] });
+    await expect(docfxNetAdapter.enumerate!(ctx, tocBound())).rejects.toMatchObject({
+      code: 'UPSTREAM_UNAVAILABLE',
+      details: { url: TOC },
+    });
+  });
+
+  it('counts the topics when it probes', async () => {
+    expect(await docfxNetAdapter.probe(tocCtx(toc), tocBound())).toMatchObject({
+      ok: true,
+      records: 5,
+    });
+    const page = makeCtx();
+    page.http.on(TOC, { body: '<html>topicUid</html>' });
+    expect(await docfxNetAdapter.probe(page, tocBound())).toMatchObject({ ok: false });
   });
 });

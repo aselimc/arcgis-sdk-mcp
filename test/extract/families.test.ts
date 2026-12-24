@@ -178,6 +178,27 @@ describe('docfx rules', () => {
     );
   });
 
+  it('turns the metadata lists of the current .NET template into the same lines', () => {
+    const html =
+      '<html><body data-yaml-mime="ManagedReference"><nav>menu</nav><article data-uid="A.B"><h1 data-uid="A.B">Class B</h1>' +
+      '<div class="facts"><dl><dt>Namespace</dt><dd><a href="A.html">A</a></dd></dl><dl><dt>Assembly</dt><dd>Harbor.dll</dd></dl></div>' +
+      '<dl class="typelist inheritance"><dt>Inheritance</dt><dd><div><a href="O.html">object</a></div><div><span class="xref">B</span></div></dd></dl>' +
+      '<dl class="typelist derived"><dt>Derived</dt><dd><div><a href="C.html">C</a></div><div><a href="D.html">D</a>&lt;T&gt;</div></dd></dl>' +
+      '<h2 id="methods">Methods</h2><a id="x" data-uid="A.B.Go*"></a><h3 id="A_B_Go" data-uid="A.B.Go">Go()</h3><p>Moves.</p></article></body></html>';
+    const page = sharedExtractor().extract(
+      { html },
+      metaFor('https://docs.example.com/net/api/A.B.html', 'api'),
+    );
+    expect(page.title).toBe('Class B');
+    const text = pageMarkdown(page);
+    expect(text).toContain('**Namespace:** `A`');
+    expect(text).toContain('**Assembly:** `Harbor.dll`');
+    expect(text).toMatch(/\*\*Inheritance:\*\* \[object\]\(\S+\) → B/);
+    expect(text).toMatch(/\*\*Derived:\*\* \[C\]\(\S+\), \[D\]\(\S+\)/);
+    expect(text).toContain('### Go()');
+    expect(text).not.toContain('menu');
+  });
+
   it('writes the label of a tool parameter and leaves tab sets without a Python tab alone', () => {
     const html =
       '<table data-param-table="dialog"><tbody><tr data-param="in_channel"><td><p><span data-label="">Input Channel</span></p></td><td data-desc=""><p>The polygon.</p></td><td></td></tr></tbody></table>' +

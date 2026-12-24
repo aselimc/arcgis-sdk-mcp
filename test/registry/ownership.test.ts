@@ -57,8 +57,8 @@ const OWNERS: Array<[string, string]> = [
   [`${D}/swift/v200/toolkit-api-reference/documentation/some`, 'swift-maps-sdk/toolkit-api@v200'],
   [`${D}/net/api-reference/api/net/Some.Type.html`, 'dotnet-maps-sdk/api@latest'],
   [
-    'https://esri.github.io/arcgis-maps-sdk-dotnet-toolkit/api/Some.Type.html',
-    'dotnet-maps-sdk/toolkit-api@latest',
+    `${GH}/Esri/arcgis-maps-sdk-dotnet-toolkit/blob/main/docs/some-control.md`,
+    'dotnet-maps-sdk/toolkit@latest',
   ],
   [`${D}/qt/cpp/api-reference/esri-arcgisruntime-some.html`, 'qt-maps-sdk/guide@latest'],
   [
@@ -128,7 +128,8 @@ const OWNERS: Array<[string, string]> = [
     'arcgis-pro-sdk/snippets@latest',
   ],
   [`${D}/enterprise-sdk/guide/net/some-topic/`, 'enterprise-sdk/guide@latest'],
-  [`${D}/enterprise-sdk/api-reference/net/ISomeType/`, 'enterprise-sdk/guide@latest'],
+  [`${D}/enterprise-sdk/api-reference/net/api/Some.Type.html`, 'enterprise-sdk/net-api@latest'],
+  [`${D}/enterprise-sdk/api-reference/mcp/com/esri/Some.html`, 'enterprise-sdk/mcp-api@latest'],
   [`${D}/enterprise-sdk/api-reference/java/com/esri/Some.html`, 'enterprise-sdk/java-api@latest'],
   ['https://doc.arcgis.com/en/cityengine/latest/cga/some-rule.htm', 'cityengine/help@latest'],
   ['https://esri.github.io/pyprt/apidoc/', 'cityengine/sdk@latest'],

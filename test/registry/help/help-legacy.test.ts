@@ -9,15 +9,14 @@ import {
 import { helpProduct, idsOf, sourceOf } from './lookup.js';
 
 describe('twins, aliases and tombstones', () => {
-  it('add the ArcGIS Online flavour of four products as source `saas`', () => {
-    const twins = ['arcgis-velocity', 'arcgis-data-pipelines', 'arcgis-workflow-manager'];
-    for (const id of [...twins, 'arcgis-excalibur']) {
+  it('add the ArcGIS Online flavour of three products as source `saas`', () => {
+    for (const id of ['arcgis-data-pipelines', 'arcgis-workflow-manager', 'arcgis-excalibur']) {
       const saas = sourceOf(helpProduct(id), 'saas');
       expect(saas.floor, id).toBeUndefined();
       expect(saas.adapter === 'legacy-help' ? saas.config.host : '', id).toBe('doc.arcgis.com');
     }
-    const velocity = sourceOf(helpProduct('arcgis-velocity'), 'saas');
-    expect(velocity.adapter === 'legacy-help' ? velocity.config.base : '').toBe('/en/velocity/');
+    // The ArcGIS Online copy of the Velocity help moved into the doc.esri.com site.
+    expect(helpProduct('arcgis-velocity').sources.map((source) => source.id)).toEqual(['help']);
   });
 
   it('turn migrated doc.arcgis.com entries into aliases of the current product', () => {

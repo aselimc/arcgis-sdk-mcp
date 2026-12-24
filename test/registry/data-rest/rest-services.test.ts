@@ -115,7 +115,7 @@ describe('services and platform products', () => {
     ['survey123-dev', 'guide', 'gatsby', 26],
     ['velocity-grpc', 'repo', 'github-repo', undefined],
     ['support-kb', 'articles', 'sitemap', 7888],
-    ['ai-agents', 'briefs', 'brief', 4],
+    ['ai-agents', 'briefs', 'brief', 5],
     ['web-appbuilder', 'guide', 'sitemap', 267],
     ['appstudio', 'guide', 'gatsby', 332],
   ])('%s floors on %s (%s)', (id, sourceId, adapter, pages) => {
@@ -236,16 +236,39 @@ describe('ai-agents', () => {
 
   it('is a beta product with the aliases of the design', () => {
     expect(ai.status).toBe('beta');
-    expect(ai.aliases).toEqual(['mcp', 'mcp-location-services', 'agentic-ai', 'esri-mcp']);
+    expect(ai.aliases).toEqual([
+      'mcp',
+      'mcp-location-services',
+      'mcp-enterprise',
+      'mcp-arcgis-enterprise',
+      'agentic-ai',
+      'esri-mcp',
+      'agentic-developer-toolkit',
+      'agent-skills',
+    ]);
     // These two stay aliases of js-maps-sdk.
     expect(ai.aliases).not.toContain('ai-components');
     expect(ai.aliases).not.toContain('arcgis-assistant');
     expect(ai.related).toEqual([
       'js-maps-sdk',
+      'enterprise-sdk',
       'python-api',
       'arcgis-pro-sdk',
       'experience-builder',
     ]);
+  });
+
+  it('has a source for each Esri MCP server and for the agent skills', () => {
+    expect(ownerOf(ai, `${D}/ai/arcgis-agentic-developer-toolkit/mcp-server/`)).toBe(
+      'developer-toolkit',
+    );
+    expect(ownerOf(ai, 'https://doc.esri.com/en/mcp-arcgis-enterprise/latest/tools/a.html')).toBe(
+      'mcp-enterprise',
+    );
+    const skills = sourceOf(ai, 'agent-skills');
+    expect(skills.adapter === 'github-repo' ? skills.config.repo : '').toBe(
+      'Esri/esri-developer-agent-skills',
+    );
   });
 
   it('floors on the bundled briefs, which need no capability', () => {

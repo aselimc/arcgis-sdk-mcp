@@ -133,7 +133,15 @@ const adapterConfigs: { [A in AdapterType]: z.ZodType<AdapterConfigMap[A]> } = {
   docc: z.strictObject({ base: urlOrPath, maxDepth: z.number().int().positive().exactOptional() }),
   dokka: z.strictObject({ base: urlOrPath }),
   dartdoc: z.strictObject({ base: urlOrPath, index: z.string().min(1) }),
-  'docfx-net': z.strictObject({ base: urlOrPath, xrefmaps: z.array(z.string().min(1)).min(1) }),
+  'docfx-net': z
+    .strictObject({
+      base: urlOrPath,
+      xrefmaps: z.array(z.string().min(1)),
+      toc: z.string().min(1).exactOptional(),
+    })
+    .refine((config) => (config.toc === undefined) === config.xrefmaps.length > 0, {
+      message: 'needs either xrefmaps or a toc, not both',
+    }),
   javadoc: z.strictObject({ base: urlOrPath, legacy: z.boolean().exactOptional() }),
   sphinx: z.strictObject({ base: urlOrPath }),
   'npm-dts': z.strictObject({ package: z.string().min(1), docUrl: urlOrPath }),

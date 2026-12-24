@@ -373,7 +373,11 @@ export interface AdapterConfigMap {
   docc: { base: string; maxDepth?: number };
   dokka: { base: string };
   dartdoc: { base: string; index: string };
-  'docfx-net': { base: string; xrefmaps: string[] };
+  /**
+   * `toc`: path of a DocFX `toc.json` that lists every type. It replaces the xrefmaps where
+   * they are too large to load; the catalogue then holds namespaces and types, no members.
+   */
+  'docfx-net': { base: string; xrefmaps: string[]; toc?: string };
   javadoc: { base: string; legacy?: boolean };
   sphinx: { base: string };
   'npm-dts': { package: string; docUrl: string };

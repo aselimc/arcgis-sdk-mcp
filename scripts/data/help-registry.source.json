@@ -1,6 +1,6 @@
 {
- "generated": "2026-10-13",
- "note": "All values from live checks on 2026-10-13 unless marked UNVERIFIED.",
+ "generated": "2026-12-24",
+ "note": "All values from live checks on 2026-12-24 unless marked UNVERIFIED.",
  "entries": [
   {
    "id": "esri-accessibility",
@@ -19,8 +19,10 @@
     }
    },
    "version_scheme": "latest alias + numbered; /<current>/ 301s to /latest/",
-   "current_version": "2026",
-   "other_versions_on_host": [],
+   "current_version": "2026.2",
+   "other_versions_on_host": [
+    "2026"
+   ],
    "books": [
     {
      "path": "get-started",
@@ -43,7 +45,7 @@
      "title": "Theme"
     }
    ],
-   "pages_en": 24,
+   "pages_en": 25,
    "enumeration": {
     "sitemap": "https://doc.esri.com/en/accessibility/latest/sitemap.xml",
     "toc": "https://doc.esri.com/en/accessibility/latest/toc.json (+ <book>/toc.json)",
@@ -78,8 +80,10 @@
     }
    },
    "version_scheme": "latest alias + numbered; /<current>/ 301s to /latest/",
-   "current_version": "1.6",
-   "other_versions_on_host": [],
+   "current_version": "1.7",
+   "other_versions_on_host": [
+    "1.6"
+   ],
    "books": [
     {
      "path": "get-started",
@@ -114,7 +118,7 @@
      "title": "Reference"
     }
    ],
-   "pages_en": 221,
+   "pages_en": 230,
    "enumeration": {
     "sitemap": "https://doc.esri.com/en/arcgis-allsource/latest/sitemap.xml",
     "toc": "https://doc.esri.com/en/arcgis-allsource/latest/toc.json (+ <book>/toc.json)",
@@ -196,8 +200,10 @@
     }
    },
    "version_scheme": "latest alias + numbered; /<current>/ 301s to /latest/",
-   "current_version": "12.1",
-   "other_versions_on_host": [],
+   "current_version": "12.2",
+   "other_versions_on_host": [
+    "12.1"
+   ],
    "books": [
     {
      "path": "install",
@@ -208,7 +214,7 @@
      "title": "Help"
     }
    ],
-   "pages_en": 21,
+   "pages_en": 25,
    "enumeration": {
     "sitemap": "https://doc.esri.com/en/arcgis-data-interoperability/latest/sitemap.xml",
     "toc": "https://doc.esri.com/en/arcgis-data-interoperability/latest/toc.json (+ <book>/toc.json)",
@@ -265,7 +271,7 @@
      "title": "Process and output"
     }
    ],
-   "pages_en": 75,
+   "pages_en": 85,
    "enumeration": {
     "sitemap": "https://doc.esri.com/en/arcgis-data-pipelines/latest/sitemap.xml",
     "toc": "https://doc.esri.com/en/arcgis-data-pipelines/latest/toc.json (+ <book>/toc.json)",
@@ -302,8 +308,10 @@
     }
    },
    "version_scheme": "latest alias + numbered; /<current>/ 301s to /latest/",
-   "current_version": "12.1",
-   "other_versions_on_host": [],
+   "current_version": "12.2",
+   "other_versions_on_host": [
+    "12.1"
+   ],
    "books": [
     {
      "path": "get-started",
@@ -314,7 +322,7 @@
      "title": "Validate data"
     }
    ],
-   "pages_en": 11,
+   "pages_en": 12,
    "enumeration": {
     "sitemap": "https://doc.esri.com/en/arcgis-data-reviewer/latest/sitemap.xml",
     "toc": "https://doc.esri.com/en/arcgis-data-reviewer/latest/toc.json (+ <book>/toc.json)",
@@ -349,8 +357,10 @@
     }
    },
    "version_scheme": "latest alias + numbered; /<current>/ 301s to /latest/",
-   "current_version": "2026.1",
-   "other_versions_on_host": [],
+   "current_version": "2026.2",
+   "other_versions_on_host": [
+    "2026.1"
+   ],
    "books": [
     {
      "path": "get-started",
@@ -365,7 +375,7 @@
      "title": "Usage scenarios"
     }
    ],
-   "pages_en": 35,
+   "pages_en": 38,
    "enumeration": {
     "sitemap": "https://doc.esri.com/en/arcgis-doc-center/latest/sitemap.xml",
     "toc": "https://doc.esri.com/en/arcgis-doc-center/latest/toc.json (+ <book>/toc.json)",
@@ -400,8 +410,10 @@
     }
    },
    "version_scheme": "latest alias + numbered; /<current>/ 301s to /latest/",
-   "current_version": "2026.1",
-   "other_versions_on_host": [],
+   "current_version": "2026.2",
+   "other_versions_on_host": [
+    "2026.1"
+   ],
    "books": [
     {
      "path": "get-started",
@@ -412,7 +424,7 @@
      "title": "Help"
     }
    ],
-   "pages_en": 148,
+   "pages_en": 160,
    "enumeration": {
     "sitemap": "https://doc.esri.com/en/arcgis-drone2map/latest/sitemap.xml",
     "toc": "https://doc.esri.com/en/arcgis-drone2map/latest/toc.json (+ <book>/toc.json)",
@@ -447,8 +459,10 @@
     }
    },
    "version_scheme": "latest alias + numbered; /<current>/ 301s to /latest/",
-   "current_version": "12.1",
-   "other_versions_on_host": [],
+   "current_version": "12.2",
+   "other_versions_on_host": [
+    "12.1"
+   ],
    "books": [
     {
      "path": "introduction",
@@ -483,7 +497,7 @@
      "title": "Apps"
     }
    ],
-   "pages_en": 1230,
+   "pages_en": 1255,
    "enumeration": {
     "sitemap": "https://doc.esri.com/en/arcgis-enterprise/latest/sitemap.xml",
     "toc": "https://doc.esri.com/en/arcgis-enterprise/latest/toc.json (+ <book>/toc.json)",
@@ -518,9 +532,15 @@
     }
    },
    "version_scheme": "latest alias + numbered; /<current>/ 301s to /latest/",
-   "current_version": "12.1",
-   "other_versions_on_host": [],
+   "current_version": "12.2",
+   "other_versions_on_host": [
+    "12.1"
+   ],
    "books": [
+    {
+     "path": "introduction",
+     "title": "Introduction"
+    },
     {
      "path": "amazon",
      "title": "AWS"
@@ -530,7 +550,7 @@
      "title": "Azure"
     }
    ],
-   "pages_en": 132,
+   "pages_en": 122,
    "enumeration": {
     "sitemap": "https://doc.esri.com/en/arcgis-enterprise-cloud-tools/latest/sitemap.xml",
     "toc": "https://doc.esri.com/en/arcgis-enterprise-cloud-tools/latest/toc.json (+ <book>/toc.json)",
@@ -565,12 +585,18 @@
     }
    },
    "version_scheme": "latest alias + numbered; /<current>/ 301s to /latest/",
-   "current_version": "12.1",
-   "other_versions_on_host": [],
+   "current_version": "12.2",
+   "other_versions_on_host": [
+    "12.1"
+   ],
    "books": [
     {
      "path": "introduction",
      "title": "Introduction"
+    },
+    {
+     "path": "plan",
+     "title": "Plan"
     },
     {
      "path": "deploy",
@@ -597,7 +623,7 @@
      "title": "Apps"
     }
    ],
-   "pages_en": 836,
+   "pages_en": 893,
    "enumeration": {
     "sitemap": "https://doc.esri.com/en/arcgis-enterprise-k8s/latest/sitemap.xml",
     "toc": "https://doc.esri.com/en/arcgis-enterprise-k8s/latest/toc.json (+ <book>/toc.json)",
@@ -646,7 +672,7 @@
      "title": "Reference"
     }
    ],
-   "pages_en": 32,
+   "pages_en": 34,
    "enumeration": {
     "sitemap": "https://doc.esri.com/en/arcgis-excalibur/latest/sitemap.xml",
     "toc": "https://doc.esri.com/en/arcgis-excalibur/latest/toc.json (+ <book>/toc.json)",
@@ -681,8 +707,10 @@
     }
    },
    "version_scheme": "latest alias + numbered; /<current>/ 301s to /latest/",
-   "current_version": "2026.2",
-   "other_versions_on_host": [],
+   "current_version": "2026.3",
+   "other_versions_on_host": [
+    "2026.2"
+   ],
    "books": [
     {
      "path": "get-started",
@@ -729,7 +757,9 @@
    },
    "version_scheme": "latest alias + numbered; /<current>/ 301s to /latest/",
    "current_version": "2026",
-   "other_versions_on_host": [],
+   "other_versions_on_host": [
+    "12.2"
+   ],
    "books": [
     {
      "path": "get-started",
@@ -752,7 +782,7 @@
      "title": "Administer"
     }
    ],
-   "pages_en": 63,
+   "pages_en": 67,
    "enumeration": {
     "sitemap": "https://doc.esri.com/en/arcgis-hub/latest/sitemap.xml",
     "toc": "https://doc.esri.com/en/arcgis-hub/latest/toc.json (+ <book>/toc.json)",
@@ -787,8 +817,10 @@
     }
    },
    "version_scheme": "latest alias + numbered; /<current>/ 301s to /latest/",
-   "current_version": "12.1",
-   "other_versions_on_host": [],
+   "current_version": "12.2",
+   "other_versions_on_host": [
+    "12.1"
+   ],
    "books": [
     {
      "path": "get-started",
@@ -803,7 +835,7 @@
      "title": "Raster Analytics"
     }
    ],
-   "pages_en": 274,
+   "pages_en": 14,
    "enumeration": {
     "sitemap": "https://doc.esri.com/en/arcgis-image-server/latest/sitemap.xml",
     "toc": "https://doc.esri.com/en/arcgis-image-server/latest/toc.json (+ <book>/toc.json)",
@@ -846,6 +878,10 @@
      "title": "Viewer"
     },
     {
+     "path": "kiosk",
+     "title": "Kiosk"
+    },
+    {
      "path": "mobile",
      "title": "Mobile"
     },
@@ -858,7 +894,7 @@
      "title": "Floor Plan Editor"
     }
    ],
-   "pages_en": 85,
+   "pages_en": 99,
    "enumeration": {
     "sitemap": "https://doc.esri.com/en/arcgis-indoors/latest/sitemap.xml",
     "toc": "https://doc.esri.com/en/arcgis-indoors/latest/toc.json (+ <book>/toc.json)",
@@ -893,8 +929,10 @@
     }
    },
    "version_scheme": "latest alias + numbered; /<current>/ 301s to /latest/",
-   "current_version": "12.1",
-   "other_versions_on_host": [],
+   "current_version": "12.2",
+   "other_versions_on_host": [
+    "12.1"
+   ],
    "books": [
     {
      "path": "deploy",
@@ -909,7 +947,7 @@
      "title": "Studio"
     }
    ],
-   "pages_en": 43,
+   "pages_en": 46,
    "enumeration": {
     "sitemap": "https://doc.esri.com/en/arcgis-knowledge/latest/sitemap.xml",
     "toc": "https://doc.esri.com/en/arcgis-knowledge/latest/toc.json (+ <book>/toc.json)",
@@ -944,8 +982,10 @@
     }
    },
    "version_scheme": "latest alias + numbered; /<current>/ 301s to /latest/",
-   "current_version": "1.0",
-   "other_versions_on_host": [],
+   "current_version": "2026.3",
+   "other_versions_on_host": [
+    "1.0"
+   ],
    "books": [
     {
      "path": "get-started",
@@ -964,7 +1004,7 @@
      "title": "Configure"
     }
    ],
-   "pages_en": 57,
+   "pages_en": 55,
    "enumeration": {
     "sitemap": "https://doc.esri.com/en/arcgis-maps-microsoft-fabric/latest/sitemap.xml",
     "toc": "https://doc.esri.com/en/arcgis-maps-microsoft-fabric/latest/toc.json (+ <book>/toc.json)",
@@ -999,8 +1039,10 @@
     }
    },
    "version_scheme": "latest alias + numbered; /<current>/ 301s to /latest/",
-   "current_version": "12.1",
-   "other_versions_on_host": [],
+   "current_version": "12.2",
+   "other_versions_on_host": [
+    "12.1"
+   ],
    "books": [
     {
      "path": "install",
@@ -1054,8 +1096,10 @@
     }
    },
    "version_scheme": "latest alias + numbered; /<current>/ 301s to /latest/",
-   "current_version": "12.1",
-   "other_versions_on_host": [],
+   "current_version": "12.2",
+   "other_versions_on_host": [
+    "12.1"
+   ],
    "books": [
     {
      "path": "essentials",
@@ -1113,8 +1157,10 @@
     }
    },
    "version_scheme": "latest alias + numbered; /<current>/ 301s to /latest/",
-   "current_version": "2026.0",
-   "other_versions_on_host": [],
+   "current_version": "2026.1",
+   "other_versions_on_host": [
+    "2026.0"
+   ],
    "books": [
     {
      "path": "install",
@@ -1129,7 +1175,7 @@
      "title": "Administration"
     }
    ],
-   "pages_en": 126,
+   "pages_en": 131,
    "enumeration": {
     "sitemap": "https://doc.esri.com/en/arcgis-monitor/latest/sitemap.xml",
     "toc": "https://doc.esri.com/en/arcgis-monitor/latest/toc.json (+ <book>/toc.json)",
@@ -1166,8 +1212,10 @@
     }
    },
    "version_scheme": "latest alias + numbered; /<current>/ 301s to /latest/",
-   "current_version": "12.1",
-   "other_versions_on_host": [],
+   "current_version": "12.2",
+   "other_versions_on_host": [
+    "12.1"
+   ],
    "books": [
     {
      "path": "install",
@@ -1186,7 +1234,7 @@
      "title": "Administer"
     }
    ],
-   "pages_en": 70,
+   "pages_en": 75,
    "enumeration": {
     "sitemap": "https://doc.esri.com/en/arcgis-notebooks/latest/sitemap.xml",
     "toc": "https://doc.esri.com/en/arcgis-notebooks/latest/toc.json (+ <book>/toc.json)",
@@ -1233,7 +1281,7 @@
      "title": "Get started"
     }
    ],
-   "pages_en": 8,
+   "pages_en": 9,
    "enumeration": {
     "sitemap": "https://doc.esri.com/en/arcgis-pipeline-referencing/latest/sitemap.xml",
     "toc": "https://doc.esri.com/en/arcgis-pipeline-referencing/latest/toc.json (+ <book>/toc.json)",
@@ -1269,8 +1317,10 @@
     }
    },
    "version_scheme": "latest alias + numbered; /<current>/ 301s to /latest/",
-   "current_version": "3.7",
-   "other_versions_on_host": [],
+   "current_version": "3.8",
+   "other_versions_on_host": [
+    "3.7"
+   ],
    "books": [
     {
      "path": "get-started",
@@ -1297,7 +1347,7 @@
      "title": "Pro SDK API reference (Document! X, topicN.html; selector div#i-body-content)"
     }
    ],
-   "pages_en": 16424,
+   "pages_en": 16798,
    "enumeration": {
     "sitemap": "https://doc.esri.com/en/arcgis-pro/latest/sitemap.xml",
     "toc": "https://doc.esri.com/en/arcgis-pro/latest/toc.json (+ <book>/toc.json)",
@@ -1334,12 +1384,14 @@
     }
    },
    "version_scheme": "latest alias + numbered; /<current>/ 301s to /latest/",
-   "current_version": "1.25",
-   "other_versions_on_host": [],
+   "current_version": "26.2",
+   "other_versions_on_host": [
+    "1.25"
+   ],
    "books": [
     {
      "path": "get-started",
-     "title": "Get started"
+     "title": "Get Started"
     },
     {
      "path": "create",
@@ -1350,7 +1402,7 @@
      "title": "Capture"
     }
    ],
-   "pages_en": 32,
+   "pages_en": 33,
    "enumeration": {
     "sitemap": "https://doc.esri.com/en/arcgis-quickcapture/latest/sitemap.xml",
     "toc": "https://doc.esri.com/en/arcgis-quickcapture/latest/toc.json (+ <book>/toc.json)",
@@ -1392,18 +1444,22 @@
    "books": [
     {
      "path": "introduction",
-     "title": "Introduction"
+     "title": "Get Started"
+    },
+    {
+     "path": "deploy",
+     "title": "Deploy"
     },
     {
      "path": "explore",
      "title": "Explore"
     },
     {
-     "path": "deploy",
-     "title": "Deploy"
+     "path": "app",
+     "title": "Web App"
     }
    ],
-   "pages_en": 8,
+   "pages_en": 35,
    "enumeration": {
     "sitemap": "https://doc.esri.com/en/arcgis-reality-server/latest/sitemap.xml",
     "toc": "https://doc.esri.com/en/arcgis-reality-server/latest/toc.json (+ <book>/toc.json)",
@@ -1444,11 +1500,19 @@
    ],
    "books": [
     {
-     "path": "help",
-     "title": "Help"
+     "path": "get-started",
+     "title": "Get started"
+    },
+    {
+     "path": "workflows",
+     "title": "Workflows"
+    },
+    {
+     "path": "concepts",
+     "title": "Concepts"
     }
    ],
-   "pages_en": 70,
+   "pages_en": 90,
    "enumeration": {
     "sitemap": "https://doc.esri.com/en/arcgis-reality-studio/latest/sitemap.xml",
     "toc": "https://doc.esri.com/en/arcgis-reality-studio/latest/toc.json (+ <book>/toc.json)",
@@ -1496,7 +1560,7 @@
      "title": "Get started"
     }
    ],
-   "pages_en": 8,
+   "pages_en": 9,
    "enumeration": {
     "sitemap": "https://doc.esri.com/en/arcgis-roads-and-highways/latest/sitemap.xml",
     "toc": "https://doc.esri.com/en/arcgis-roads-and-highways/latest/toc.json (+ <book>/toc.json)",
@@ -1533,15 +1597,17 @@
     }
    },
    "version_scheme": "latest alias + numbered; /<current>/ 301s to /latest/",
-   "current_version": "12.1",
-   "other_versions_on_host": [],
+   "current_version": "12.2",
+   "other_versions_on_host": [
+    "12.1"
+   ],
    "books": [
     {
      "path": "stand-alone-server",
      "title": "Stand-alone server"
     }
    ],
-   "pages_en": 25,
+   "pages_en": 26,
    "enumeration": {
     "sitemap": "https://doc.esri.com/en/arcgis-server/latest/sitemap.xml",
     "toc": "https://doc.esri.com/en/arcgis-server/latest/toc.json (+ <book>/toc.json)",
@@ -1600,7 +1666,7 @@
      "title": "Reference"
     }
    ],
-   "pages_en": 76,
+   "pages_en": 78,
    "enumeration": {
     "sitemap": "https://doc.esri.com/en/arcgis-storymaps/latest/sitemap.xml",
     "toc": "https://doc.esri.com/en/arcgis-storymaps/latest/toc.json (+ <book>/toc.json)",
@@ -1657,7 +1723,7 @@
      "title": "TPM app"
     }
    ],
-   "pages_en": 50,
+   "pages_en": 48,
    "enumeration": {
     "sitemap": "https://doc.esri.com/en/arcgis-topographic-mapping/latest/sitemap.xml",
     "toc": "https://doc.esri.com/en/arcgis-topographic-mapping/latest/toc.json (+ <book>/toc.json)",
@@ -1708,7 +1774,7 @@
      "title": "Create"
     }
    ],
-   "pages_en": 86,
+   "pages_en": 92,
    "enumeration": {
     "sitemap": "https://doc.esri.com/en/arcgis-urban/latest/sitemap.xml",
     "toc": "https://doc.esri.com/en/arcgis-urban/latest/toc.json (+ <book>/toc.json)",
@@ -1763,11 +1829,15 @@
      "title": "Disseminate and Notify"
     },
     {
-     "path": "reference",
-     "title": "Reference"
+     "path": "visualize",
+     "title": "Visualize"
+    },
+    {
+     "path": "manage-data",
+     "title": "Manage Data"
     }
    ],
-   "pages_en": 167,
+   "pages_en": 176,
    "enumeration": {
     "sitemap": "https://doc.esri.com/en/arcgis-velocity/latest/sitemap.xml",
     "toc": "https://doc.esri.com/en/arcgis-velocity/latest/toc.json (+ <book>/toc.json)",
@@ -1802,8 +1872,10 @@
     }
    },
    "version_scheme": "latest alias + numbered; /<current>/ 301s to /latest/",
-   "current_version": "12.1",
-   "other_versions_on_host": [],
+   "current_version": "12.2",
+   "other_versions_on_host": [
+    "12.1"
+   ],
    "books": [
     {
      "path": "install",
@@ -1849,8 +1921,10 @@
     }
    },
    "version_scheme": "latest alias + numbered; /<current>/ 301s to /latest/",
-   "current_version": "12.1",
-   "other_versions_on_host": [],
+   "current_version": "12.2",
+   "other_versions_on_host": [
+    "12.1"
+   ],
    "books": [
     {
      "path": "deploy",
@@ -1865,7 +1939,7 @@
      "title": "Administer"
     }
    ],
-   "pages_en": 112,
+   "pages_en": 114,
    "enumeration": {
     "sitemap": "https://doc.esri.com/en/arcgis-workflow-manager/latest/sitemap.xml",
     "toc": "https://doc.esri.com/en/arcgis-workflow-manager/latest/toc.json (+ <book>/toc.json)",
@@ -1900,8 +1974,10 @@
     }
    },
    "version_scheme": "latest alias + numbered; /<current>/ 301s to /latest/",
-   "current_version": "12.1",
-   "other_versions_on_host": [],
+   "current_version": "12.2",
+   "other_versions_on_host": [
+    "12.1"
+   ],
    "books": [
     {
      "path": "get-started",
@@ -1912,7 +1988,7 @@
      "title": "Essentials"
     }
    ],
-   "pages_en": 15,
+   "pages_en": 16,
    "enumeration": {
     "sitemap": "https://doc.esri.com/en/deep-learning-studio/latest/sitemap.xml",
     "toc": "https://doc.esri.com/en/deep-learning-studio/latest/toc.json (+ <book>/toc.json)",
@@ -1929,6 +2005,686 @@
    "status": "active",
    "scope": "search-and-link",
    "languages": 7
+  },
+  {
+   "id": "esri-3d-workflows",
+   "name": "3D workflows",
+   "host": "doc.esri.com",
+   "base_url": "https://doc.esri.com/en/3d-workflows/latest/",
+   "url_slug": "3d-workflows",
+   "search": {
+    "site": "esri_docs_main",
+    "product": [
+     "3d-workflows"
+    ],
+    "filter": "requiredfields (exact match); partialfields is a substring match"
+   },
+   "version_scheme": "latest alias + numbered; /<current>/ 301s to /latest/",
+   "current_version": "2026",
+   "other_versions_on_host": [],
+   "books": [
+    {
+     "path": "content",
+     "title": "Content"
+    },
+    {
+     "path": "visualization",
+     "title": "Visualization"
+    },
+    {
+     "path": "analysis",
+     "title": "Analysis"
+    },
+    {
+     "path": "immersive-experiences",
+     "title": "Immersive Experiences"
+    }
+   ],
+   "pages_en": 48,
+   "enumeration": {
+    "sitemap": "https://doc.esri.com/en/3d-workflows/latest/sitemap.xml",
+    "toc": "https://doc.esri.com/en/3d-workflows/latest/toc.json (+ <book>/toc.json)",
+    "manifest": "https://doc.esri.com/en/3d-workflows/latest/manifest.json",
+    "xrefmap": "https://doc.esri.com/en/3d-workflows/latest/xrefmap.yml",
+    "verified": {
+     "toc.json": 200,
+     "manifest.json": 200,
+     "xrefmap.yml": 200,
+     "sitemap.xml": 200
+    }
+   },
+   "content_selector": "article#main",
+   "status": "active",
+   "scope": "search-and-link",
+   "languages": 1,
+   "notes": "moved from https://doc.arcgis.com/en/3d/, verified 2026-12-24"
+  },
+  {
+   "id": "esri-arcgis-business-analyst",
+   "name": "ArcGIS Business Analyst (web, mobile, enterprise)",
+   "host": "doc.esri.com",
+   "base_url": "https://doc.esri.com/en/arcgis-business-analyst/latest/",
+   "url_slug": "arcgis-business-analyst",
+   "search": {
+    "site": "esri_docs_main",
+    "product": [
+     "bus-analyst"
+    ],
+    "filter": "requiredfields (exact match); partialfields is a substring match"
+   },
+   "version_scheme": "latest alias + numbered; /<current>/ 301s to /latest/",
+   "current_version": "2026.3",
+   "other_versions_on_host": [
+    "12.2"
+   ],
+   "books": [
+    {
+     "path": "web",
+     "title": "Web"
+    },
+    {
+     "path": "enterprise",
+     "title": "Enterprise"
+    },
+    {
+     "path": "mobile",
+     "title": "Mobile"
+    }
+   ],
+   "pages_en": 106,
+   "enumeration": {
+    "sitemap": "https://doc.esri.com/en/arcgis-business-analyst/latest/sitemap.xml",
+    "toc": "https://doc.esri.com/en/arcgis-business-analyst/latest/toc.json (+ <book>/toc.json)",
+    "manifest": "https://doc.esri.com/en/arcgis-business-analyst/latest/manifest.json",
+    "xrefmap": "https://doc.esri.com/en/arcgis-business-analyst/latest/xrefmap.yml",
+    "verified": {
+     "toc.json": 200,
+     "manifest.json": 200,
+     "xrefmap.yml": 200,
+     "sitemap.xml": 200
+    }
+   },
+   "content_selector": "article#main",
+   "status": "active",
+   "scope": "full",
+   "languages": 1,
+   "notes": "moved from https://doc.arcgis.com/en/business-analyst/, verified 2026-12-24"
+  },
+  {
+   "id": "esri-arcgis-data",
+   "name": "Esri Demographics / ArcGIS Places data reference",
+   "host": "doc.esri.com",
+   "base_url": "https://doc.esri.com/en/arcgis-data/latest/",
+   "url_slug": "arcgis-data",
+   "search": {
+    "site": "esri_docs_main",
+    "product": [
+     "arcgis-data"
+    ],
+    "filter": "requiredfields (exact match); partialfields is a substring match"
+   },
+   "version_scheme": "latest alias + numbered; /<current>/ 301s to /latest/",
+   "current_version": "2026.3",
+   "other_versions_on_host": [],
+   "books": [
+    {
+     "path": "get-started",
+     "title": "Get Started"
+    },
+    {
+     "path": "esri-demographics",
+     "title": "Esri Demographics"
+    },
+    {
+     "path": "arcgis-places",
+     "title": "ArcGIS Places"
+    },
+    {
+     "path": "reference",
+     "title": "Reference"
+    }
+   ],
+   "pages_en": 296,
+   "enumeration": {
+    "sitemap": "https://doc.esri.com/en/arcgis-data/latest/sitemap.xml",
+    "toc": "https://doc.esri.com/en/arcgis-data/latest/toc.json (+ <book>/toc.json)",
+    "manifest": "https://doc.esri.com/en/arcgis-data/latest/manifest.json",
+    "xrefmap": "https://doc.esri.com/en/arcgis-data/latest/xrefmap.yml",
+    "verified": {
+     "toc.json": 200,
+     "manifest.json": 200,
+     "xrefmap.yml": 200,
+     "sitemap.xml": 200
+    }
+   },
+   "content_selector": "article#main",
+   "status": "active",
+   "scope": "search-and-link",
+   "languages": 1,
+   "notes": "moved from https://doc.arcgis.com/en/esri-demographics/latest/, verified 2026-12-24"
+  },
+  {
+   "id": "esri-arcgis-excel",
+   "name": "ArcGIS for Excel",
+   "host": "doc.esri.com",
+   "base_url": "https://doc.esri.com/en/arcgis-excel/latest/",
+   "url_slug": "arcgis-excel",
+   "search": {
+    "site": "esri_docs_main",
+    "product": [
+     "arcgis-for-excel"
+    ],
+    "filter": "requiredfields (exact match); partialfields is a substring match"
+   },
+   "version_scheme": "latest alias + numbered; /<current>/ 301s to /latest/",
+   "current_version": "2026.3",
+   "other_versions_on_host": [],
+   "books": [
+    {
+     "path": "get-started",
+     "title": "Get Started"
+    },
+    {
+     "path": "workflows",
+     "title": "Workflows"
+    }
+   ],
+   "pages_en": 46,
+   "enumeration": {
+    "sitemap": "https://doc.esri.com/en/arcgis-excel/latest/sitemap.xml",
+    "toc": "https://doc.esri.com/en/arcgis-excel/latest/toc.json (+ <book>/toc.json)",
+    "manifest": "https://doc.esri.com/en/arcgis-excel/latest/manifest.json",
+    "xrefmap": "https://doc.esri.com/en/arcgis-excel/latest/xrefmap.yml",
+    "verified": {
+     "toc.json": 200,
+     "manifest.json": 200,
+     "xrefmap.yml": 200,
+     "sitemap.xml": 200
+    }
+   },
+   "content_selector": "article#main",
+   "status": "active",
+   "scope": "search-and-link",
+   "languages": 1,
+   "notes": "moved from https://doc.arcgis.com/en/excel/latest/, verified 2026-12-24"
+  },
+  {
+   "id": "esri-arcgis-field-maps",
+   "name": "ArcGIS Field Maps",
+   "host": "doc.esri.com",
+   "base_url": "https://doc.esri.com/en/arcgis-field-maps/latest/",
+   "url_slug": "arcgis-field-maps",
+   "search": {
+    "site": "esri_docs_main",
+    "product": [
+     "field-maps"
+    ],
+    "filter": "requiredfields (exact match); partialfields is a substring match"
+   },
+   "version_scheme": "latest alias + numbered; /<current>/ 301s to /latest/",
+   "current_version": "2026.3",
+   "other_versions_on_host": [
+    "12.2"
+   ],
+   "books": [
+    {
+     "path": "get-started",
+     "title": "Get Started"
+    },
+    {
+     "path": "prepare-maps",
+     "title": "Prepare Maps"
+    },
+    {
+     "path": "use-maps",
+     "title": "Use Maps"
+    }
+   ],
+   "pages_en": 42,
+   "enumeration": {
+    "sitemap": "https://doc.esri.com/en/arcgis-field-maps/latest/sitemap.xml",
+    "toc": "https://doc.esri.com/en/arcgis-field-maps/latest/toc.json (+ <book>/toc.json)",
+    "manifest": "https://doc.esri.com/en/arcgis-field-maps/latest/manifest.json",
+    "xrefmap": "https://doc.esri.com/en/arcgis-field-maps/latest/xrefmap.yml",
+    "verified": {
+     "toc.json": 200,
+     "manifest.json": 200,
+     "xrefmap.yml": 200,
+     "sitemap.xml": 200
+    }
+   },
+   "content_selector": "article#main",
+   "status": "active",
+   "scope": "full",
+   "languages": 1,
+   "notes": "moved from https://doc.arcgis.com/en/field-maps/, verified 2026-12-24"
+  },
+  {
+   "id": "esri-arcgis-ips",
+   "name": "ArcGIS IPS",
+   "host": "doc.esri.com",
+   "base_url": "https://doc.esri.com/en/arcgis-ips/latest/",
+   "url_slug": "arcgis-ips",
+   "search": {
+    "site": "esri_docs_main",
+    "product": [
+     "arcgis-ips"
+    ],
+    "filter": "requiredfields (exact match); partialfields is a substring match"
+   },
+   "version_scheme": "latest alias + numbered; /<current>/ 301s to /latest/",
+   "current_version": "1.10",
+   "other_versions_on_host": [],
+   "books": [
+    {
+     "path": "get-started",
+     "title": "Get Started"
+    },
+    {
+     "path": "mobile",
+     "title": "Mobile"
+    }
+   ],
+   "pages_en": 26,
+   "enumeration": {
+    "sitemap": "https://doc.esri.com/en/arcgis-ips/latest/sitemap.xml",
+    "toc": "https://doc.esri.com/en/arcgis-ips/latest/toc.json (+ <book>/toc.json)",
+    "manifest": "https://doc.esri.com/en/arcgis-ips/latest/manifest.json",
+    "xrefmap": "https://doc.esri.com/en/arcgis-ips/latest/xrefmap.yml",
+    "verified": {
+     "toc.json": 200,
+     "manifest.json": 200,
+     "xrefmap.yml": 200,
+     "sitemap.xml": 200
+    }
+   },
+   "content_selector": "article#main",
+   "status": "active",
+   "scope": "search-and-link",
+   "languages": 1,
+   "notes": "moved from https://doc.arcgis.com/en/ips/latest/, verified 2026-12-24"
+  },
+  {
+   "id": "esri-arcgis-linear-referencing",
+   "name": "ArcGIS Linear Referencing",
+   "host": "doc.esri.com",
+   "base_url": "https://doc.esri.com/en/arcgis-linear-referencing/latest/",
+   "url_slug": "arcgis-linear-referencing",
+   "search": {
+    "site": "esri_docs_main",
+    "product": [
+     "linear-referencing"
+    ],
+    "filter": "requiredfields (exact match); partialfields is a substring match"
+   },
+   "version_scheme": "latest alias + numbered; /<current>/ 301s to /latest/",
+   "current_version": "12.2",
+   "other_versions_on_host": [],
+   "books": [
+    {
+     "path": "set-up",
+     "title": "Set up"
+    },
+    {
+     "path": "get-started",
+     "title": "Get started"
+    }
+   ],
+   "pages_en": 9,
+   "enumeration": {
+    "sitemap": "https://doc.esri.com/en/arcgis-linear-referencing/latest/sitemap.xml",
+    "toc": "https://doc.esri.com/en/arcgis-linear-referencing/latest/toc.json (+ <book>/toc.json)",
+    "manifest": "https://doc.esri.com/en/arcgis-linear-referencing/latest/manifest.json",
+    "xrefmap": "https://doc.esri.com/en/arcgis-linear-referencing/latest/xrefmap.yml",
+    "verified": {
+     "toc.json": 200,
+     "manifest.json": 200,
+     "xrefmap.yml": 200,
+     "sitemap.xml": 200
+    }
+   },
+   "content_selector": "article#main",
+   "status": "active",
+   "scope": "search-and-link",
+   "languages": 1
+  },
+  {
+   "id": "esri-arcgis-online",
+   "name": "ArcGIS Online",
+   "host": "doc.esri.com",
+   "base_url": "https://doc.esri.com/en/arcgis-online/latest/",
+   "url_slug": "arcgis-online",
+   "search": {
+    "site": "esri_docs_main",
+    "product": [
+     "arcgis-online"
+    ],
+    "filter": "requiredfields (exact match); partialfields is a substring match"
+   },
+   "version_scheme": "latest alias + numbered; /<current>/ 301s to /latest/",
+   "current_version": "2026",
+   "other_versions_on_host": [],
+   "books": [
+    {
+     "path": "get-started",
+     "title": "Get Started"
+    },
+    {
+     "path": "create-maps",
+     "title": "Create"
+    },
+    {
+     "path": "analyze",
+     "title": "Analyze"
+    },
+    {
+     "path": "share-maps",
+     "title": "Share"
+    },
+    {
+     "path": "manage-data",
+     "title": "Manage Data"
+    },
+    {
+     "path": "administer",
+     "title": "Administer"
+    },
+    {
+     "path": "reference",
+     "title": "Reference"
+    }
+   ],
+   "pages_en": 746,
+   "enumeration": {
+    "sitemap": "https://doc.esri.com/en/arcgis-online/latest/sitemap.xml",
+    "toc": "https://doc.esri.com/en/arcgis-online/latest/toc.json (+ <book>/toc.json)",
+    "manifest": "https://doc.esri.com/en/arcgis-online/latest/manifest.json",
+    "xrefmap": "https://doc.esri.com/en/arcgis-online/latest/xrefmap.yml",
+    "verified": {
+     "toc.json": 200,
+     "manifest.json": 200,
+     "xrefmap.yml": 200,
+     "sitemap.xml": 200
+    }
+   },
+   "content_selector": "article#main",
+   "status": "active",
+   "scope": "full",
+   "languages": 1,
+   "notes": "moved from https://doc.arcgis.com/en/arcgis-online/, verified 2026-12-24"
+  },
+  {
+   "id": "esri-arcgis-power-automate",
+   "name": "ArcGIS for Power Automate",
+   "host": "doc.esri.com",
+   "base_url": "https://doc.esri.com/en/arcgis-power-automate/latest/",
+   "url_slug": "arcgis-power-automate",
+   "search": {
+    "site": "esri_docs_main",
+    "product": [
+     "arcgis-power-automate"
+    ],
+    "filter": "requiredfields (exact match); partialfields is a substring match"
+   },
+   "version_scheme": "latest alias + numbered; /<current>/ 301s to /latest/",
+   "current_version": "2026",
+   "other_versions_on_host": [],
+   "books": [
+    {
+     "path": "get-started",
+     "title": "Get Started"
+    },
+    {
+     "path": "automate",
+     "title": "Automate"
+    }
+   ],
+   "pages_en": 35,
+   "enumeration": {
+    "sitemap": "https://doc.esri.com/en/arcgis-power-automate/latest/sitemap.xml",
+    "toc": "https://doc.esri.com/en/arcgis-power-automate/latest/toc.json (+ <book>/toc.json)",
+    "manifest": "https://doc.esri.com/en/arcgis-power-automate/latest/manifest.json",
+    "xrefmap": "https://doc.esri.com/en/arcgis-power-automate/latest/xrefmap.yml",
+    "verified": {
+     "toc.json": 200,
+     "manifest.json": 200,
+     "xrefmap.yml": 200,
+     "sitemap.xml": 200
+    }
+   },
+   "content_selector": "article#main",
+   "status": "active",
+   "scope": "search-and-link",
+   "languages": 1,
+   "notes": "moved from https://doc.arcgis.com/en/power-automate/latest/, verified 2026-12-24"
+  },
+  {
+   "id": "esri-arcgis-power-bi",
+   "name": "ArcGIS for Power BI",
+   "host": "doc.esri.com",
+   "base_url": "https://doc.esri.com/en/arcgis-power-bi/latest/",
+   "url_slug": "arcgis-power-bi",
+   "search": {
+    "site": "esri_docs_main",
+    "product": [
+     "power-bi"
+    ],
+    "filter": "requiredfields (exact match); partialfields is a substring match"
+   },
+   "version_scheme": "latest alias + numbered; /<current>/ 301s to /latest/",
+   "current_version": "2026.3",
+   "other_versions_on_host": [],
+   "books": [
+    {
+     "path": "get-started",
+     "title": "Get Started"
+    },
+    {
+     "path": "workflows",
+     "title": "Workflows"
+    }
+   ],
+   "pages_en": 58,
+   "enumeration": {
+    "sitemap": "https://doc.esri.com/en/arcgis-power-bi/latest/sitemap.xml",
+    "toc": "https://doc.esri.com/en/arcgis-power-bi/latest/toc.json (+ <book>/toc.json)",
+    "manifest": "https://doc.esri.com/en/arcgis-power-bi/latest/manifest.json",
+    "xrefmap": "https://doc.esri.com/en/arcgis-power-bi/latest/xrefmap.yml",
+    "verified": {
+     "toc.json": 200,
+     "manifest.json": 200,
+     "xrefmap.yml": 200,
+     "sitemap.xml": 200
+    }
+   },
+   "content_selector": "article#main",
+   "status": "active",
+   "scope": "search-and-link",
+   "languages": 1,
+   "notes": "moved from https://doc.arcgis.com/en/power-bi/latest/, verified 2026-12-24"
+  },
+  {
+   "id": "esri-arcgis-pro-assistant",
+   "name": "ArcGIS Pro assistant",
+   "host": "doc.esri.com",
+   "base_url": "https://doc.esri.com/en/arcgis-pro-assistant/latest/",
+   "url_slug": "arcgis-pro-assistant",
+   "search": {
+    "site": "esri_docs_main",
+    "product": [
+     "pro-assistant"
+    ],
+    "filter": "requiredfields (exact match); partialfields is a substring match"
+   },
+   "version_scheme": "latest alias + numbered; /<current>/ 301s to /latest/",
+   "current_version": "3.8",
+   "other_versions_on_host": [],
+   "books": [
+    {
+     "path": "get-started",
+     "title": "Get Started"
+    }
+   ],
+   "pages_en": 14,
+   "enumeration": {
+    "sitemap": "https://doc.esri.com/en/arcgis-pro-assistant/latest/sitemap.xml",
+    "toc": "https://doc.esri.com/en/arcgis-pro-assistant/latest/toc.json (+ <book>/toc.json)",
+    "manifest": "https://doc.esri.com/en/arcgis-pro-assistant/latest/manifest.json",
+    "xrefmap": "https://doc.esri.com/en/arcgis-pro-assistant/latest/xrefmap.yml",
+    "verified": {
+     "toc.json": 200,
+     "manifest.json": 200,
+     "xrefmap.yml": 200,
+     "sitemap.xml": 200
+    }
+   },
+   "content_selector": "article#main",
+   "status": "active",
+   "scope": "search-and-link",
+   "languages": 1
+  },
+  {
+   "id": "esri-arcgis-sharepoint",
+   "name": "ArcGIS for SharePoint",
+   "host": "doc.esri.com",
+   "base_url": "https://doc.esri.com/en/arcgis-sharepoint/latest/",
+   "url_slug": "arcgis-sharepoint",
+   "search": {
+    "site": "esri_docs_main",
+    "product": [
+     "esri-maps-sharepoint"
+    ],
+    "filter": "requiredfields (exact match); partialfields is a substring match"
+   },
+   "version_scheme": "latest alias + numbered; /<current>/ 301s to /latest/",
+   "current_version": "2026.3",
+   "other_versions_on_host": [],
+   "books": [
+    {
+     "path": "get-started",
+     "title": "Get Started"
+    },
+    {
+     "path": "workflows",
+     "title": "Workflows"
+    }
+   ],
+   "pages_en": 54,
+   "enumeration": {
+    "sitemap": "https://doc.esri.com/en/arcgis-sharepoint/latest/sitemap.xml",
+    "toc": "https://doc.esri.com/en/arcgis-sharepoint/latest/toc.json (+ <book>/toc.json)",
+    "manifest": "https://doc.esri.com/en/arcgis-sharepoint/latest/manifest.json",
+    "xrefmap": "https://doc.esri.com/en/arcgis-sharepoint/latest/xrefmap.yml",
+    "verified": {
+     "toc.json": 200,
+     "manifest.json": 200,
+     "xrefmap.yml": 200,
+     "sitemap.xml": 200
+    }
+   },
+   "content_selector": "article#main",
+   "status": "active",
+   "scope": "search-and-link",
+   "languages": 1,
+   "notes": "moved from https://doc.arcgis.com/en/sharepoint/latest/, verified 2026-12-24"
+  },
+  {
+   "id": "esri-arcgis-survey123",
+   "name": "ArcGIS Survey123",
+   "host": "doc.esri.com",
+   "base_url": "https://doc.esri.com/en/arcgis-survey123/latest/",
+   "url_slug": "arcgis-survey123",
+   "search": {
+    "site": "esri_docs_main",
+    "product": [
+     "survey123"
+    ],
+    "filter": "requiredfields (exact match); partialfields is a substring match"
+   },
+   "version_scheme": "latest alias + numbered; /<current>/ 301s to /latest/",
+   "current_version": "26.2",
+   "other_versions_on_host": [],
+   "books": [
+    {
+     "path": "get-started",
+     "title": "Get Started"
+    },
+    {
+     "path": "create",
+     "title": "Create"
+    },
+    {
+     "path": "capture",
+     "title": "Capture"
+    },
+    {
+     "path": "analyze",
+     "title": "Analyze"
+    }
+   ],
+   "pages_en": 146,
+   "enumeration": {
+    "sitemap": "https://doc.esri.com/en/arcgis-survey123/latest/sitemap.xml",
+    "toc": "https://doc.esri.com/en/arcgis-survey123/latest/toc.json (+ <book>/toc.json)",
+    "manifest": "https://doc.esri.com/en/arcgis-survey123/latest/manifest.json",
+    "xrefmap": "https://doc.esri.com/en/arcgis-survey123/latest/xrefmap.yml",
+    "verified": {
+     "toc.json": 200,
+     "manifest.json": 200,
+     "xrefmap.yml": 200,
+     "sitemap.xml": 200
+    }
+   },
+   "content_selector": "article#main",
+   "status": "active",
+   "scope": "full",
+   "languages": 1,
+   "notes": "moved from https://doc.arcgis.com/en/survey123/, verified 2026-12-24"
+  },
+  {
+   "id": "esri-arcgis-teams",
+   "name": "ArcGIS for Teams",
+   "host": "doc.esri.com",
+   "base_url": "https://doc.esri.com/en/arcgis-teams/latest/",
+   "url_slug": "arcgis-teams",
+   "search": {
+    "site": "esri_docs_main",
+    "product": [
+     "arcgis-for-teams"
+    ],
+    "filter": "requiredfields (exact match); partialfields is a substring match"
+   },
+   "version_scheme": "latest alias + numbered; /<current>/ 301s to /latest/",
+   "current_version": "2026.3",
+   "other_versions_on_host": [],
+   "books": [
+    {
+     "path": "get-started",
+     "title": "Get Started"
+    },
+    {
+     "path": "workflows",
+     "title": "Workflows"
+    }
+   ],
+   "pages_en": 35,
+   "enumeration": {
+    "sitemap": "https://doc.esri.com/en/arcgis-teams/latest/sitemap.xml",
+    "toc": "https://doc.esri.com/en/arcgis-teams/latest/toc.json (+ <book>/toc.json)",
+    "manifest": "https://doc.esri.com/en/arcgis-teams/latest/manifest.json",
+    "xrefmap": "https://doc.esri.com/en/arcgis-teams/latest/xrefmap.yml",
+    "verified": {
+     "toc.json": 200,
+     "manifest.json": 200,
+     "xrefmap.yml": 200,
+     "sitemap.xml": 200
+    }
+   },
+   "content_selector": "article#main",
+   "status": "active",
+   "scope": "search-and-link",
+   "languages": 1,
+   "notes": "moved from https://doc.arcgis.com/en/teams/latest/, verified 2026-12-24"
   },
   {
    "id": "arcgis-online",
@@ -1999,9 +2755,10 @@
     "pattern": "https://doc.arcgis.com/en/arcgis-online/<book>/flisting.htm"
    },
    "content_selector": "main (inside div.content-section); title = header.trailer-1 h1",
-   "status": "active",
+   "status": "migrated",
    "scope": "full",
-   "root_redirect": "https://www.esri.com/en-us/arcgis/products/arcgis-online/resources"
+   "root_redirect": "https://www.esri.com/en-us/arcgis/products/arcgis-online/resources",
+   "moved_to": "https://doc.esri.com/en/arcgis-online/latest/"
   },
   {
    "id": "doc-3d",
@@ -2057,11 +2814,11 @@
     "pattern": "https://doc.arcgis.com/en/3d/<book>/flisting.htm"
    },
    "content_selector": "main (inside div.content-section); title = header.trailer-1 h1",
-   "status": "active",
+   "status": "migrated",
    "scope": "search-and-link",
    "root_redirect": "https://www.esri.com/en-us/capabilities/3d-gis/overview",
    "root_final_status": 200,
-   "moved_to": null,
+   "moved_to": "https://doc.esri.com/en/3d-workflows/latest/",
    "notes": ""
   },
   {
@@ -2368,11 +3125,11 @@
     "pattern": "https://doc.arcgis.com/en/excel/latest/<book>/flisting.htm"
    },
    "content_selector": "main (inside div.content-section); title = header.trailer-1 h1",
-   "status": "active",
+   "status": "migrated",
    "scope": "search-and-link",
    "root_redirect": "https://doc.arcgis.com/en/excel/latest/get-started/install-on-a-single-computer.htm",
    "root_final_status": 404,
-   "moved_to": null,
+   "moved_to": "https://doc.esri.com/en/arcgis-excel/latest/",
    "notes": ""
   },
   {
@@ -2411,11 +3168,11 @@
     "pattern": "https://doc.arcgis.com/en/power-automate/latest/<book>/flisting.htm"
    },
    "content_selector": "main (inside div.content-section); title = header.trailer-1 h1",
-   "status": "active",
+   "status": "migrated",
    "scope": "search-and-link",
    "root_redirect": "https://doc.arcgis.com/en/power-automate/",
    "root_final_status": 403,
-   "moved_to": null,
+   "moved_to": "https://doc.esri.com/en/arcgis-power-automate/latest/",
    "notes": ""
   },
   {
@@ -2454,11 +3211,11 @@
     "pattern": "https://doc.arcgis.com/en/power-bi/latest/<book>/flisting.htm"
    },
    "content_selector": "main (inside div.content-section); title = header.trailer-1 h1",
-   "status": "active",
+   "status": "migrated",
    "scope": "search-and-link",
    "root_redirect": "https://www.esri.com/en-us/arcgis/products/arcgis-for-microsoft/get-started",
    "root_final_status": 200,
-   "moved_to": null,
+   "moved_to": "https://doc.esri.com/en/arcgis-power-bi/latest/",
    "notes": ""
   },
   {
@@ -2497,11 +3254,11 @@
     "pattern": "https://doc.arcgis.com/en/sharepoint/latest/<book>/flisting.htm"
    },
    "content_selector": "main (inside div.content-section); title = header.trailer-1 h1",
-   "status": "active",
+   "status": "migrated",
    "scope": "search-and-link",
    "root_redirect": "https://doc.arcgis.com/en/sharepoint/",
    "root_final_status": 403,
-   "moved_to": null,
+   "moved_to": "https://doc.esri.com/en/arcgis-sharepoint/latest/",
    "notes": ""
   },
   {
@@ -2540,11 +3297,11 @@
     "pattern": "https://doc.arcgis.com/en/teams/latest/<book>/flisting.htm"
    },
    "content_selector": "main (inside div.content-section); title = header.trailer-1 h1",
-   "status": "active",
+   "status": "migrated",
    "scope": "search-and-link",
    "root_redirect": "https://doc.arcgis.com/en/teams/",
    "root_final_status": 403,
-   "moved_to": null,
+   "moved_to": "https://doc.esri.com/en/arcgis-teams/latest/",
    "notes": ""
   },
   {
@@ -2734,11 +3491,11 @@
     "pattern": "https://doc.arcgis.com/en/ips/latest/<book>/flisting.htm"
    },
    "content_selector": "main (inside div.content-section); title = header.trailer-1 h1",
-   "status": "active",
+   "status": "migrated",
    "scope": "search-and-link",
    "root_redirect": "https://www.esri.com/en-us/arcgis/products/arcgis-ips/overview#documentation",
    "root_final_status": 200,
-   "moved_to": null,
+   "moved_to": "https://doc.esri.com/en/arcgis-ips/latest/",
    "notes": ""
   },
   {
@@ -2887,11 +3644,11 @@
     "pattern": "https://doc.arcgis.com/en/velocity/<book>/flisting.htm"
    },
    "content_selector": "main (inside div.content-section); title = header.trailer-1 h1",
-   "status": "active",
+   "status": "migrated",
    "scope": "full",
    "root_redirect": "https://doc.arcgis.com/en/velocity/",
    "root_final_status": 200,
-   "moved_to": null,
+   "moved_to": "https://doc.esri.com/en/arcgis-velocity/latest/",
    "notes": "Enterprise 12.1 flavour on doc.esri.com"
   },
   {
@@ -2989,11 +3746,11 @@
     "pattern": "https://doc.arcgis.com/en/business-analyst/<book>/flisting.htm"
    },
    "content_selector": "main (inside div.content-section); title = header.trailer-1 h1",
-   "status": "active",
+   "status": "migrated",
    "scope": "full",
    "root_redirect": "https://www.esri.com/en-us/arcgis/products/arcgis-business-analyst/resources",
    "root_final_status": 200,
-   "moved_to": null,
+   "moved_to": "https://doc.esri.com/en/arcgis-business-analyst/latest/",
    "notes": "enterprise/<ver>/<os> books are versioned inside the path"
   },
   {
@@ -3404,11 +4161,11 @@
     "pattern": "https://doc.arcgis.com/en/esri-demographics/latest/<book>/flisting.htm"
    },
    "content_selector": "main (inside div.content-section); title = header.trailer-1 h1",
-   "status": "active",
+   "status": "migrated",
    "scope": "search-and-link",
    "root_redirect": "https://www.esri.com/en-us/arcgis/products/arcgis-data/resources",
    "root_final_status": 200,
-   "moved_to": null,
+   "moved_to": "https://doc.esri.com/en/arcgis-data/latest/",
    "notes": ""
   },
   {
@@ -3721,11 +4478,11 @@
     "pattern": "https://doc.arcgis.com/en/field-maps/latest/<book>/flisting.htm"
    },
    "content_selector": "main (inside div.content-section); title = header.trailer-1 h1",
-   "status": "active",
+   "status": "migrated",
    "scope": "full",
    "root_redirect": "https://www.esri.com/en-us/arcgis/products/arcgis-field-maps/resources",
    "root_final_status": 200,
-   "moved_to": null,
+   "moved_to": "https://doc.esri.com/en/arcgis-field-maps/latest/",
    "notes": "prepare-maps is versioned (latest + numbered); mobile books are unversioned"
   },
   {
@@ -4549,11 +5306,11 @@
     "pattern": "https://doc.arcgis.com/en/survey123/<book>/flisting.htm"
    },
    "content_selector": "main (inside div.content-section); title = header.trailer-1 h1",
-   "status": "active",
+   "status": "migrated",
    "scope": "full",
    "root_redirect": "https://www.esri.com/en-us/arcgis/products/arcgis-survey123/resources",
    "root_final_status": 200,
-   "moved_to": null,
+   "moved_to": "https://doc.esri.com/en/arcgis-survey123/latest/",
    "notes": "XLSForm, webhooks, URL scheme, JS functions"
   },
   {
@@ -6726,71 +7483,71 @@
  ],
  "arcgis_online_developer_pages": {
   "developer entry point": [
-   "reference/develop-with-agol.htm"
+   "reference/develop-with-agol.html"
   ],
   "supported HTML": [
-   "reference/supported-html.htm"
+   "reference/supported-html.html"
   ],
   "URL parameters": [
-   "reference/use-url-parameters.htm",
-   "reference/use-url-parameters-scenes.htm",
-   "share-maps/share-custom-links.htm",
-   "create-maps/scene-add-custom-parameters.htm"
+   "reference/use-url-parameters.html",
+   "reference/use-url-parameters-scenes.html",
+   "share-maps/share-custom-links.html",
+   "create-maps/scene-add-custom-parameters.html"
   ],
   "webhooks": [
-   "reference/webhooks-online.htm",
-   "reference/webhook-trigger.htm",
-   "reference/webhook-payloads.htm",
-   "manage-data/create-manage-webhooks-nonadmin.htm",
-   "administer/configure-webhooks.htm"
+   "reference/webhooks-online.html",
+   "reference/webhook-trigger.html",
+   "reference/webhook-payloads.html",
+   "manage-data/create-manage-webhooks-nonadmin.html",
+   "administer/configure-webhooks.html"
   ],
   "security settings (allowed origins/CORS, trusted servers, mentions API keys)": [
-   "administer/configure-security.htm"
+   "administer/configure-security.html"
   ],
   "app registration, OAuth credentials, API keys": [
-   "manage-data/add-app-url.htm"
+   "manage-data/add-app-url.html"
   ],
   "hosted layer security": [
-   "reference/hosted-service-security.htm",
-   "manage-data/limit-usage-of-secure-services.htm"
+   "reference/hosted-service-security.html",
+   "manage-data/limit-usage-of-secure-services.html"
   ],
   "SQL": [
-   "reference/sql-agol.htm"
+   "reference/sql-agol.html"
   ],
   "Arcade (no language reference on this host)": [
-   "reference/understand-arcade-assistant.htm",
-   "reference/use-arcade-assistant.htm",
-   "create-maps/calculate-fields-mv.htm",
-   "create-maps/configure-pop-ups-mv.htm"
+   "reference/understand-arcade-assistant.html",
+   "reference/use-arcade-assistant.html",
+   "create-maps/calculate-fields-mv.html",
+   "create-maps/configure-pop-ups-mv.html"
   ],
   "logins": [
-   "administer/saml-logins.htm",
-   "administer/openid-connect-logins.htm"
+   "administer/saml-logins.html",
+   "administer/openid-connect-logins.html"
   ],
   "roles and privileges": [
-   "administer/privileges-for-roles-orgs.htm",
-   "administer/member-roles.htm",
-   "administer/configure-roles.htm"
+   "administer/privileges-for-roles-orgs.html",
+   "administer/member-roles.html",
+   "administer/configure-roles.html"
   ],
   "notebooks and Python": [
-   "reference/available-python-libraries.htm",
-   "reference/use-the-arcgis-api-for-python-in-your-notebook.htm",
-   "reference/use-arcpy-in-your-notebook.htm",
-   "create-maps/publish-a-notebook-as-a-web-tool.htm",
-   "create-maps/prepare-a-notebook-for-automated-execution.htm"
+   "reference/available-python-libraries.html",
+   "reference/use-the-arcgis-api-for-python-in-your-notebook.html",
+   "reference/use-arcpy-in-your-notebook.html",
+   "create-maps/publish-a-notebook-as-a-web-tool.html",
+   "create-maps/prepare-a-notebook-for-automated-execution.html"
   ],
   "services and formats": [
-   "reference/arcgis-server-services.htm",
-   "reference/feature-layers.htm",
-   "reference/ogc.htm",
-   "reference/geojson.htm",
-   "reference/csv-gpx.htm",
-   "reference/supported-items.htm",
-   "reference/what-is-web-map.htm",
-   "reference/what-is-web-scene.htm"
+   "reference/arcgis-server-services.html",
+   "reference/feature-layers.html",
+   "reference/ogc.html",
+   "reference/geojson.html",
+   "reference/csv-gpx.html",
+   "reference/supported-items.html",
+   "reference/what-is-web-map.html",
+   "reference/what-is-web-scene.html"
   ],
   "release notes": [
-   "reference/whats-new.htm"
+   "reference/whats-new.html"
   ],
   "_verified": "17 of these fetched with status 200 on 2026-10-13; the rest are present in the book flisting.htm"
  },

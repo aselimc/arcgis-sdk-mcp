@@ -31,7 +31,7 @@ export const HERO_CALLS: ReadonlyArray<{
   },
   {
     tool: 'find_samples',
-    args: { query: 'download offline map', product: 'swift-maps-sdk', limit: 2 },
+    args: { query: 'clustering popup', product: 'js-maps-sdk/samples', limit: 2 },
     maxLines: 8,
   },
 ];
