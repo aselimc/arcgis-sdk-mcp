@@ -5,10 +5,11 @@ import { BRIEF_PREFIX, TOOL_ORDER } from '../../../src/core/names.js';
 import { BRIEFS } from '../../../src/registry/data/briefs.generated.js';
 import { HOSTS } from '../../../src/registry/hosts.js';
 
-/** The ten briefs of design section 3.8. */
+/** Every brief of the project. */
 const EXPECTED_SLUGS = [
+  'ai/agentic-developer-toolkit',
   'ai/js-ai-components-constraints',
-  'ai/mcp-enterprise-beta',
+  'ai/mcp-enterprise',
   'ai/mcp-location-services',
   'ai/overview',
   'auth/choosing-authentication',
@@ -24,15 +25,6 @@ const TODAY = new Date().toISOString().slice(0, 10);
 
 /** GitHub accounts whose repositories the server reads (invariant INV-2). */
 const GITHUB_OWNERS = ['Esri', 'R-ArcGIS', 'koopjs'];
-
-/**
- * Hosts a brief may point at although the server never reads them, with the one brief that
- * needs each: the sign-up page and the sandbox documentation of the Enterprise MCP beta.
- */
-const POINTER_ONLY: Record<string, string> = {
-  'earlyadopter.esri.com': 'ai/mcp-enterprise-beta',
-  'mcpbeta.webgistesting.net': 'ai/mcp-enterprise-beta',
-};
 
 /** Whether the server itself could read the URL: an allow-listed host and path. */
 function isReadable(raw: string): boolean {
@@ -58,7 +50,7 @@ function linksOf(markdown: string): string[] {
 }
 
 describe('curated briefs', () => {
-  it('are exactly the ten briefs of the design, ordered by slug', () => {
+  it('are exactly the expected briefs, ordered by slug', () => {
     expect(BRIEFS.map((brief) => brief.slug)).toEqual(EXPECTED_SLUGS);
   });
 
@@ -83,20 +75,17 @@ describe('curated briefs', () => {
       expect(brief.sources.filter((source) => !isReadable(source))).toEqual([]);
     });
 
-    it('links only to allow-listed hosts or to its declared pointer-only hosts', () => {
+    it('links only to allow-listed hosts', () => {
       const links = linksOf(brief.markdown);
       expect(links.length).toBeGreaterThan(0);
-      const refused = links.filter(
-        (link) => !isReadable(link) && POINTER_ONLY[new URL(link).host] !== slug,
-      );
-      expect(refused).toEqual([]);
+      expect(links.filter((link) => !isReadable(link))).toEqual([]);
     });
 
     it('backs its links with the listed sources', () => {
-      // A pointer-only link cannot be a source, and an anchor inside a source page is fine.
-      const unlisted = linksOf(brief.markdown)
-        .filter(isReadable)
-        .filter((link) => !brief.sources.includes(link.split('#')[0] ?? link));
+      // An anchor inside a source page is fine.
+      const unlisted = linksOf(brief.markdown).filter(
+        (link) => !brief.sources.includes(link.split('#')[0] ?? link),
+      );
       expect(unlisted).toEqual([]);
     });
 
@@ -143,22 +132,29 @@ describe('curated briefs', () => {
 
     expect(body('ai/overview')).toMatch(/brief:ai\/js-ai-components-constraints/);
     expect(body('ai/overview')).toMatch(/brief:ai\/mcp-location-services/);
-    expect(body('ai/overview')).toMatch(/brief:ai\/mcp-enterprise-beta/);
+    expect(body('ai/overview')).toMatch(/brief:ai\/mcp-enterprise`/);
+    expect(body('ai/overview')).toMatch(/brief:ai\/agentic-developer-toolkit/);
 
-    for (const fact of [/API keys cannot/, /ArcGIS Enterprise is not supported/, /beta/, /5\.1/]) {
+    for (const fact of [/API keys cannot/, /ArcGIS Enterprise works from 12\.2/, /beta/, /5\.2/]) {
       expect(body('ai/js-ai-components-constraints')).toMatch(fact);
     }
     expect(body('ai/js-ai-components-constraints')).toMatch(/embeddings/i);
 
     expect(body('ai/mcp-location-services')).toContain(
-      'https://location-services-mcp.arcgis.com/beta/mcp',
+      'https://location-services-mcp.arcgis.com/v1/mcp',
     );
-    for (const tool of ['find_address_candidates', 'solve_route', 'map_with_overlay', 'buffer']) {
+    for (const tool of [
+      'find_address_candidates',
+      'solve_route',
+      'solve_service_area',
+      'map_with_overlay',
+      'buffer',
+    ]) {
       expect(body('ai/mcp-location-services')).toContain(`\`${tool}\``);
     }
 
-    expect(body('ai/mcp-enterprise-beta')).toContain('https://earlyadopter.esri.com/key/MCP');
-    expect(body('ai/mcp-enterprise-beta')).toMatch(/`describe_layer` before `query_data`/);
+    expect(body('ai/mcp-enterprise')).toContain('/mcp/default');
+    expect(body('ai/mcp-enterprise')).toMatch(/`describe_layer` before `query_data`/);
   });
 
   it('names every dead package and legacy product the design lists', () => {

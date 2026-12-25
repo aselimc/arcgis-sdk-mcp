@@ -129,7 +129,7 @@ describe('prompts', () => {
         ['ai/overview', 'ai/mcp-location-services'],
         'Location Services MCP',
       ],
-      ['mcp-enterprise', ['ai/overview', 'ai/mcp-enterprise-beta'], 'ArcGIS Enterprise MCP server'],
+      ['mcp-enterprise', ['ai/overview', 'ai/mcp-enterprise'], 'ArcGIS Enterprise MCP server'],
       ['custom', ['ai/overview', 'auth/choosing-authentication'], '"product":"rest-api"'],
     ] as const)('loads the briefs of runtime %s', async (runtime, briefs, marker) => {
       const text = await get(AGENTIC_APP_DESIGN_PROMPT, { runtime });
@@ -139,7 +139,7 @@ describe('prompts', () => {
       expect(text).toContain(marker);
       expect(text).toContain('- Authentication:');
       expect(text).toContain('- Organisation prerequisites:');
-      expect(text).toContain('beta, early adopter, generally available');
+      expect(text).toContain('beta or generally available');
     });
 
     it('rejects a runtime outside the enum', async () => {

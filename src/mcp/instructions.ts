@@ -49,7 +49,7 @@ function shownProducts(known: readonly string[]): string[] {
 }
 
 function compose(products: readonly string[]): string {
-  return `Unofficial ArcGIS developer documentation server. It retrieves Esri's public developer docs live (guides, API references, REST specs, samples, release notes, versions) for every ArcGIS product. Use it before writing or changing ArcGIS code: ArcGIS APIs change every release (JavaScript 4.x widgets -> 5.x components; native SDKs 200.x -> 300.x), so model memory is often wrong.
+  return `Unofficial ArcGIS developer documentation server. It retrieves Esri's public developer docs live (guides, API references, REST specs, samples, release notes, versions) for every ArcGIS product. Use it before writing or changing ArcGIS code: ArcGIS APIs change every release (JavaScript 4.x widgets -> 5.x components, 6.0 removes widgets; native SDKs 200.x -> 300.x), so model memory is often wrong.
 
 Workflow
 1. ${TOOLS.getVersions}: current and installed version, compatibility, release notes.

@@ -169,7 +169,8 @@ export class Importer {
   }
 
   private docesriProduct(entry: Entry): void {
-    const id = entry.url_slug;
+    const slug = entry.url_slug;
+    const id = this.rules.docesriIds[slug] ?? slug;
     const base = this.base(id, entry);
     const excluded = id === this.rules.pro.product ? this.rules.pro.docfxExcludedBooks : [];
     const sections = bookList(entry)
@@ -181,13 +182,16 @@ export class Importer {
       status: 'active',
       homepage: entry.base_url,
       sources: [docfxSource(entry, base.name, sections, excluded.length === 0)],
-      oracles: [{ type: 'docesri-sitemap', options: { slug: id }, provides: ['documented'] }],
+      oracles: [{ type: 'docesri-sitemap', options: { slug }, provides: ['documented'] }],
       esearch: {
         index: 'esri_docs_main_v1',
         site: entry.search.site,
         products: entry.search.product,
       },
-      startHere: [{ title: `${base.name} help`, ref: entry.base_url }],
+      startHere: [
+        { title: `${base.name} help`, ref: entry.base_url },
+        ...(id === 'arcgis-online' ? this.onlineStartHere(entry) : []),
+      ],
     });
     this.record(entry, 'docesri-product', id);
   }
@@ -229,10 +233,7 @@ export class Importer {
         // Numbered copies of a page exist next to /latest/; only the alias is current.
         ...(entry.base_url.includes('/latest/') ? { keepUrl: '/latest/' } : {}),
       },
-      startHere: [
-        { title: `${base.name} help`, ref: homepage },
-        ...(id === 'arcgis-online' ? this.onlineStartHere(entry) : []),
-      ],
+      startHere: [{ title: `${base.name} help`, ref: homepage }],
     });
     this.record(entry, rule, id);
   }

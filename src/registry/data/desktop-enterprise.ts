@@ -209,6 +209,24 @@ const arcgisProSdk: Product = {
   verifiedOn: VERIFIED_ON,
 };
 
+/** A Java reference of the Enterprise SDK that a current javadoc generated (search indexes). */
+function enterpriseJavadoc(id: string, title: string, directory: string): SourceDef<'javadoc'> {
+  const base = `/enterprise-sdk/api-reference/${directory}/`;
+  return {
+    id,
+    title,
+    kinds: ['api'],
+    adapter: 'javadoc',
+    config: { base },
+    capability: 'website',
+    probe: {
+      url: `${D}${base}type-search-index.js`,
+      expect: 'text',
+      mustContain: 'typeSearchIndex',
+    },
+  };
+}
+
 const enterpriseSdk: Product = {
   id: 'enterprise-sdk',
   name: 'ArcGIS Enterprise SDK',
@@ -222,12 +240,13 @@ const enterpriseSdk: Product = {
     'cdf',
     'service interceptors',
     'arcobjects enterprise',
+    'custom mcp tools',
   ],
   category: 'desktop-enterprise',
   tier: 'developer',
   status: 'active',
   summary:
-    'SDK for extending ArcGIS Enterprise services: server object extensions and interceptors, custom data feeds, webhooks.',
+    'SDK for extending ArcGIS Enterprise services: server object extensions and interceptors, service interceptors, custom data feeds, custom MCP tools.',
   keywords: [
     'server object extension',
     'server object interceptor',
@@ -239,6 +258,7 @@ const enterpriseSdk: Product = {
     'arcgis server',
     'extend services',
     'koop',
+    'custom mcp tool',
   ],
   languages: ['java', 'csharp', 'javascript'],
   homepage: `${D}/enterprise-sdk/`,
@@ -248,25 +268,40 @@ const enterpriseSdk: Product = {
   sources: [
     {
       id: 'guide',
-      title: 'Guide and .NET API reference',
-      kinds: ['guide', 'api', 'release-notes'],
+      title: 'Guide',
+      kinds: ['guide', 'release-notes'],
       adapter: 'gatsby',
       config: {
         base: '/enterprise-sdk/',
-        // The .NET types come from the reference navigation tree; their pages carry the
-        // rendered reference in page data where it exists.
-        symbols: 'apiref-nav',
         bodyFrom: 'auto',
-        exclude: ['^api-reference/java/'],
+        // The references are sites of their own since 12.2, one source each below.
+        exclude: ['^api-reference/'],
       },
       capability: 'website',
       floor: true,
-      pagesApprox: 3975,
+      pagesApprox: 234,
       probe: {
         url: `${D}/enterprise-sdk/sitemap-0.xml`,
         expect: 'xml',
-        minRecords: 1987,
+        minRecords: 117,
         family: 'gatsby',
+      },
+    },
+    {
+      id: 'net-api',
+      title: '.NET API reference',
+      kinds: ['api'],
+      adapter: 'docfx-net',
+      // The xrefmap of this site is far above the size limit of an index file; its table of
+      // contents lists every type. Members are read from the page of their type.
+      config: { base: '/enterprise-sdk/api-reference/net/', xrefmaps: [], toc: 'api/toc.json' },
+      capability: 'website',
+      pagesApprox: 5669,
+      probe: {
+        url: `${D}/enterprise-sdk/api-reference/net/api/toc.json`,
+        expect: 'json',
+        minRecords: 2834,
+        mustContain: 'topicUid',
       },
     },
     {
@@ -285,6 +320,12 @@ const enterpriseSdk: Product = {
         minChars: 10_000,
       },
     },
+    enterpriseJavadoc(
+      'service-interceptor-api',
+      'Service interceptor API reference (Java)',
+      'Service-Interceptor-api-reference',
+    ),
+    enterpriseJavadoc('mcp-api', 'Custom MCP tool API reference (Java)', 'mcp'),
     githubSource('samples', 'Samples', {
       repo: 'Esri/arcgis-enterprise-sdk-resources',
       preset: 'markdown-docs',
@@ -299,22 +340,25 @@ const enterpriseSdk: Product = {
     },
   ],
   // A release has a page per audience and none for all of them: server object extensions
-  // and interceptors in .NET and Java (each with a page of API changes) and custom data
-  // feeds. The `variant` group names the audience and `part` the API-changes page, so the
+  // and interceptors in .NET and Java (each with a page of API changes), service
+  // interceptors and custom data feeds. The `variant` group names the audience and `part` the API-changes page, so the
   // two .NET pages of a release are labelled apart; every page of a release is listed, the
   // extensions first, since they are what the SDK is installed for.
   releaseNotes: {
     sitemapFilter: '/whats-new-',
-    pattern: '/whats-new-(?:(?<part>api)-)?(?<version>\\d+(?:-\\d+)+)-(?<variant>net|java|cdf)/$',
+    pattern:
+      '/whats-new-(?:(?<part>api)-)?(?<version>\\d+(?:-\\d+)+)-(?<variant>net|java|service-interceptors|cdf)/$',
   },
   startHere: [{ title: 'ArcGIS Enterprise SDK', ref: `${D}/enterprise-sdk/` }],
   pitfalls: [
     'Extensions are built against one Enterprise version; the what-is-new pages are per version and per language.',
     'The Java reference is a frame-based Javadoc: open class pages by URL or through lookup, not through search.',
+    'Service interceptors are not server object interceptors: they are Java-only, need no ArcObjects and have a reference of their own (source service-interceptor-api).',
+    'Custom MCP tools (Java) run in MCP Services for ArcGIS Enterprise. This product has their API reference only; the server itself is documented under ai-agents.',
   ],
-  related: ['rest-api', 'koop', 'arcgis-enterprise'],
+  related: ['rest-api', 'koop', 'arcgis-enterprise', 'ai-agents'],
   licenseTier: 'esri-website-terms',
-  verifiedOn: VERIFIED_ON,
+  verifiedOn: '2026-12-24',
 };
 
 const cityengine: Product = {

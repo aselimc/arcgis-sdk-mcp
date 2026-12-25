@@ -325,14 +325,14 @@ const jsMapsSdk: Product = {
     { title: 'Version matrix', ref: `${D}${JS}version-matrix/` },
   ],
   pitfalls: [
-    'Since 5.0 map UI is built with web components (arcgis-map, arcgis-scene); most widgets are deprecated in their favour.',
+    'Since 5.0 map UI is built with web components (arcgis-map, arcgis-scene); every widget is deprecated and 6.0 (planned for early 2027) removes them. Read brief:js/4x-to-5x.',
     'Import from @arcgis/core/... as ES modules; AMD require() and the esri/ prefix belong to 4.x CDN code.',
     'Documentation pages describe the current release only; for an older installed version read the typings (pass version).',
-    'AI components (beta) need signed-in ArcGIS Online named users and a web map with embeddings.',
+    'AI components (beta) need signed-in named users of ArcGIS Online, or of ArcGIS Enterprise 12.2 linked to it, and no API key works. Read brief:ai/js-ai-components-constraints.',
   ],
   related: ['calcite', 'arcade', 'rest-js', 'experience-builder', 'web-map-spec', 'ai-agents'],
   licenseTier: 'esri-website-terms',
-  verifiedOn: VERIFIED_ON,
+  verifiedOn: '2026-12-24',
 };
 
 const calcite: Product = {

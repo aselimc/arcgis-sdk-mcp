@@ -38,6 +38,12 @@ export function findProblems(
       if (!entryIds.has(key)) problems.push(`rules.${name}: unknown research entry "${key}"`);
     }
   }
+  const docesriSlugs = new Set(
+    source.entries.filter((entry) => entry.host === 'doc.esri.com').map((entry) => entry.url_slug),
+  );
+  for (const slug of Object.keys(rules.docesriIds)) {
+    if (!docesriSlugs.has(slug)) problems.push(`rules.docesriIds: unknown slug "${slug}"`);
+  }
   for (const id of Object.keys(rules.products)) {
     if (!usedMeta.has(id)) problems.push(`rules.products: "${id}" is not generated`);
   }

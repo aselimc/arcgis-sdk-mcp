@@ -50,6 +50,11 @@ describe('detectFamily', () => {
       page('<article id="_content" data-uid="A.B"></article>'),
     ],
     [
+      'docfx-net',
+      'the article of the current template, marked on the body',
+      '<html><body data-yaml-mime="ManagedReference"><article data-uid="A.B"></article></body></html>',
+    ],
+    [
       'docfx-esri',
       'the main article with a uid',
       page('<article id="main" data-uid="1"></article>'),

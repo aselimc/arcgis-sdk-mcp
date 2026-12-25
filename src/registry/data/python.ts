@@ -293,7 +293,7 @@ const arcpy: Product = {
   packages: [],
   repos: [],
   lines: [
-    { ...LATEST, label: 'Pro 3.7' },
+    { ...LATEST, label: 'Pro 3.8' },
     // The same lines as product arcgis-pro: the two previous releases are read on demand,
     // older ones are links only, for the help and for this reference alike.
     ...PRO_LEGACY_LINES.map((id): VersionLine => ({

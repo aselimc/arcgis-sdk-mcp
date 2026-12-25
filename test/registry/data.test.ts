@@ -73,7 +73,7 @@ const PRODUCTS: Array<[string, Product['category'], Product['status'], string]> 
     'dotnet-maps-sdk',
     'native',
     'active',
-    'guide*:astro api:docfx-net toolkit-api:docfx-net samples:github-repo',
+    'guide*:astro api:docfx-net toolkit:github-repo samples:github-repo',
   ],
   ['qt-maps-sdk', 'native', 'active', 'guide*:astro samples:github-repo'],
   [
@@ -107,7 +107,7 @@ const PRODUCTS: Array<[string, Product['category'], Product['status'], string]> 
     'enterprise-sdk',
     'desktop-enterprise',
     'active',
-    'guide*:gatsby java-api:javadoc samples:github-repo',
+    'guide*:gatsby net-api:docfx-net java-api:javadoc service-interceptor-api:javadoc mcp-api:javadoc samples:github-repo',
   ],
   [
     'cityengine',
@@ -143,7 +143,6 @@ const BASES: Array<[string, string, string]> = [
   ['kotlin-maps-sdk', 'toolkit-api', '/kotlin/{prefix}toolkit-api-reference/'],
   ['dotnet-maps-sdk', 'guide', '/net/{prefix}'],
   ['dotnet-maps-sdk', 'api', '/net/{prefix}api-reference/'],
-  ['dotnet-maps-sdk', 'toolkit-api', 'https://esri.github.io/arcgis-maps-sdk-dotnet-toolkit/'],
   ['qt-maps-sdk', 'guide', '/qt/{prefix}'],
   ['flutter-maps-sdk', 'guide', '/flutter/{prefix}'],
   ['flutter-maps-sdk', 'api', '/flutter/{prefix}api-reference/reference/'],
@@ -160,7 +159,9 @@ const BASES: Array<[string, string, string]> = [
   ['geoanalytics-fabric', 'api', '/geoanalytics-fabric/api-reference/'],
   ['r-arcgis', 'guide', '/r-bridge/'],
   ['enterprise-sdk', 'guide', '/enterprise-sdk/'],
+  ['enterprise-sdk', 'net-api', '/enterprise-sdk/api-reference/net/'],
   ['enterprise-sdk', 'java-api', '/enterprise-sdk/api-reference/java/'],
+  ['enterprise-sdk', 'mcp-api', '/enterprise-sdk/api-reference/mcp/'],
   ['cityengine', 'help', '/en/cityengine/latest/'],
   ['earth-automation-api', 'api', '/en/arcgis-earth/'],
   ['autocad-api', 'api', '/en/arcgis-for-autocad/latest/'],
@@ -346,7 +347,7 @@ describe('registry data of design sections 4.1 to 4.4', () => {
     expect(source('kotlin-maps-sdk', 'api').probe.minRecords).toBe(4473);
     expect(source('dotnet-maps-sdk', 'api').probe.minRecords).toBe(7525);
     expect(source('flutter-maps-sdk', 'api').probe.minRecords).toBe(3372);
-    expect(source('enterprise-sdk', 'guide').probe.minRecords).toBe(1987);
+    expect(source('enterprise-sdk', 'guide').probe.minRecords).toBe(117);
     expect(source('python-api', 'guide').probe.minRecords).toBe(240);
   });
 });
@@ -693,7 +694,7 @@ describe('declared kinds of the guide sites', () => {
     ['geoanalytics-engine', 'guide', ['guide', 'tutorial', 'release-notes']],
     ['geoanalytics-fabric', 'guide', ['guide', 'tutorial', 'release-notes']],
     ['r-arcgis', 'guide', ['guide', 'release-notes']],
-    ['enterprise-sdk', 'guide', ['guide', 'api', 'release-notes']],
+    ['enterprise-sdk', 'guide', ['guide', 'release-notes']],
   ];
 
   it.each(KINDS)('%s/%s declares %j', (productId, sourceId, kinds) => {
@@ -765,6 +766,9 @@ describe('Esri Leaflet and Experience Builder', () => {
       version: '12-1',
       variant: 'cdf',
     });
+    expect(
+      match('/enterprise-sdk/guide/service-interceptors/whats-new-12-2-service-interceptors/'),
+    ).toEqual({ part: undefined, version: '12-2', variant: 'service-interceptors' });
     // The extensions come first: the pattern names them before the data feeds.
     expect(pattern.source.indexOf('net')).toBeLessThan(pattern.source.indexOf('cdf'));
   });

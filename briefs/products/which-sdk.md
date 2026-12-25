@@ -1,6 +1,6 @@
 ---
 title: Which ArcGIS developer product for which goal
-verifiedOn: 2026-10-13
+verifiedOn: 2026-12-24
 sources:
   - https://developers.arcgis.com/documentation/
   - https://developers.arcgis.com/javascript/latest/
@@ -50,10 +50,10 @@ Routing table from a goal to the product id used by the `arcgis_docs_*` tools. E
 
 ## Extending Esri software
 
-| Goal                                                         | Product id       |
-| ------------------------------------------------------------ | ---------------- |
-| ArcGIS Pro add-in (.NET)                                     | `arcgis-pro-sdk` |
-| Server object extensions and interceptors, custom data feeds | `enterprise-sdk` |
+| Goal                                                                        | Product id       |
+| --------------------------------------------------------------------------- | ---------------- |
+| ArcGIS Pro add-in (.NET)                                                    | `arcgis-pro-sdk` |
+| Server object extensions, interceptors, custom data feeds, custom MCP tools | `enterprise-sdk` |
 
 ## Services and shared topics
 

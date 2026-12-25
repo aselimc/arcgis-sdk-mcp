@@ -81,6 +81,11 @@ export const ProSourceRuleSchema = z.strictObject({
 export const RulesFileSchema = z.object({
   /** Ids of the developer-tier products; reserved names and valid `related` targets. */
   developerIds: z.array(z.string()),
+  /**
+   * doc.esri.com slug -> product id, where the two differ: help that moved there from
+   * doc.arcgis.com keeps the id it had. Any other slug is the id.
+   */
+  docesriIds: IdMap,
   /** doc.arcgis.com entry -> id of the product it becomes. */
   standalone: IdMap,
   /** doc.arcgis.com entry -> doc.esri.com product that gets it as source `saas`. */

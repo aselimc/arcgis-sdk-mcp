@@ -52,7 +52,7 @@ const PLANS: Record<Runtime, Plan> = {
   },
   'mcp-enterprise': {
     label: "an agent using Esri's ArcGIS Enterprise MCP server",
-    briefs: ['ai/overview', 'ai/mcp-enterprise-beta', 'rest/deployment-variants'],
+    briefs: ['ai/overview', 'ai/mcp-enterprise', 'rest/deployment-variants'],
     steps: [
       `Find the current server documentation with ${formatCall(TOOLS.search, { query: 'ArcGIS Enterprise MCP server', product: 'ai-agents' })} and read its tool catalogue and its release status.`,
     ],
@@ -85,7 +85,7 @@ export function agenticAppDesignMessage(args: z.output<typeof Args>): string[] {
     'Then write the design. It must state:',
     '- Authentication: which kind (API key, user, app), why, and the ref that allows it for this runtime.',
     '- Organisation prerequisites: account type, licences, privileges, settings an administrator must enable.',
-    '- Release status of every Esri piece used (beta, early adopter, generally available) and the risk that follows.',
+    '- Release status of every Esri piece used (beta or generally available) and the risk that follows.',
     '- The data flow: what the model sees, which tools it may call, and what runs with whose credentials.',
     '- What you could not verify in the documentation.',
     '',

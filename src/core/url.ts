@@ -10,7 +10,7 @@ import { BRIEF_PREFIX, TOOLS } from './names.js';
 const TRACKING_PARAM =
   /^(?:utm_[a-z0-9_]+|gclid|fbclid|msclkid|mc_cid|mc_eid|_ga|_gl|rmedium|rsource|highlight)$/i;
 
-/** `/en/<site>/<numbered version>/` on doc.esri.com; every numbered version redirects to `latest`. */
+/** `/en/<site>/<numbered version>/` on doc.esri.com; a page of the current version redirects to `latest`; copies of earlier ones have no line here. */
 const DOC_ESRI_VERSION = /^(\/[a-z]{2}(?:-[a-z]{2})?\/[^/]+\/)\d+(?:\.\d+)*(?=\/)/i;
 
 const GITHUB_HOST = 'github.com';

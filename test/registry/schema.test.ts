@@ -54,6 +54,20 @@ function issuesOf(product: unknown): string[] {
   return validateProducts([product]).map((issue) => `${issue.path}: ${issue.message}`);
 }
 
+describe('docfx-net configuration', () => {
+  const issues = (config: object): string[] =>
+    issuesOf(
+      makeProduct({ sources: [makeSource('docfx-net', config as never, { floor: true })] }),
+    ).filter((issue) => issue.includes('either'));
+
+  it('takes xrefmaps or a table of contents, one of the two', () => {
+    expect(issues({ base: '/a/', xrefmaps: ['x.yml'] })).toEqual([]);
+    expect(issues({ base: '/a/', xrefmaps: [], toc: 'toc.json' })).toEqual([]);
+    expect(issues({ base: '/a/', xrefmaps: [] })).toHaveLength(1);
+    expect(issues({ base: '/a/', xrefmaps: ['x.yml'], toc: 'toc.json' })).toHaveLength(1);
+  });
+});
+
 describe('registry data against the schemas', () => {
   it('validates every product', () => {
     expect(validateProducts(PRODUCTS)).toEqual([]);
